@@ -1,0 +1,2556 @@
+{
+ "ticker": "SNAP",
+ "company": "Snap Inc",
+ "cik": "0001564408",
+ "filings": {
+  "new": {
+   "form": "10-K",
+   "accession": "0001564408-26-000013",
+   "filing_date": "2026-02-05",
+   "report_date": "2025-12-31",
+   "primary_doc": "snap-20251231.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1564408/000156440826000013/snap-20251231.htm"
+  },
+  "old": {
+   "form": "10-K",
+   "accession": "0001564408-25-000019",
+   "filing_date": "2025-02-05",
+   "report_date": "2024-12-31",
+   "primary_doc": "snap-20241231.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1564408/000156440825000019/snap-20241231.htm"
+  }
+ },
+ "diff_stats": {
+  "risk_factors": {
+   "old_paragraphs": 375,
+   "new_paragraphs": 391,
+   "unchanged": 323,
+   "modified": 46,
+   "added": 22,
+   "removed": 6,
+   "candidates_sent": 30
+  },
+  "mdna": {
+   "old_paragraphs": 105,
+   "new_paragraphs": 104,
+   "unchanged": 68,
+   "modified": 26,
+   "added": 10,
+   "removed": 11,
+   "candidates_sent": 12
+  }
+ },
+ "candidates": [
+  {
+   "id": "ri11",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 380.0,
+   "preview": "We may be unsuccessful in our research and product development efforts, including if we are unable to develop relationships with key participants in the augment"
+  },
+  {
+   "id": "ri31",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 380.0,
+   "preview": "AI development, deployment, training, use, safety, and personal data processing is subject to new and evolving privacy and data security laws, as well as increa"
+  },
+  {
+   "id": "ri25",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 341.2,
+   "preview": "Legislation in certain of the countries in which we operate has imposed extensive obligations, and potential monetary fines, on entities like us that are catego"
+  },
+  {
+   "id": "ri45",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 278.4,
+   "preview": "For example, we may be, and other companies currently are, the subject of litigation in the United States and elsewhere alleging copyright infringement in conne"
+  },
+  {
+   "id": "ri4",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 267.9,
+   "preview": "Global economic and business activities have in the past and may continue to face widespread macroeconomic uncertainties, including labor shortages and disrupti"
+  },
+  {
+   "id": "ri20",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 260.0,
+   "preview": "Some of our demographic data may be incomplete or inaccurate. For example, because users self-report their dates of birth, our age-demographic data may differ f"
+  },
+  {
+   "id": "ri38",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 260.0,
+   "preview": "As discussed in these risk factors, substantially all of our network infrastructure is provided by third parties, including Google Cloud and AWS. We also rely o"
+  },
+  {
+   "id": "ri64",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 249.6,
+   "preview": "Reforming the taxation of international businesses has been a priority for policy makers at a global level, and a wide variety of changes have been proposed or "
+  },
+  {
+   "id": "ri65",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 230.0,
+   "preview": "In addition, many jurisdictions and intergovernmental organizations have implemented or are in the process of implementing proposals that have changed (or are l"
+  },
+  {
+   "id": "ri7",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 195.7,
+   "preview": "In addition, we have invested, and expect to continue to invest, in new lines of business, new products, evolving the user experience, and other initiatives to "
+  },
+  {
+   "id": "ri32",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 190.4,
+   "preview": "We are also increasingly using third party AI platforms and tools, and open source AI to operate and accelerate our business. Because the development of AI tool"
+  },
+  {
+   "id": "ri41",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 186.2,
+   "preview": "We have been, are currently, and may in the future be subject to inquiries, investigations, and proceedings instituted by government entities on a variety of to"
+  },
+  {
+   "id": "ri13",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 185.0,
+   "preview": "Our ability to generate non-advertising revenue depends on retaining, expanding, and effectively monetizing our total user base, including by increasing the num"
+  },
+  {
+   "id": "ri9",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 181.0,
+   "preview": "We may not be successful in our strategy and investments for our physical products, which could seriously harm our business. We believe in computing that natura"
+  },
+  {
+   "id": "ri70",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 160.1,
+   "preview": "Some of our demographic data may be incomplete or inaccurate. For example, because users self-report their dates of birth, our age-demographic data may differ f"
+  },
+  {
+   "id": "ri18",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 150.8,
+   "preview": "In particular, severe cyber extortion incidents, including ransomware attacks, are becoming increasingly prevalent. To alleviate the financial, operational, and"
+  },
+  {
+   "id": "ri28",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 143.5,
+   "preview": "We have in the past been subject to enforcement actions, investigations, proceedings, orders, or various government inquiries regarding our data privacy and sec"
+  },
+  {
+   "id": "ri68",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 140.7,
+   "preview": "In addition, extreme price and volume fluctuations in the stock markets have affected and continue to affect many technology companies' stock prices, including "
+  },
+  {
+   "id": "ri16",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 136.8,
+   "preview": "We cannot guarantee we will continue to attract and retain the personnel we need to maintain our competitive position. We face significant competition in hiring"
+  },
+  {
+   "id": "ri22",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 131.1,
+   "preview": "We invest significant resources to proactive technologies and human review to detect and mitigate harms on our platform, including child safety risks, illegal a"
+  },
+  {
+   "id": "ri55",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 126.0,
+   "preview": "Our ability to make principal or interest payments on, or to refinance our senior notes due in 2033 and 2034, or collectively, the Senior Notes, and our convert"
+  },
+  {
+   "id": "ri26",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 123.5,
+   "preview": "Laws and regulations focused on privacy, security, and data protection, including data breach notification laws, personal data privacy laws, consumer protection"
+  },
+  {
+   "id": "ri42",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 116.0,
+   "preview": "Additionally, we may be subject to evolving regulations regarding advertising, particularly those concerning minors, which vary across jurisdictions. In the U.S"
+  },
+  {
+   "id": "ri10",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 114.5,
+   "preview": "The expansion into hardware introduces risks inherent to the consumer electronics sector, including dependence on third-party manufacturers, volatile component "
+  },
+  {
+   "id": "ri63",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 107.2,
+   "preview": "In addition, holders of the Senior Notes have the right to require us to repurchase all or a portion of the Senior Notes on the occurrence of specific kinds of "
+  },
+  {
+   "id": "ri40",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 106.8,
+   "preview": "Spectacles, as an eyewear product, is regulated by the U.S. Food and Drug Administration, or the FDA, and other regulatory agencies around the world, and may, a"
+  },
+  {
+   "id": "ri72",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 96.6,
+   "preview": "As discussed in these risk factors, substantially all of our network infrastructure is provided by third parties, including Google Cloud and AWS. We also rely o"
+  },
+  {
+   "id": "ri48",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 96.0,
+   "preview": "Similarly, because we have a large number of stockholders, class action lawsuits on securities theories typically claim enormous monetary damages in the aggrega"
+  },
+  {
+   "id": "ri39",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 92.8,
+   "preview": "Our products are highly technical and complex. Snapchat, our other products, or products we may introduce in the future, may contain undetected software bugs, h"
+  },
+  {
+   "id": "ri66",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 90.0,
+   "preview": "For U.S. federal income tax purposes, net operating losses arising in tax years beginning after December 31, 2017, may be carried forward indefinitely, but the "
+  },
+  {
+   "id": "md43",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 234.3,
+   "preview": "In April 2020, we entered into a purchase agreement for the sale of an aggregate of $1.0 billion principal amount of convertible senior notes due in 2025. The n"
+  },
+  {
+   "id": "md30",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 208.0,
+   "preview": "Net cash used in financing activities was $848.1 million for the year ended December 31, 2025, compared to net cash used in financing activities of $428.6 milli"
+  },
+  {
+   "id": "md39",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 161.6,
+   "preview": "In May 2022, we entered into a five-year senior unsecured revolving credit facility, or Credit Facility, with certain lenders that allows us to borrow up to $1."
+  },
+  {
+   "id": "md5",
+   "section": "mdna",
+   "kind": "added",
+   "score": 161.0,
+   "preview": "We generate the substantial majority of our revenue through the sale of our advertising products on Snapchat, which include Snap Ads and AR Ads, referred to as "
+  },
+  {
+   "id": "md40",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 153.1,
+   "preview": "In May 2024, we entered into a purchase agreement for the sale of an aggregate of $750.0 million principal amount of convertible senior notes due in 2030. The n"
+  },
+  {
+   "id": "md41",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 153.1,
+   "preview": "In February 2022, we entered into a purchase agreement for the sale of an aggregate of $1.50 billion principal amount of convertible senior notes due in 2028. T"
+  },
+  {
+   "id": "md42",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 153.1,
+   "preview": "In April 2021, we entered into a purchase agreement for the sale of an aggregate of $1.15 billion principal amount of convertible senior notes due in 2027. The "
+  },
+  {
+   "id": "md44",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 153.1,
+   "preview": "In August 2019, we entered into a purchase agreement for the sale of an aggregate of $1.265 billion principal amount of convertible senior notes due in 2026. Th"
+  },
+  {
+   "id": "md15",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 139.1,
+   "preview": "Other income, net for the year ended December 31, 2025 was $68.9 million, compared to other expense, net of $16.8 million for the same period in 2024. Other inc"
+  },
+  {
+   "id": "md22",
+   "section": "mdna",
+   "kind": "added",
+   "score": 129.9,
+   "preview": "As of December 31, 2025 we had $1.05 billion under our revolving credit facility (the \"Credit Facility\"), of which $250.0 million expires in May 2027 and $800.0"
+  },
+  {
+   "id": "md27",
+   "section": "mdna",
+   "kind": "added",
+   "score": 123.5,
+   "preview": "In February 2026, our board of directors authorized an additional stock repurchase program of up to $500 million of our Class A common stock. Repurchases of Cla"
+  },
+  {
+   "id": "md8",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 102.0,
+   "preview": "Revenue for the year ended December 31, 2025 increased $570.0 million compared to the same period in 2024. The increase was driven by a $282.4 million increase "
+  }
+ ],
+ "analyst_stats": {
+  "batches": 7,
+  "failed_batches": 0,
+  "models": {
+   "gemini-3.5-flash-lite": 7
+  }
+ },
+ "verifier_stats": {
+  "checked": 42,
+  "kept": 30,
+  "dropped": 12,
+  "dropped_by_reason": {
+   "immaterial (analyst)": 12
+  }
+ },
+ "findings": [
+  {
+   "change_id": "ri45",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 4,
+   "headline": "New risk disclosure regarding AI copyright litigation",
+   "takeaway": "Snap disclosed potential legal liabilities and injunction risks related to copyright infringement claims arising from AI model training and data acquisition.",
+   "evidence_quote": "For example, we may be, and other companies currently are, the subject of litigation in the United States and elsewhere alleging copyright infringement in connection with the acquisition, distribution, and use of copyrighted materials for AI training as well as potential reproduction of copyrighted materials in AI outputs.",
+   "evidence_side": "new",
+   "section": "risk_factors",
+   "kind": "added",
+   "old": "",
+   "new": "For example, we may be, and other companies currently are, the subject of litigation in the United States and elsewhere alleging copyright infringement in connection with the acquisition, distribution, and use of copyrighted materials for AI training as well as potential reproduction of copyrighted materials in AI outputs. There can be no assurances that favorable final outcomes (e.g., that such actions will be considered fair use) will be obtained in these cases. In addition, plaintiffs may seek, and we may become subject to, preliminary or provisional rulings in the course of any such litigation, including potential preliminary injunctions requiring us to change or cease related features, functionalities, products, or services. We may decide to settle such lawsuits and disputes on terms that are unfavorable to us. Similarly, if any litigation to which we are a party is resolved adversely, we may be subject to an unfavorable judgment that may not be reversed upon appeal. The terms of such a settlement or judgment may require us to change or cease some or all of our operations or pay substantial amounts to the other parties, including statutory damages to large numbers of copyright holders.",
+   "diff_ops": [],
+   "verified": true
+  },
+  {
+   "change_id": "ri38",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 4,
+   "headline": "New third-party AI integration risks added for Perplexity partnership",
+   "takeaway": "Snap added a new risk factor regarding its reliance on third-party AI partners like Perplexity and potential scalability or outage risks.",
+   "evidence_quote": "For example, in December 2025, we entered into a strategic partnership to integrate Perplexity's conversational AI search engine into our platform.",
+   "evidence_side": "new",
+   "section": "risk_factors",
+   "kind": "added",
+   "old": "",
+   "new": "As discussed in these risk factors, substantially all of our network infrastructure is provided by third parties, including Google Cloud and AWS. We also rely on third parties for other technology related services, including certain AI functions. For example, in December 2025, we entered into a strategic partnership to integrate Perplexity's conversational AI search engine into our platform. This and other third-party integrations subject us to several operational and financial risks, particularly as our partners' ability to scale their infrastructure to meet the demands of our global community remains unproven. If Perplexity or other third-party AI providers experience service outages, significant latency, or otherwise fail to scale their systems to meet our traffic demands, users may experience a degraded version of our products and services, which could result in a negative user experience, decreased engagement, and a loss of trust. Furthermore, our ability to recognize revenue from such partnerships may be contingent on specific milestones and actions taken by us and our partners that may be outside of our direct control. These steps may not materialize as expected, on our projected timeline, or at all. In addition, if these partners do not meet their contractual obligations, alter or terminate arrangements, fail to pay, or if our relationships with such partners deteriorate, our business could be seriously harmed. Even if these milestones are reached and the revenue recognized, the integrated features may not deliver the experience we or our community expect. Any disruption or failure in the services we receive from these providers, including as a result of financial or other difficulties faced by these providers, could seriously harm our business.",
+   "diff_ops": [],
+   "verified": true
+  },
+  {
+   "change_id": "ri32",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 4,
+   "headline": "New risk factor added for internal and third-party AI usage",
+   "takeaway": "Snap disclosed new operational and security risks associated with the rapid deployment of internal and third-party AI tools.",
+   "evidence_quote": "We are also increasingly using third party AI platforms and tools, and open source AI to operate and accelerate our business.",
+   "evidence_side": "new",
+   "section": "risk_factors",
+   "kind": "added",
+   "old": "",
+   "new": "We are also increasingly using third party AI platforms and tools, and open source AI to operate and accelerate our business. Because the development of AI tools for business, both internally and at our third party partners, is operating at an accelerated pace, and AI requires access and connections to large volumes of data (including sensitive information), we could experience misconfigurations, errors, bug, vulnerabilities, privacy incidents, security incidents, and AI-specific risks like prompt injection, all of which could result in litigation, regulatory investigations, or enforcements, and require us to expend significant resources, all of which could seriously harm our business. There is also no guarantee that these AI platforms and tools will provide the intended benefits to our business.",
+   "diff_ops": [],
+   "verified": true
+  },
+  {
+   "change_id": "ri68",
+   "material": true,
+   "category": "BUSINESS_UPDATE",
+   "severity": 4,
+   "headline": "New securities class action lawsuit disclosed regarding ad platform change",
+   "takeaway": "Snap disclosed that while its 2021 ATT lawsuit was settled, a new securities class action was filed in August 2025 concerning an ad platform change that impacted early 2025 revenue.",
+   "evidence_quote": "In August 2025, we, and certain of our officers, were named as defendants in a federal securities class action lawsuit in federal court purportedly brought on behalf of purchasers of our Class A common stock.",
+   "evidence_side": "new",
+   "section": "risk_factors",
+   "kind": "modified",
+   "old": "In addition, extreme price and volume fluctuations in the stock markets have affected and continue to affect many technology companies' stock prices, including ours. Often, their stock prices have fluctuated in ways unrelated or disproportionate to the companies' operating performance. In the past, stockholders have filed securities class-action litigation following periods of market volatility. For example, in November 2021, we, and certain of our officers, were named as defendants in a securities class-action lawsuit in federal court purportedly brought on behalf of purchasers of our Class A common stock. The lawsuit alleges that we and certain of our officers made false or misleading statements and omissions concerning the impact that Apple's ATT framework would have on our business. We believe we have meritorious defenses to this lawsuit, but an unfavorable outcome could seriously harm our business. Any litigation could subject us to substantial costs, divert resources and the attention of management from our business, and seriously harm our business.",
+   "new": "In addition, extreme price and volume fluctuations in the stock markets have affected and continue to affect many technology companies' stock prices, including ours. Often, their stock prices have fluctuated in ways unrelated or disproportionate to the companies' operating performance. In the past, stockholders have filed securities class action litigation following periods of market volatility. For example, in November 2021, we, and certain of our officers, were named as defendants in a securities class action lawsuit in federal court purportedly brought on behalf of purchasers of our Class A common stock. The lawsuit alleges that we and certain of our officers made false or misleading statements and omissions concerning the impact that Apple's ATT framework would have on our business. This lawsuit was recently settled, although that settlement is subject to court approval. In August 2025, we, and certain of our officers, were named as defendants in a federal securities class action lawsuit in federal court purportedly brought on behalf of purchasers of our Class A common stock. The lawsuit alleges that we and certain of our officers made false or misleading statements concerning an ad platform change that impacted revenue in the first half of 2025. Any litigation could subject us to substantial costs, divert resources and the attention of management from our business, and seriously harm our business.",
+   "diff_ops": [
+    [
+     "=",
+     "In addition, extreme price and volume fluctuations in the stock markets have affected and continue to affect many technology companies' stock prices, including ours. Often, their stock prices have fluctuated in ways unrelated or disproportionate to the companies' operating performance. In the past, stockholders have filed securities"
+    ],
+    [
+     "-",
+     "class-action"
+    ],
+    [
+     "+",
+     "class action"
+    ],
+    [
+     "=",
+     "litigation following periods of market volatility. For example, in November 2021, we, and certain of our officers, were named as defendants in a securities"
+    ],
+    [
+     "-",
+     "class-action"
+    ],
+    [
+     "+",
+     "class action"
+    ],
+    [
+     "=",
+     "lawsuit in federal court purportedly brought on behalf of purchasers of our Class A common stock. The lawsuit alleges that we and certain of our officers made false or misleading statements and omissions concerning the impact that Apple's ATT framework would have on our business."
+    ],
+    [
+     "-",
+     "We believe"
+    ],
+    [
+     "+",
+     "This lawsuit was recently settled, although that settlement is subject to court approval. In August 2025, we, and certain of our officers, were named as defendants in a federal securities class action lawsuit in federal court purportedly brought on behalf of purchasers of our Class A common stock. The lawsuit alleges that"
+    ],
+    [
+     "=",
+     "we"
+    ],
+    [
+     "-",
+     "have meritorious defenses to this lawsuit, but"
+    ],
+    [
+     "+",
+     "and certain of our officers made false or misleading statements concerning"
+    ],
+    [
+     "=",
+     "an"
+    ],
+    [
+     "-",
+     "unfavorable outcome could seriously harm our business."
+    ],
+    [
+     "+",
+     "ad platform change that impacted revenue in the first half of 2025."
+    ],
+    [
+     "=",
+     "Any litigation could subject us to substantial costs, divert resources and the attention of management from our business, and seriously harm our business."
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "change_id": "ri48",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 4,
+   "headline": "New securities class action lawsuit disclosed",
+   "takeaway": "A new federal securities class action lawsuit was filed in August 2025 alleging misleading statements concerning an ad platform change.",
+   "evidence_quote": "In August 2025, we, and certain of our officers, were named as defendants in a federal securities class action lawsuit in federal court purportedly brought on behalf of purchasers of our Class A common stock.",
+   "evidence_side": "new",
+   "section": "risk_factors",
+   "kind": "modified",
+   "old": "Similarly, because we have a large number of stockholders, class-action lawsuits on securities theories typically claim enormous monetary damages in the aggregate even if the alleged loss per stockholder is small. For example, in November 2021, we, and certain of our officers, were named as defendants in a securities class-action lawsuit in federal court purportedly brought on behalf of purchasers of our Class A common stock. The lawsuit alleges that we and certain of our officers made false or misleading statements and omissions concerning the impact that Apple's App Tracking Transparency, or ATT, framework would have on our business.",
+   "new": "Similarly, because we have a large number of stockholders, class action lawsuits on securities theories typically claim enormous monetary damages in the aggregate even if the alleged loss per stockholder is small. For example, in November 2021, we, and certain of our officers, were named as defendants in a securities class action lawsuit in federal court purportedly brought on behalf of purchasers of our Class A common stock. The lawsuit alleges that we and certain of our officers made false or misleading statements and omissions concerning the impact that Apple's App Tracking Transparency, or ATT, framework would have on our business. This lawsuit was recently settled, although that settlement is subject to court approval. If the settlement is not approved, we will continue to litigate the case. In August 2025, we, and certain of our officers, were named as defendants in a federal securities class action lawsuit in federal court purportedly brought on behalf of purchasers of our Class A common stock. The lawsuit alleges that we and certain of our officers made false or misleading statements concerning an ad platform change that impacted revenue in the first half of 2025.",
+   "diff_ops": [
+    [
+     "=",
+     "Similarly, because we have a large number of stockholders,"
+    ],
+    [
+     "-",
+     "class-action"
+    ],
+    [
+     "+",
+     "class action"
+    ],
+    [
+     "=",
+     "lawsuits on securities theories typically claim enormous monetary damages in the aggregate even if the alleged loss per stockholder is small. For example, in November 2021, we, and certain of our officers, were named as defendants in a securities"
+    ],
+    [
+     "-",
+     "class-action"
+    ],
+    [
+     "+",
+     "class action"
+    ],
+    [
+     "=",
+     "lawsuit in federal court purportedly brought on behalf of purchasers of our Class A common stock. The lawsuit alleges that we and certain of our officers made false or misleading statements and omissions concerning the impact that Apple's App Tracking Transparency, or ATT, framework would have on our business."
+    ],
+    [
+     "+",
+     "This lawsuit was recently settled, although that settlement is subject to court approval. If the settlement is not approved, we will continue to litigate the case. In August 2025, we, and certain of our officers, were named as defendants in a federal securities class action lawsuit in federal court purportedly brought on behalf of purchasers of our Class A common stock. The lawsuit alleges that we and certain of our officers made false or misleading statements concerning an ad platform change that impacted revenue in the first half of 2025."
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "change_id": "ri11",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 3,
+   "headline": "New risk disclosure regarding augmented reality investments and regulations",
+   "takeaway": "Snap added a risk disclosure highlighting regulatory, compliance, and diversion risks associated with its significant investments in augmented reality and physical hardware products.",
+   "evidence_quote": "We may be unsuccessful in our research and product development efforts, including if we are unable to develop relationships with key participants in the augmented reality ecosystem or to develop products that operate effectively with adjacent technologies, products, systems, networks, or standards.",
+   "evidence_side": "new",
+   "section": "risk_factors",
+   "kind": "added",
+   "old": "",
+   "new": "We may be unsuccessful in our research and product development efforts, including if we are unable to develop relationships with key participants in the augmented reality ecosystem or to develop products that operate effectively with adjacent technologies, products, systems, networks, or standards. Our efforts in our physical products may also divert resources and management attention from other parts of our business. We expect to continue to make significant investments in augmented reality and other related technologies to support these efforts, and our ability to support these efforts is dependent on other parts of our business. In addition, as these initiatives evolve, we may be subject to a variety of current or new laws and regulations in the U.S. and internationally, including in the areas of privacy, security, safety, ecodesign, AI, competition, content regulation, tariffs, export controls, consumer protection, and e-commerce, which may delay or impede the development of our products and services, increase our operating costs, require significant management attention, or otherwise seriously harm our business. These may also include consumer finance regulation and other consumer protection laws that inhibit our ability to implement our preferred distribution models for our physical products in some countries. As a result of these and other factors, our strategy for and investments in our physical products, including wearables, may not be successful in the foreseeable future, or at all, which could seriously harm our business.",
+   "diff_ops": [],
+   "verified": true
+  },
+  {
+   "change_id": "ri31",
+   "material": true,
+   "category": "ESCALATED",
+   "severity": 3,
+   "headline": "Expanded AI regulatory scrutiny and investigation risks",
+   "takeaway": "Snap expanded its AI risk disclosures to explicitly mention potential regulatory investigations, generative AI features, and potential product restrictions or mandatory retraining.",
+   "evidence_quote": "We and our partners are, have been, and could in the future be subject to governmental and regulatory investigations and inquiries relating to the use and operation of AI, including the use and provision of generative AI in our products and services.",
+   "evidence_side": "new",
+   "section": "risk_factors",
+   "kind": "modified",
+   "old": "AI development, deployment, training, use, safety, and personal data processing is subject to new and evolving privacy and data security laws, as well as increasing AI laws and review by various governmental and regulatory agencies. We are, have been, and could in the future be subject to regulatory inquiries relating to the use and operation of AI. While such regulatory inquiries have not adversely impacted our business to date, given the current unsettled nature of the legal and regulatory environment surrounding AI, our or our partners' AI development, deployment, training, use, safety, and personal data processing of AI could subject us to further regulatory inquiries or actions, which could result in product restrictions, fines and penalties, equitable remedies such as requirements to retrain or disgorge our AI, as well as litigation and reputational harm, any of which could seriously harm our business and require us to expend significant resources. Such consequences, if imposed, may also make it harder for us to use AI in our product and services, or internally in our business operations, which could seriously harm our business. Furthermore, certain enacted and proposed regulations related to AI could impose onerous obligations on our business, products, and services, including restrictions on or transparency obligations with respect to the training and use of AI-related systems, and obligations relating to labeling and provenance of AI-generated content. If applicable, such obligations may require us to change our products or business practices in order to comply. Additionally, if our AI products fail to perform as intended, or produce outputs that are harmful, misleading, inaccurate, or biased, in addition to the risks above, our business may be harmed.",
+   "new": "AI development, deployment, training, use, safety, and personal data processing is subject to new and evolving privacy and data security laws, as well as increasing AI laws and review by various federal, state, and foreign legislative and regulatory bodies. Further, countries and states are applying their data and consumer protection laws to AI technologies, and particularly generative AI and interactive chatbots. We and our partners are, have been, and could in the future be subject to governmental and regulatory investigations and inquiries relating to the use and operation of AI, including the use and provision of generative AI in our products and services. While such regulatory inquiries have not adversely impacted our business to date, given the current unsettled nature of the legal and regulatory environment surrounding AI, our or our partners' AI development, deployment, training, use, safety, and personal data processing of AI could subject us to further regulatory inquiries or actions, which could result in product restrictions, fines and penalties, equitable remedies such as requirements to retrain or disgorge our AI, as well as litigation and reputational harm, any of which could seriously harm our business and require us to expend significant resources. Such consequences, if imposed or threatened, may also make it harder for us to use and provide AI in our product and services, or internally in our business operations, which could seriously harm our business. Furthermore, certain enacted and proposed regulations related to AI could impose onerous obligations on our business, products, and services, including restrictions on or transparency obligations with respect to the training and use of AI-related systems, and obligations relating to labeling, detection and provenance of AI-generated content. If applicable, such obligations may, and in the case of the EU AI Act will, require us to change our products or business practices in order to comply. Individuals are also increasingly aware of and resistant to the use of their personal data in AI systems and for AI training, which could limit our and our partners' ability to develop, deploy, train, and ensure the safety of our AI products and services, and if we fail to provide adequate transparency to users, we could lose the trust of our users, be subject to litigation or regulatory enforcement, or other harms to our business. Additionally, if our or our partners' AI products and services fail to perform as intended, or produce outputs that are illegal, harmful, toxic, misleading, inaccurate, or biased, or contain deepfakes or misinformation, infringe third party rights, or cause privacy or security incidents or safety-related harms, in addition to the risks above, our business and reputation may be harmed. There is also particular attention from federal, state, and foreign legislative and regulatory bodies regarding use of, and perceived harms of, AI by vulnerable populations, including teens, which has and could lead to laws and regulations that restrict our or our partners' ability to provide our products and services to certain groups, require material changes to our products and services or specific safety guarantees over AI outputs, or impose liability for the outputs of AI that may not be deterministic, any of which could be challenging to comply with, harm our business, require significant resources, or lead to litigation or fines.",
+   "diff_ops": [
+    [
+     "=",
+     "AI development, deployment, training, use, safety, and personal data processing is subject to new and evolving privacy and data security laws, as well as increasing AI laws and review by various"
+    ],
+    [
+     "-",
+     "governmental"
+    ],
+    [
+     "+",
+     "federal, state, and foreign legislative"
+    ],
+    [
+     "=",
+     "and regulatory"
+    ],
+    [
+     "-",
+     "agencies."
+    ],
+    [
+     "+",
+     "bodies. Further, countries and states are applying their data and consumer protection laws to AI technologies, and particularly generative AI and interactive chatbots."
+    ],
+    [
+     "=",
+     "We"
+    ],
+    [
+     "+",
+     "and our partners"
+    ],
+    [
+     "=",
+     "are, have been, and could in the future be subject to"
+    ],
+    [
+     "+",
+     "governmental and"
+    ],
+    [
+     "=",
+     "regulatory"
+    ],
+    [
+     "+",
+     "investigations and"
+    ],
+    [
+     "=",
+     "inquiries relating to the use and operation of"
+    ],
+    [
+     "-",
+     "AI."
+    ],
+    [
+     "+",
+     "AI, including the use and provision of generative AI in our products and services."
+    ],
+    [
+     "=",
+     "While such regulatory inquiries have not adversely impacted our business to date, given the current unsettled nature of the legal and regulatory environment surrounding AI, our or our partners' AI development, deployment, training, use, safety, and personal data processing of AI could subject us to further regulatory inquiries or actions, which could result in product restrictions, fines and penalties, equitable remedies such as requirements to retrain or disgorge our AI, as well as litigation and reputational harm, any of which could seriously harm our business and require us to expend significant resources. Such consequences, if"
+    ],
+    [
+     "-",
+     "imposed,"
+    ],
+    [
+     "+",
+     "imposed or threatened,"
+    ],
+    [
+     "=",
+     "may also make it harder for us to use"
+    ],
+    [
+     "+",
+     "and provide"
+    ],
+    [
+     "=",
+     "AI in our product and services, or internally in our business operations, which could seriously harm our business. Furthermore, certain enacted and proposed regulations related to AI could impose onerous obligations on our business, products, and services, including restrictions on or transparency obligations with respect to the training and use of AI-related systems, and obligations relating to"
+    ],
+    [
+     "-",
+     "labeling"
+    ],
+    [
+     "+",
+     "labeling, detection"
+    ],
+    [
+     "=",
+     "and provenance of AI-generated content. If applicable, such obligations"
+    ],
+    [
+     "-",
+     "may"
+    ],
+    [
+     "+",
+     "may, and in the case of the EU AI Act will,"
+    ],
+    [
+     "=",
+     "require us to change our products or business practices in order to comply."
+    ],
+    [
+     "+",
+     "Individuals are also increasingly aware of and resistant to the use of their personal data in AI systems and for AI training, which could limit our and our partners' ability to develop, deploy, train, and ensure the safety of our AI products and services, and if we fail to provide adequate transparency to users, we could lose the trust of our users, be subject to litigation or regulatory enforcement, or other harms to our business."
+    ],
+    [
+     "=",
+     "Additionally, if our"
+    ],
+    [
+     "+",
+     "or our partners'"
+    ],
+    [
+     "=",
+     "AI products"
+    ],
+    [
+     "+",
+     "and services"
+    ],
+    [
+     "=",
+     "fail to perform as intended, or produce outputs that are"
+    ],
+    [
+     "+",
+     "illegal,"
+    ],
+    [
+     "=",
+     "harmful,"
+    ],
+    [
+     "+",
+     "toxic,"
+    ],
+    [
+     "=",
+     "misleading, inaccurate, or biased,"
+    ],
+    [
+     "+",
+     "or contain deepfakes or misinformation, infringe third party rights, or cause privacy or security incidents or safety-related harms,"
+    ],
+    [
+     "=",
+     "in addition to the risks above, our business"
+    ],
+    [
+     "+",
+     "and reputation"
+    ],
+    [
+     "=",
+     "may be harmed."
+    ],
+    [
+     "+",
+     "There is also particular attention from federal, state, and foreign legislative and regulatory bodies regarding use of, and perceived harms of, AI by vulnerable populations, including teens, which has and could lead to laws and regulations that restrict our or our partners' ability to provide our products and services to certain groups, require material changes to our products and services or specific safety guarantees over AI outputs, or impose liability for the outputs of AI that may not be deterministic, any of which could be challenging to comply with, harm our business, require significant resources, or lead to litigation or fines."
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "change_id": "ri25",
+   "material": true,
+   "category": "ESCALATED",
+   "severity": 3,
+   "headline": "Increased legal obligations and safety rules regarding teens",
+   "takeaway": "Snap strengthened its online safety risk disclosure to account for emerging restrictions, age-gating laws, and legally binding codes targeting teen usage.",
+   "evidence_quote": "Numerous laws, regulations, and legally-binding codes focused on online safety and protection of teens' privacy online have and may in the future require us to materially change our services and incur costs to do so.",
+   "evidence_side": "new",
+   "section": "risk_factors",
+   "kind": "modified",
+   "old": "Legislation in certain of the countries in which we operate has imposed extensive obligations, and potential monetary fines, on entities like us that are categorized in various contexts as online service providers (including, as the case may be, social media platforms, electronic communications providers, or other similar categorizations) who enable the sharing of user\u2010generated content, to identify, mitigate, and manage the risks of harm to users from illegal and harmful content, such as terrorism, child sexual exploitation and abuse, and harassment or stalking. In addition, the privacy of teens' personal data collected online, and use of commercial websites, applications, online services, or other interactive platforms, generally, are also becoming increasingly scrutinized. Regulations focused on online safety and protection of teens' privacy online have and may in the future require us to change our services and incur costs to do so. Moreover, various laws to restrict or govern the use of commercial websites, applications, online services, or other interactive platforms by teens have passed or have been proposed, including laws prohibiting certain teen age groups from accessing social media, restricting advertising to teens, requiring age verification, requiring default teen safeguards, requiring warning labels, limiting the use of minors' personal data, and requiring parental consent or providing for other parental controls or rights. These laws may be, or in some cases already have been, subject to legal challenges and changing interpretations, which may further complicate our efforts to comply with laws applicable to us. These new laws may result in restrictions on the use of certain of our products or services by teens, the inability to offer certain products and services to teens, decrease DAUs or user engagement in those jurisdictions, require changes to our products and services to achieve compliance, decrease our advertising and subscription revenue, and increase legal risk and compliance costs for us and our third-party partners, any of which could seriously harm our business.",
+   "new": "Legislation in certain of the countries in which we operate has imposed extensive obligations, and potential monetary fines, on entities like us that are categorized in various contexts as online service providers (including, as the case may be, social media platforms, electronic communications providers, interactive computer services, or other similar categorizations) who enable the sharing of user\u2010generated content, to identify, mitigate, manage, and in some cases prevent the risks of harm to users, including from illegal or harmful content (like terrorism) or behavior, child sexual exploitation and abuse, physical violence, bullying, and harassment or stalking. In addition, the privacy of teens' personal data collected online, and use of commercial websites, applications, online services, or other interactive platforms, generally, are also becoming increasingly scrutinized. Numerous laws, regulations, and legally-binding codes focused on online safety and protection of teens' privacy online have and may in the future require us to materially change our services and incur costs to do so. Moreover, various laws to restrict or govern the use of commercial websites, applications, online services, or other interactive platforms by teens have been proposed, passed, and implemented, including laws prohibiting certain teen age groups from accessing online services, including social media, restricting advertising to teens, requiring various levels of age assurance or verification, requiring default safeguards and imposing an express or implied duty of care, requiring warning labels or time-based access restrictions, requiring age ratings for purchases of our products and services, limiting the use and sharing of minors' personal data, and requiring parental consent or attestation or providing for other parental controls or rights. For example, in December 2025, Australia implemented the Australia Online Safety Amendment (Social Media Minimum Age) Act 2024, which prohibits social media accounts for minors under 16. These laws may be, or in some cases already have been, subject to legal challenges and changing interpretations, which may further complicate our efforts to comply with laws applicable to us. These new laws may result in restrictions on the use of certain of our products or services by teens, result in the inability to offer certain products and services to teens, cause significant friction when teens try to access or use our products and services, decrease DAUs or user engagement in those jurisdictions, require changes to our products and services to achieve compliance, require us to use and incur the costs of certain age assurance and verified parental consent providers, decrease our advertising and subscription revenue, increase legal risk and compliance costs for us and our third-party partners, negatively impact our reputation, and distract management, any of which could seriously harm our business. These laws also allow for substantial statutory fines for noncompliance and, in some instances, provide for civil penalties and a private right of action for violations, which may increase the likelihood and cost of regulatory actions and litigation under these laws, and could seriously harm our business.",
+   "diff_ops": [
+    [
+     "=",
+     "Legislation in certain of the countries in which we operate has imposed extensive obligations, and potential monetary fines, on entities like us that are categorized in various contexts as online service providers (including, as the case may be, social media platforms, electronic communications providers,"
+    ],
+    [
+     "+",
+     "interactive computer services,"
+    ],
+    [
+     "=",
+     "or other similar categorizations) who enable the sharing of user\u2010generated content, to identify, mitigate,"
+    ],
+    [
+     "+",
+     "manage,"
+    ],
+    [
+     "=",
+     "and"
+    ],
+    [
+     "-",
+     "manage"
+    ],
+    [
+     "+",
+     "in some cases prevent"
+    ],
+    [
+     "=",
+     "the risks of harm to"
+    ],
+    [
+     "-",
+     "users"
+    ],
+    [
+     "+",
+     "users, including"
+    ],
+    [
+     "=",
+     "from illegal"
+    ],
+    [
+     "-",
+     "and"
+    ],
+    [
+     "+",
+     "or"
+    ],
+    [
+     "=",
+     "harmful"
+    ],
+    [
+     "-",
+     "content, such as terrorism,"
+    ],
+    [
+     "+",
+     "content (like terrorism) or behavior,"
+    ],
+    [
+     "=",
+     "child sexual exploitation and abuse,"
+    ],
+    [
+     "+",
+     "physical violence, bullying,"
+    ],
+    [
+     "=",
+     "and harassment or stalking. In addition, the privacy of teens' personal data collected online, and use of commercial websites, applications, online services, or other interactive platforms, generally, are also becoming increasingly scrutinized."
+    ],
+    [
+     "-",
+     "Regulations"
+    ],
+    [
+     "+",
+     "Numerous laws, regulations, and legally-binding codes"
+    ],
+    [
+     "=",
+     "focused on online safety and protection of teens' privacy online have and may in the future require us to"
+    ],
+    [
+     "+",
+     "materially"
+    ],
+    [
+     "=",
+     "change our services and incur costs to do so. Moreover, various laws to restrict or govern the use of commercial websites, applications, online services, or other interactive platforms by teens have"
+    ],
+    [
+     "-",
+     "passed or have"
+    ],
+    [
+     "=",
+     "been proposed,"
+    ],
+    [
+     "+",
+     "passed, and implemented,"
+    ],
+    [
+     "=",
+     "including laws prohibiting certain teen age groups from accessing"
+    ],
+    [
+     "+",
+     "online services, including"
+    ],
+    [
+     "=",
+     "social media, restricting advertising to teens, requiring"
+    ],
+    [
+     "+",
+     "various levels of"
+    ],
+    [
+     "=",
+     "age"
+    ],
+    [
+     "+",
+     "assurance or"
+    ],
+    [
+     "=",
+     "verification, requiring default"
+    ],
+    [
+     "-",
+     "teen safeguards,"
+    ],
+    [
+     "+",
+     "safeguards and imposing an express or implied duty of care,"
+    ],
+    [
+     "=",
+     "requiring warning"
+    ],
+    [
+     "-",
+     "labels,"
+    ],
+    [
+     "+",
+     "labels or time-based access restrictions, requiring age ratings for purchases of our products and services,"
+    ],
+    [
+     "=",
+     "limiting the use"
+    ],
+    [
+     "+",
+     "and sharing"
+    ],
+    [
+     "=",
+     "of minors' personal data, and requiring parental consent or"
+    ],
+    [
+     "+",
+     "attestation or"
+    ],
+    [
+     "=",
+     "providing for other parental controls or rights."
+    ],
+    [
+     "+",
+     "For example, in December 2025, Australia implemented the Australia Online Safety Amendment (Social Media Minimum Age) Act 2024, which prohibits social media accounts for minors under 16."
+    ],
+    [
+     "=",
+     "These laws may be, or in some cases already have been, subject to legal challenges and changing interpretations, which may further complicate our efforts to comply with laws applicable to us. These new laws may result in restrictions on the use of certain of our products or services by teens,"
+    ],
+    [
+     "+",
+     "result in"
+    ],
+    [
+     "=",
+     "the inability to offer certain products and services to teens,"
+    ],
+    [
+     "+",
+     "cause significant friction when teens try to access or use our products and services,"
+    ],
+    [
+     "=",
+     "decrease DAUs or user engagement in those jurisdictions, require changes to our products and services to achieve compliance,"
+    ],
+    [
+     "+",
+     "require us to use and incur the costs of certain age assurance and verified parental consent providers,"
+    ],
+    [
+     "=",
+     "decrease our advertising and subscription revenue,"
+    ],
+    [
+     "-",
+     "and"
+    ],
+    [
+     "=",
+     "increase legal risk and compliance costs for us and our third-party partners,"
+    ],
+    [
+     "+",
+     "negatively impact our reputation, and distract management,"
+    ],
+    [
+     "=",
+     "any of which could seriously harm our business."
+    ],
+    [
+     "+",
+     "These laws also allow for substantial statutory fines for noncompliance and, in some instances, provide for civil penalties and a private right of action for violations, which may increase the likelihood and cost of regulatory actions and litigation under these laws, and could seriously harm our business."
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "change_id": "ri4",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 3,
+   "headline": "Added macro risk disclosure on tariffs and trade friction",
+   "takeaway": "Snap introduced a dedicated risk factor addressing potential headwinds from global macroeconomic volatility, supply chain disruptions, and newly imposed trade tariffs.",
+   "evidence_quote": "Global economic and business activities have in the past and may continue to face widespread macroeconomic uncertainties, including labor shortages and disruptions, supply chain disruptions, banking instability, tariffs and retaliatory countermeasures, inflation, fluctuating interest rates, and recession risks, which may continue for an extended period, and some of which have adversely impacted, and may continue to adversely impact, many aspects of our business.",
+   "evidence_side": "new",
+   "section": "risk_factors",
+   "kind": "added",
+   "old": "",
+   "new": "Global economic and business activities have in the past and may continue to face widespread macroeconomic uncertainties, including labor shortages and disruptions, supply chain disruptions, banking instability, tariffs and retaliatory countermeasures, inflation, fluctuating interest rates, and recession risks, which may continue for an extended period, and some of which have adversely impacted, and may continue to adversely impact, many aspects of our business. For example, tariffs recently imposed by the United States, continued threats of new or increased tariffs, sanctions, trade restrictions and trade barriers, and ongoing changes in the United States and foreign government trade policies, including potential modifications to existing trade agreements, have created volatility in the global capital markets, have had and may continue to have a generally disruptive impact on the global economy, and could have further global economic consequences, including disruptions of the global supply chain.",
+   "diff_ops": [],
+   "verified": true
+  },
+  {
+   "change_id": "ri64",
+   "material": true,
+   "category": "BUSINESS_UPDATE",
+   "severity": 3,
+   "headline": "Updated tax disclosures regarding 2025 OBBBA and R&E deductibility",
+   "takeaway": "Snap updated its tax risk factors to reflect the enactment of the One Big Beautiful Bill Act (OBBBA) in 2025 and its impact on domestic R&E deductions.",
+   "evidence_quote": "Legislation commonly referred to as the One Big Beautiful Bill Act, or the OBBBA, enacted in 2025, the Inflation Reduction Act, or the IRA, enacted in 2022, and the Tax Cuts and Jobs Act enacted in 2017, made many significant changes to the U.S. Internal Revenue Code of 1986, as amended, or the Code.",
+   "evidence_side": "new",
+   "section": "risk_factors",
+   "kind": "modified",
+   "old": "Reforming the taxation of international businesses has been a priority for politicians at a global level, and a wide variety of changes have been proposed or enacted. Due to the large and expanding scale of our international business activities, any changes in the taxation of such activities may increase our tax expense, the amount of taxes we pay, or both, and seriously harm our business. For example, legislation commonly referred to as the Tax Cuts and Jobs Act, which was enacted in December 2017, significantly reformed the U.S. Internal Revenue Code of 1986, as amended, or the Code. The Tax Cuts and Jobs Act put into effect significant changes to U.S. taxation of international business activities, including lowering U.S. federal corporate income tax rates, changing the utilization of future net operating loss carryforwards, allowing certain capital expenditures to be expensed, eliminating the option to currently deduct research and development expenditures and requiring taxpayers to capitalize and amortize U.S.-based and non-U.S.-based research and development expenditures over five and fifteen years, respectively. In August 2022, the Inflation Reduction Act, or the IRA, was enacted, the provisions of which include a minimum tax equal to 15% of the adjusted financial statement income of certain large corporations, as well as a 1% excise tax on certain share buybacks by public corporations that would be imposed on such corporations. It is possible that changes or interpretations under the Tax Cuts and Jobs Act, the IRA, or other tax legislation, or the enactment of new tax legislation, could increase our future tax liability, which could in turn adversely impact our business and future profitability.",
+   "new": "Reforming the taxation of international businesses has been a priority for policy makers at a global level, and a wide variety of changes have been proposed or enacted. Due to the large and expanding scale of our international business activities, any changes in the taxation of such activities may increase our tax expense, the amount of taxes we pay, or both, and seriously harm our business. Legislation commonly referred to as the One Big Beautiful Bill Act, or the OBBBA, enacted in 2025, the Inflation Reduction Act, or the IRA, enacted in 2022, and the Tax Cuts and Jobs Act enacted in 2017, made many significant changes to the U.S. Internal Revenue Code of 1986, as amended, or the Code. For example, the Tax Cuts and Jobs Act required taxpayers to capitalize and amortize U.S.-based and non-U.S.-based research and experimental, or R&E, expenditures, over five and fifteen years, respectively. The OBBBA restored the deductibility of domestic R&E expenditures in the year incurred for tax years beginning after December 31, 2024, but retained the capitalization and amortization requirement for foreign R&E expenditures. In addition, the provisions of the IRA include a minimum tax equal to 15% of the adjusted financial statement income of certain large corporations, as well as a 1% excise tax on certain share buybacks by public corporations that is imposed on such corporations. Future guidance from the Internal Revenue Service and other tax authorities with respect to any legislation may affect us, and certain aspects of such legislation could be repealed or modified in future legislation or sunset in future years. It is possible that changes in or interpretations under the OBBBA, the Tax Cuts and Jobs Act, the IRA, or other tax legislation, or the enactment of new tax legislation, could increase our future tax liability, which could in turn adversely impact our business and future profitability.",
+   "diff_ops": [
+    [
+     "=",
+     "Reforming the taxation of international businesses has been a priority for"
+    ],
+    [
+     "-",
+     "politicians"
+    ],
+    [
+     "+",
+     "policy makers"
+    ],
+    [
+     "=",
+     "at a global level, and a wide variety of changes have been proposed or enacted. Due to the large and expanding scale of our international business activities, any changes in the taxation of such activities may increase our tax expense, the amount of taxes we pay, or both, and seriously harm our business."
+    ],
+    [
+     "-",
+     "For example, legislation"
+    ],
+    [
+     "+",
+     "Legislation"
+    ],
+    [
+     "=",
+     "commonly referred to as the"
+    ],
+    [
+     "+",
+     "One Big Beautiful Bill Act, or the OBBBA, enacted in 2025, the Inflation Reduction Act, or the IRA, enacted in 2022, and the"
+    ],
+    [
+     "=",
+     "Tax Cuts and Jobs"
+    ],
+    [
+     "-",
+     "Act, which was"
+    ],
+    [
+     "+",
+     "Act"
+    ],
+    [
+     "=",
+     "enacted in"
+    ],
+    [
+     "-",
+     "December"
+    ],
+    [
+     "=",
+     "2017,"
+    ],
+    [
+     "-",
+     "significantly reformed"
+    ],
+    [
+     "+",
+     "made many significant changes to"
+    ],
+    [
+     "=",
+     "the U.S. Internal Revenue Code of 1986, as amended, or the Code."
+    ],
+    [
+     "-",
+     "The"
+    ],
+    [
+     "+",
+     "For example, the"
+    ],
+    [
+     "=",
+     "Tax Cuts and Jobs Act"
+    ],
+    [
+     "-",
+     "put into effect significant changes to U.S. taxation of international business activities, including lowering U.S. federal corporate income tax rates, changing the utilization of future net operating loss carryforwards, allowing certain capital expenditures to be expensed, eliminating the option to currently deduct research and development expenditures and requiring"
+    ],
+    [
+     "+",
+     "required"
+    ],
+    [
+     "=",
+     "taxpayers to capitalize and amortize U.S.-based and non-U.S.-based research and"
+    ],
+    [
+     "-",
+     "development expenditures"
+    ],
+    [
+     "+",
+     "experimental, or R&E, expenditures,"
+    ],
+    [
+     "=",
+     "over five and fifteen years, respectively."
+    ],
+    [
+     "+",
+     "The OBBBA restored the deductibility of domestic R&E expenditures in the year incurred for tax years beginning after December 31, 2024, but retained the capitalization and amortization requirement for foreign R&E expenditures."
+    ],
+    [
+     "=",
+     "In"
+    ],
+    [
+     "-",
+     "August 2022, the Inflation Reduction Act, or the IRA, was enacted,"
+    ],
+    [
+     "+",
+     "addition,"
+    ],
+    [
+     "=",
+     "the provisions of"
+    ],
+    [
+     "-",
+     "which"
+    ],
+    [
+     "+",
+     "the IRA"
+    ],
+    [
+     "=",
+     "include a minimum tax equal to 15% of the adjusted financial statement income of certain large corporations, as well as a 1% excise tax on certain share buybacks by public corporations that"
+    ],
+    [
+     "-",
+     "would be"
+    ],
+    [
+     "+",
+     "is"
+    ],
+    [
+     "=",
+     "imposed on such corporations."
+    ],
+    [
+     "+",
+     "Future guidance from the Internal Revenue Service and other tax authorities with respect to any legislation may affect us, and certain aspects of such legislation could be repealed or modified in future legislation or sunset in future years."
+    ],
+    [
+     "=",
+     "It is possible that changes"
+    ],
+    [
+     "+",
+     "in"
+    ],
+    [
+     "=",
+     "or interpretations under"
+    ],
+    [
+     "+",
+     "the OBBBA,"
+    ],
+    [
+     "=",
+     "the Tax Cuts and Jobs Act, the IRA, or other tax legislation, or the enactment of new tax legislation, could increase our future tax liability, which could in turn adversely impact our business and future profitability."
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "change_id": "ri41",
+   "material": true,
+   "category": "BUSINESS_UPDATE",
+   "severity": 3,
+   "headline": "Update on FTC and DOJ review of My AI feature",
+   "takeaway": "Snap updated the status of regulatory scrutiny regarding My AI, noting that the DOJ did not act on the referred complaint within the statutory timeframe.",
+   "evidence_quote": "The DOJ did not act on the referred complaint within the time defined by statute, thereby returning the complaint to the FTC",
+   "evidence_side": "new",
+   "section": "risk_factors",
+   "kind": "modified",
+   "old": "We have been, are currently, and may in the future be subject to inquiries, investigations, and proceedings instituted by government entities on a variety of topics, including data privacy, AI, safety, law enforcement, consumer protection, civil rights, content moderation, and the use of our platform for illegal purposes. We regularly report information about our business to federal, state, and foreign regulators in the ordinary course of operations and have, and may in the future, receive additional requests for information regarding our business practices. These actions, including any potential unfavorable outcomes, and our compliance with any associated regulatory orders, consent decrees, or settlements, may require us to change our products, product offerings and features, policies or practices, subject us to substantial monetary fines or other penalties or sanctions, result in increased operating costs, divert management's attention, harm our reputation, and require us to incur significant legal and other expenses, any of which could seriously harm our business. For example, in January 2025, the FTC referred a complaint against us to the DOJ that pertains to our deployment of our My AI feature and the allegedly resulting risk of harm to young users. While we believe we have meritorious defenses to any legal proceedings that may arise out of this complaint, we will continue to cooperate with regulatory authorities. Any enforcement action related to this matter, or any violation of existing or future regulatory orders or consent decrees could subject us to substantial monetary fines and other penalties that could seriously harm our business.",
+   "new": "We have been, are currently, and may in the future be subject to inquiries, investigations, and proceedings instituted by government entities on a variety of topics, including data privacy, AI, safety, law enforcement, consumer protection, civil rights, content moderation, and the use of our platform for illegal purposes. We regularly report information about our business to federal, state, and foreign regulators in the ordinary course of operations and have, and may in the future, receive additional requests for information regarding our business practices. These actions, including any potential unfavorable outcomes, and our compliance with any associated regulatory orders, consent decrees, or settlements, may require us to change our products, product offerings and features, policies or practices, subject us to substantial monetary fines or other penalties or sanctions, result in increased operating costs, divert management's attention, harm our reputation, and require us to incur significant legal and other expenses, any of which could seriously harm our business. For example, in January 2025, the FTC referred a complaint against us to the DOJ that pertains to our deployment of our My AI feature and the allegedly resulting risk of harm to young users. The DOJ did not act on the referred complaint within the time defined by statute, thereby returning the complaint to the FTC's jurisdiction. The FTC has not taken further action to advance the complaint, and we have no indication they will do so.",
+   "diff_ops": [
+    [
+     "=",
+     "We have been, are currently, and may in the future be subject to inquiries, investigations, and proceedings instituted by government entities on a variety of topics, including data privacy, AI, safety, law enforcement, consumer protection, civil rights, content moderation, and the use of our platform for illegal purposes. We regularly report information about our business to federal, state, and foreign regulators in the ordinary course of operations and have, and may in the future, receive additional requests for information regarding our business practices. These actions, including any potential unfavorable outcomes, and our compliance with any associated regulatory orders, consent decrees, or settlements, may require us to change our products, product offerings and features, policies or practices, subject us to substantial monetary fines or other penalties or sanctions, result in increased operating costs, divert management's attention, harm our reputation, and require us to incur significant legal and other expenses, any of which could seriously harm our business. For example, in January 2025, the FTC referred a complaint against us to the DOJ that pertains to our deployment of our My AI feature and the allegedly resulting risk of harm to young users."
+    ],
+    [
+     "-",
+     "While we believe"
+    ],
+    [
+     "+",
+     "The DOJ did not act on the referred complaint within the time defined by statute, thereby returning the complaint to the FTC's jurisdiction. The FTC has not taken further action to advance the complaint, and"
+    ],
+    [
+     "=",
+     "we have"
+    ],
+    [
+     "-",
+     "meritorious defenses to any legal proceedings that may arise out of this complaint, we"
+    ],
+    [
+     "+",
+     "no indication they"
+    ],
+    [
+     "=",
+     "will"
+    ],
+    [
+     "-",
+     "continue to cooperate with regulatory authorities. Any enforcement action related to this matter, or any violation of existing or future regulatory orders or consent decrees could subject us to substantial monetary fines and other penalties that could seriously harm our business."
+    ],
+    [
+     "+",
+     "do so."
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "change_id": "ri13",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 3,
+   "headline": "New risk factor added regarding non-advertising revenue and Snapchat+",
+   "takeaway": "Snap added a dedicated risk factor highlighting the execution and pricing risks associated with growing its non-advertising revenues, specifically subscriptions like Snapchat+.",
+   "evidence_quote": "Our ability to generate non-advertising revenue depends on retaining, expanding, and effectively monetizing our total user base, including by increasing the number of subscribers to Snapchat+ and finding ways to monetize our other products and services.",
+   "evidence_side": "new",
+   "section": "risk_factors",
+   "kind": "added",
+   "old": "",
+   "new": "Our ability to generate non-advertising revenue depends on retaining, expanding, and effectively monetizing our total user base, including by increasing the number of subscribers to Snapchat+ and finding ways to monetize our other products and services. We must convince prospective subscribers of the benefits of Snapchat+ and our existing subscribers of the continuing value of Snapchat+. Our ability to attract new subscribers, retain existing subscribers, and engage active subscribers depends in large part on our ability to continue to maintain, improve, and introduce new features available on Snapchat+. We may in the future adjust our subscription pricing and plans which may not be well-received by our community and could negatively impact our ability to attract and retain subscribers or generate revenue. If we fail to offer compelling product offerings with competitive pricing that users perceive to be of value, our ability to grow or sustain the reach of Snapchat+, attract and retain subscribers, and monetize our products and services may be adversely affected. In addition, our efforts to create other non-advertising revenue products and services may not be successful and may seriously impact our business.",
+   "diff_ops": [],
+   "verified": true
+  },
+  {
+   "change_id": "ri9",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 3,
+   "headline": "New risk factor added for physical hardware and Spectacles strategy",
+   "takeaway": "The company introduced a new risk disclosure addressing the uncertainties and execution risks of investing in consumer hardware, wearables, and augmented reality products.",
+   "evidence_quote": "We may not be successful in our strategy and investments for our physical products, which could seriously harm our business.",
+   "evidence_side": "new",
+   "section": "risk_factors",
+   "kind": "added",
+   "old": "",
+   "new": "We may not be successful in our strategy and investments for our physical products, which could seriously harm our business. We believe in computing that naturally integrates our digital experience with the physical world. We are investing in the future of augmented reality, and in 2025 we announced that we would release our next generation of Spectacles in 2026. We expect that our strategy for and investments in our physical products, including wearables and our firmware and operating system, will continue to be a complex, evolving, and a long-term initiative that will involve the development of new and emerging technologies, including reliance on and collaboration with developers and partners. However, this ecosystem may not develop at pace with our expectations, and market acceptance and adoption of features, products, and services we build, or expect to build, is uncertain. We also regularly evaluate our product roadmaps and make strategic shifts as our understanding of the technological challenges and market landscape evolve. In addition, we have limited experience with consumer hardware products, which may allow other companies to compete more effectively than us.",
+   "diff_ops": [],
+   "verified": true
+  },
+  {
+   "change_id": "ri28",
+   "material": true,
+   "category": "BUSINESS_UPDATE",
+   "severity": 3,
+   "headline": "Update on FTC inquiry into My AI feature",
+   "takeaway": "Snap updated its legal proceedings disclosure to note that the DOJ returned the My AI complaint to the FTC's jurisdiction, and the FTC has taken no further action to date.",
+   "evidence_quote": "The DOJ did not take action on the referred complaint within the time defined by statute for the DOJ, thereby returning the complaint to the FTC's jurisdiction.",
+   "evidence_side": "new",
+   "section": "risk_factors",
+   "kind": "modified",
+   "old": "We have in the past been subject to enforcement actions, investigations, proceedings, orders, or various government inquiries regarding our data privacy and security practices and processing. For example, in December 2014, the FTC resolved an investigation into some of our early practices by issuing a final order. That order requires, among other things, that we establish a robust privacy program to govern how we treat user data. During the 20-year term of the order, we must complete biennial independent privacy audits. The FTC has continued to review our practices and in January 2025, announced the referral of a complaint to the DOJ pertaining to our deployment of our My AI feature and the allegedly resulting risk of harm to young users. While we believe we have meritorious defenses to any legal proceedings that may arise out of this complaint, we will continue to cooperate with regulatory authorities. Any enforcement action related to this matter, or any violation of existing or future regulatory orders or consent decrees could subject us to substantial monetary fines and other penalties that could seriously harm our business.",
+   "new": "We have in the past been subject to enforcement actions, investigations, proceedings, orders, or various government inquiries regarding our data privacy and security practices and processing. For example, in December 2014, the FTC resolved an investigation into some of our early practices by issuing a final order. That order requires, among other things, that we establish a robust privacy program to govern how we treat user data. During the 20-year term of the order, we must complete biennial independent privacy audits. The FTC has continued to review our practices and in January 2025, announced the referral of a complaint to the Department of Justice, or DOJ, pertaining to our deployment of our My AI feature and the allegedly resulting risk of harm to young users. The DOJ did not take action on the referred complaint within the time defined by statute for the DOJ, thereby returning the complaint to the FTC's jurisdiction. To date, the FTC has not taken further action on the complaint, and we have no indication they will do so. Any violation of existing or future regulatory orders or consent decrees could subject us to substantial monetary fines and other penalties that could seriously harm our business.",
+   "diff_ops": [
+    [
+     "=",
+     "We have in the past been subject to enforcement actions, investigations, proceedings, orders, or various government inquiries regarding our data privacy and security practices and processing. For example, in December 2014, the FTC resolved an investigation into some of our early practices by issuing a final order. That order requires, among other things, that we establish a robust privacy program to govern how we treat user data. During the 20-year term of the order, we must complete biennial independent privacy audits. The FTC has continued to review our practices and in January 2025, announced the referral of a complaint to the"
+    ],
+    [
+     "-",
+     "DOJ"
+    ],
+    [
+     "+",
+     "Department of Justice, or DOJ,"
+    ],
+    [
+     "=",
+     "pertaining to our deployment of our My AI feature and the allegedly resulting risk of harm to young users."
+    ],
+    [
+     "-",
+     "While we believe"
+    ],
+    [
+     "+",
+     "The DOJ did not take action on the referred complaint within the time defined by statute for the DOJ, thereby returning the complaint to the FTC's jurisdiction. To date, the FTC has not taken further action on the complaint, and"
+    ],
+    [
+     "=",
+     "we have"
+    ],
+    [
+     "-",
+     "meritorious defenses to any legal proceedings that may arise out of this complaint, we"
+    ],
+    [
+     "+",
+     "no indication they"
+    ],
+    [
+     "=",
+     "will"
+    ],
+    [
+     "-",
+     "continue to cooperate with regulatory authorities."
+    ],
+    [
+     "+",
+     "do so."
+    ],
+    [
+     "=",
+     "Any"
+    ],
+    [
+     "-",
+     "enforcement action related to this matter, or any"
+    ],
+    [
+     "=",
+     "violation of existing or future regulatory orders or consent decrees could subject us to substantial monetary fines and other penalties that could seriously harm our business."
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "change_id": "ri22",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 3,
+   "headline": "New risk disclosure regarding content moderation and safety action delays",
+   "takeaway": "Snap added a new risk factor highlighting potential regulatory scrutiny and reputational harm from delays or errors in detecting harmful content.",
+   "evidence_quote": "Any delay between detection and action could expose our users to risk and subject us to increased legal and regulatory scrutiny.",
+   "evidence_side": "new",
+   "section": "risk_factors",
+   "kind": "added",
+   "old": "",
+   "new": "We invest significant resources to proactive technologies and human review to detect and mitigate harms on our platform, including child safety risks, illegal activity, and harassment. However, while our systems may identify signals or detect potentially harmful content, we may not be able to take action with sufficient speed to prevent all harm. Any delay between detection and action could expose our users to risk and subject us to increased legal and regulatory scrutiny. Furthermore, in our attempt to rapidly mitigate harms, we may make mistakes, such as erroneously removing legitimate content or disabling the accounts of users who have not violated our policies. Such actions can frustrate our users and harm our reputation.",
+   "diff_ops": [],
+   "verified": true
+  },
+  {
+   "change_id": "ri55",
+   "material": true,
+   "category": "BUSINESS_UPDATE",
+   "severity": 3,
+   "headline": "Updated debt maturities schedule highlighting senior and convertible notes",
+   "takeaway": "Snap updated its debt maturity disclosures to explicitly reference upcoming senior and convertible notes starting in August 2026.",
+   "evidence_quote": "The outstanding Notes will begin maturing in August 2026, unless earlier converted, redeemed, or repurchased.",
+   "evidence_side": "new",
+   "section": "risk_factors",
+   "kind": "modified",
+   "old": "Our ability to make principal or interest payments on, or to refinance, the Convertible Notes or other indebtedness depends on our future performance, which is subject to many factors beyond our control. Our business may not generate sufficient cash flow from operations in the future to service our debt and business. If we are unable to generate such cash flow, we may be required to adopt one or more alternatives, such as selling assets, restructuring debt, obtaining additional debt financing, or issuing additional equity securities, any of which may be on terms that are not favorable to us or, in the case of equity securities, highly dilutive to our stockholders. The Convertible Notes will mature beginning in May 2025, unless earlier converted, redeemed, or repurchased. Our ability to repay or refinance the Convertible Notes or our other indebtedness will depend on various factors, including the accessibility of capital markets, our business, and our financial condition at such time. We may not be able to engage in any of these activities or on desirable terms, which could result in a default on our debt obligations. In addition, our existing and future debt agreements, including the Convertible Notes and Credit Facility, may contain restrictive covenants that may prohibit us from adopting any of these alternatives. Our failure to comply with these covenants could result in an event of default which, if not cured or waived, could result in the acceleration of our debt, and would seriously harm our business.",
+   "new": "Our ability to make principal or interest payments on, or to refinance our senior notes due in 2033 and 2034, or collectively, the Senior Notes, and our convertible senior notes due in 2025, 2026, 2027, 2028, and 2030 (collectively, the Convertible Notes, and together with the Senior Notes, the Notes) and any other indebtedness depends on our future performance, which is subject to many factors beyond our control. Our business may not generate sufficient cash flow from operations in the future to service our debt and business. If we are unable to generate such cash flow, we may be required to adopt one or more alternatives, such as selling assets, restructuring debt, obtaining additional debt financing, or issuing additional equity securities, any of which may be on terms that are not favorable to us or, in the case of equity securities, highly dilutive to our stockholders. The outstanding Notes will begin maturing in August 2026, unless earlier converted, redeemed, or repurchased. Our ability to repay or refinance the Notes or our other indebtedness will depend on various factors, including the accessibility of capital markets, our business, and our financial condition at such time. We may not be able to engage in any of these activities or on desirable terms, which could result in a default on our debt obligations. In addition, our existing and future debt agreements, including our Credit Facility and the indentures governing the Convertible Notes, may contain restrictive covenants that may prohibit us from adopting any of these alternatives. Our failure to comply with these covenants could result in an event of default which, if not cured or waived, could result in the acceleration of our debt, and would seriously harm our business. Our indebtedness could also, among other things:",
+   "diff_ops": [
+    [
+     "=",
+     "Our ability to make principal or interest payments on, or to"
+    ],
+    [
+     "-",
+     "refinance,"
+    ],
+    [
+     "+",
+     "refinance our senior notes due in 2033 and 2034, or collectively, the Senior Notes, and our convertible senior notes due in 2025, 2026, 2027, 2028, and 2030 (collectively,"
+    ],
+    [
+     "=",
+     "the Convertible"
+    ],
+    [
+     "-",
+     "Notes or"
+    ],
+    [
+     "+",
+     "Notes, and together with the Senior Notes, the Notes) and any"
+    ],
+    [
+     "=",
+     "other indebtedness depends on our future performance, which is subject to many factors beyond our control. Our business may not generate sufficient cash flow from operations in the future to service our debt and business. If we are unable to generate such cash flow, we may be required to adopt one or more alternatives, such as selling assets, restructuring debt, obtaining additional debt financing, or issuing additional equity securities, any of which may be on terms that are not favorable to us or, in the case of equity securities, highly dilutive to our stockholders. The"
+    ],
+    [
+     "-",
+     "Convertible"
+    ],
+    [
+     "+",
+     "outstanding"
+    ],
+    [
+     "=",
+     "Notes will"
+    ],
+    [
+     "-",
+     "mature beginning"
+    ],
+    [
+     "+",
+     "begin maturing"
+    ],
+    [
+     "=",
+     "in"
+    ],
+    [
+     "-",
+     "May 2025,"
+    ],
+    [
+     "+",
+     "August 2026,"
+    ],
+    [
+     "=",
+     "unless earlier converted, redeemed, or repurchased. Our ability to repay or refinance the"
+    ],
+    [
+     "-",
+     "Convertible"
+    ],
+    [
+     "=",
+     "Notes or our other indebtedness will depend on various factors, including the accessibility of capital markets, our business, and our financial condition at such time. We may not be able to engage in any of these activities or on desirable terms, which could result in a default on our debt obligations. In addition, our existing and future debt agreements, including"
+    ],
+    [
+     "+",
+     "our Credit Facility and the indentures governing"
+    ],
+    [
+     "=",
+     "the Convertible"
+    ],
+    [
+     "-",
+     "Notes and Credit Facility,"
+    ],
+    [
+     "+",
+     "Notes,"
+    ],
+    [
+     "=",
+     "may contain restrictive covenants that may prohibit us from adopting any of these alternatives. Our failure to comply with these covenants could result in an event of default which, if not cured or waived, could result in the acceleration of our debt, and would seriously harm our business."
+    ],
+    [
+     "+",
+     "Our indebtedness could also, among other things:"
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "change_id": "ri42",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 3,
+   "headline": "New risk factor regarding advertising regulations concerning minors",
+   "takeaway": "Snap added a dedicated risk disclosure addressing evolving and strict rules on advertising to minors across various jurisdictions.",
+   "evidence_quote": "Additionally, we may be subject to evolving regulations regarding advertising, particularly those concerning minors, which vary across jurisdictions.",
+   "evidence_side": "new",
+   "section": "risk_factors",
+   "kind": "added",
+   "old": "",
+   "new": "Additionally, we may be subject to evolving regulations regarding advertising, particularly those concerning minors, which vary across jurisdictions. In the U.S., the FTC and other regulators enforce strict standards against deceptive or unfair commercial practices. The future evolution of our advertising products may increase our exposure to regulatory scrutiny. If we are unable to implement models that comply with the diverse regulations in every jurisdiction, and if users disagree with our advertising policies, our brand and reputation may be harmed.",
+   "diff_ops": [],
+   "verified": true
+  },
+  {
+   "change_id": "ri10",
+   "material": true,
+   "category": "ESCALATED",
+   "severity": 3,
+   "headline": "Added hardware expansion risks including supply chain and warranty costs",
+   "takeaway": "Snap expanded its inventory risk factors to encompass broader hardware manufacturing complexities, component costs, and warranty obligations.",
+   "evidence_quote": "The expansion into hardware introduces risks inherent to the consumer electronics sector, including dependence on third-party manufacturers, volatile component costs",
+   "evidence_side": "new",
+   "section": "risk_factors",
+   "kind": "modified",
+   "old": "We have been and may in the future be exposed to inventory risks related to our physical products as a result of rapid changes in product cycles and pricing, defective merchandise, changes in consumer demand and consumer spending patterns, changes in consumer tastes with respect to our products, and other factors. We try to accurately predict these trends and avoid overstocking or understocking inventory. Demand for products, however, can change significantly between the time inventory or components are ordered and the date of sale. The acquisition of certain types of inventory or components may require significant lead-time and prepayment and they may not be returnable. Failure to manage our inventory, supplier commitments, or customer expectations could seriously harm our business.",
+   "new": "The expansion into hardware introduces risks inherent to the consumer electronics sector, including dependence on third-party manufacturers, volatile component costs, and the need to establish complex, global distribution and logistics capabilities. We are exposed to the costs associated with managing post-sale support, warranty claims, and returns. We have been and may in the future be exposed to inventory obsolescence and write-downs as a result of rapid changes in product cycles and pricing, defective merchandise, changes in consumer demand, including if consumer demand is misestimated, changes in consumer spending patterns, changes in consumer tastes with respect to our products, and other factors. We try to accurately predict these trends and avoid overstocking or understocking inventory. Demand for products, however, can change significantly between the time inventory or components are ordered and the date of sale. The acquisition of certain types of inventory or components may require significant lead-time and prepayment and they may not be returnable.",
+   "diff_ops": [
+    [
+     "+",
+     "The expansion into hardware introduces risks inherent to the consumer electronics sector, including dependence on third-party manufacturers, volatile component costs, and the need to establish complex, global distribution and logistics capabilities. We are exposed to the costs associated with managing post-sale support, warranty claims, and returns."
+    ],
+    [
+     "=",
+     "We have been and may in the future be exposed to inventory"
+    ],
+    [
+     "-",
+     "risks related to our physical products"
+    ],
+    [
+     "+",
+     "obsolescence and write-downs"
+    ],
+    [
+     "=",
+     "as a result of rapid changes in product cycles and pricing, defective merchandise, changes in consumer"
+    ],
+    [
+     "+",
+     "demand, including if consumer"
+    ],
+    [
+     "=",
+     "demand"
+    ],
+    [
+     "-",
+     "and"
+    ],
+    [
+     "+",
+     "is misestimated, changes in"
+    ],
+    [
+     "=",
+     "consumer spending patterns, changes in consumer tastes with respect to our products, and other factors. We try to accurately predict these trends and avoid overstocking or understocking inventory. Demand for products, however, can change significantly between the time inventory or components are ordered and the date of sale. The acquisition of certain types of inventory or components may require significant lead-time and prepayment and they may not be returnable."
+    ],
+    [
+     "-",
+     "Failure to manage our inventory, supplier commitments, or customer expectations could seriously harm our business."
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "change_id": "ri40",
+   "material": true,
+   "category": "ESCALATED",
+   "severity": 3,
+   "headline": "Expanded Spectacles regulatory and product liability risks",
+   "takeaway": "Snap escalated risks regarding Spectacles hardware defects, potential physical harm, and costly remedial sanctions from global regulators.",
+   "evidence_quote": "Spectacles, as an eyewear product, is regulated by the U.S. Food and Drug Administration, or the FDA, and other regulatory agencies around the world, and may, as a result of a defect, result in physical harm to a user or others around the user.",
+   "evidence_side": "new",
+   "section": "risk_factors",
+   "kind": "modified",
+   "old": "Spectacles, as an eyewear product, is regulated by the U.S. Food and Drug Administration, or the FDA, and may malfunction in a way that results in physical harm to a user or others around the user. We offer a limited one-year warranty in the United States and a limited two-year warranty in Europe, and any such defects discovered in our products after commercial release could result in a loss of sales and users, which could seriously harm our business. Moreover, certain jurisdictions in which we operate require manufacturers of connected devices to comply with legal and contractual obligations that govern the way data generated by such connected devices is shared and used. If we are unable to comply with these requirements in a timely manner, or if we face technical difficulties in the implementation of some requirements, we could become subject to investigations and enforcement actions, which could require additional financial and management resources.",
+   "new": "Spectacles, as an eyewear product, is regulated by the U.S. Food and Drug Administration, or the FDA, and other regulatory agencies around the world, and may, as a result of a defect, result in physical harm to a user or others around the user. We offer some of our customers a limited warranty for our physical products, and any such defects discovered in our products after commercial release could result in costly remedial action and a loss of sales and users, which could seriously harm our business. Moreover, certain jurisdictions in which we operate require manufacturers of connected devices to comply with legal and contractual obligations that govern the way data generated by such connected devices is shared and used. If we are unable to comply with these and other regulatory requirements affecting our products in a timely manner, or if we face technical difficulties in the implementation of some requirements, we could become subject to investigations and enforcement actions, which could require additional financial and management resources, any may result in costly sanctions against our company.",
+   "diff_ops": [
+    [
+     "=",
+     "Spectacles, as an eyewear product, is regulated by the U.S. Food and Drug Administration, or the FDA, and"
+    ],
+    [
+     "-",
+     "may malfunction in"
+    ],
+    [
+     "+",
+     "other regulatory agencies around the world, and may, as"
+    ],
+    [
+     "=",
+     "a"
+    ],
+    [
+     "-",
+     "way that results"
+    ],
+    [
+     "+",
+     "result of a defect, result"
+    ],
+    [
+     "=",
+     "in physical harm to a user or others around the user. We offer"
+    ],
+    [
+     "+",
+     "some of our customers"
+    ],
+    [
+     "=",
+     "a limited"
+    ],
+    [
+     "-",
+     "one-year"
+    ],
+    [
+     "=",
+     "warranty"
+    ],
+    [
+     "-",
+     "in the United States and a limited two-year warranty in Europe,"
+    ],
+    [
+     "+",
+     "for our physical products,"
+    ],
+    [
+     "=",
+     "and any such defects discovered in our products after commercial release could result in"
+    ],
+    [
+     "+",
+     "costly remedial action and"
+    ],
+    [
+     "=",
+     "a loss of sales and users, which could seriously harm our business. Moreover, certain jurisdictions in which we operate require manufacturers of connected devices to comply with legal and contractual obligations that govern the way data generated by such connected devices is shared and used. If we are unable to comply with these"
+    ],
+    [
+     "+",
+     "and other regulatory"
+    ],
+    [
+     "=",
+     "requirements"
+    ],
+    [
+     "+",
+     "affecting our products"
+    ],
+    [
+     "=",
+     "in a timely manner, or if we face technical difficulties in the implementation of some requirements, we could become subject to investigations and enforcement actions, which could require additional financial and management"
+    ],
+    [
+     "-",
+     "resources."
+    ],
+    [
+     "+",
+     "resources, any may result in costly sanctions against our company."
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "change_id": "ri39",
+   "material": true,
+   "category": "ESCALATED",
+   "severity": 3,
+   "headline": "Highlighted hardware and software bug risks for Spectacles",
+   "takeaway": "Snap escalated technical risk disclosures to address potential novel security bugs and hardware attacks as Spectacles scales to a wider user base.",
+   "evidence_quote": "As we release Spectacles to a wider user base, we may also experience at scale new, novel, or unknown security bugs, vulnerabilities, and attacks in first and third party software, hardware, and components, which we may not be able to identify, prevent, or fix before or in a timely fashion after launch.",
+   "evidence_side": "new",
+   "section": "risk_factors",
+   "kind": "modified",
+   "old": "Our products are highly technical and complex. Snapchat, our other products, or products we may introduce in the future, may contain undetected software bugs, hardware errors, and other vulnerabilities. These bugs and errors can manifest in any number of ways in our products, including through diminished performance, security vulnerabilities, malfunctions, or even permanently disabled products. We have a practice of updating our products, but some errors in our products may be discovered only after a product has been released or shipped and used by users, and may in some cases be detected only under certain circumstances or after extended use. Any errors, bugs, or vulnerabilities discovered in our products or code (particularly after release) could damage our reputation, result in a security incident (and attendant consequences), drive away users, lower revenue, and expose us to litigation claims or regulatory investigations or enforcement actions, any of which could seriously harm our business. We may also experience delays in developing and deploying remedial measures and patches designed to address identified vulnerabilities.",
+   "new": "Our products are highly technical and complex. Snapchat, our other products, or products we may introduce in the future, may contain undetected software bugs, hardware errors, and other vulnerabilities. These bugs and errors can manifest in any number of ways in our products, including through diminished performance, security, privacy, or safety vulnerabilities, malfunctions, regulatory violations, or even permanently disabled products. We have a practice of updating our products, but some errors in our products may be discovered only after a product has been released or shipped and used by users, and may in some cases be detected only under certain circumstances or after extended use. As we release Spectacles to a wider user base, we may also experience at scale new, novel, or unknown security bugs, vulnerabilities, and attacks in first and third party software, hardware, and components, which we may not be able to identify, prevent, or fix before or in a timely fashion after launch. Any errors, bugs, or vulnerabilities discovered in our products or code (particularly after release) could damage our reputation, result in a security, privacy, or safety incident (and attendant consequences), drive away users, lower revenue, and expose us to litigation claims or regulatory investigations or enforcement actions, any of which could seriously harm our business. We may also experience delays in developing and deploying remedial measures and patches designed to address identified vulnerabilities.",
+   "diff_ops": [
+    [
+     "=",
+     "Our products are highly technical and complex. Snapchat, our other products, or products we may introduce in the future, may contain undetected software bugs, hardware errors, and other vulnerabilities. These bugs and errors can manifest in any number of ways in our products, including through diminished performance,"
+    ],
+    [
+     "-",
+     "security"
+    ],
+    [
+     "+",
+     "security, privacy, or safety"
+    ],
+    [
+     "=",
+     "vulnerabilities, malfunctions,"
+    ],
+    [
+     "+",
+     "regulatory violations,"
+    ],
+    [
+     "=",
+     "or even permanently disabled products. We have a practice of updating our products, but some errors in our products may be discovered only after a product has been released or shipped and used by users, and may in some cases be detected only under certain circumstances or after extended use."
+    ],
+    [
+     "+",
+     "As we release Spectacles to a wider user base, we may also experience at scale new, novel, or unknown security bugs, vulnerabilities, and attacks in first and third party software, hardware, and components, which we may not be able to identify, prevent, or fix before or in a timely fashion after launch."
+    ],
+    [
+     "=",
+     "Any errors, bugs, or vulnerabilities discovered in our products or code (particularly after release) could damage our reputation, result in a"
+    ],
+    [
+     "-",
+     "security"
+    ],
+    [
+     "+",
+     "security, privacy, or safety"
+    ],
+    [
+     "=",
+     "incident (and attendant consequences), drive away users, lower revenue, and expose us to litigation claims or regulatory investigations or enforcement actions, any of which could seriously harm our business. We may also experience delays in developing and deploying remedial measures and patches designed to address identified vulnerabilities."
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "change_id": "md30",
+   "material": true,
+   "category": "BUSINESS_UPDATE",
+   "severity": 3,
+   "headline": "Significant financing cash outflows from debt and stock repurchases",
+   "takeaway": "Financing cash outflows increased substantially due to $2.0 billion in convertible note repurchases and $750.9 million in stock buybacks.",
+   "evidence_quote": "Our financing activities for the year ended December 31, 2025 primarily consisted of the repurchases of certain outstanding convertible notes for $2.0 billion, repurchases of our Class A common stock for $750.9 million, deferred payments for acquisitions of $72.5 million, and the repayment of our convertible senior notes due in 2025 (the \"2025 Notes\") for $36.2 million, partially offset by the issuance of the 2033 Notes and 2034 Notes for total net proceeds of $2.0 billion.",
+   "evidence_side": "new",
+   "section": "mdna",
+   "kind": "modified",
+   "old": "Net cash used in financing activities was $428.6 million for the year ended December 31, 2024, compared to net cash used in financing activities of $458.8 million for the year ended December 31, 2023. Our financing activities for the year ended December 31, 2024 primarily consisted of the Note Repurchases for $859.0 million, repurchases of our Class A common stock for $311.1 million, and the purchase of the 2030 Capped Call Transactions for $68.9 million, partially offset by the issuance of the 2030 Notes for net proceeds of $740.4 million and the termination of the 2025 Capped Call Transactions for proceeds of $62.7 million. Our financing activities for the year ended December 31, 2023 primarily consisted of $189.4 million of repurchases of our Class A common stock and $270.4 million of deferred payments for acquisitions completed in prior periods.",
+   "new": "Net cash used in financing activities was $848.1 million for the year ended December 31, 2025, compared to net cash used in financing activities of $428.6 million for the year ended December 31, 2024. Our financing activities for the year ended December 31, 2025 primarily consisted of the repurchases of certain outstanding convertible notes for $2.0 billion, repurchases of our Class A common stock for $750.9 million, deferred payments for acquisitions of $72.5 million, and the repayment of our convertible senior notes due in 2025 (the \"2025 Notes\") for $36.2 million, partially offset by the issuance of the 2033 Notes and 2034 Notes for total net proceeds of $2.0 billion. Our financing activities for the year ended December 31, 2024 primarily consisted of the repurchases of certain outstanding convertible notes for $859.0 million, repurchases of our Class A common stock for $311.1 million, and the purchase of the capped call transactions entered into in connection with the pricing of our convertible senior notes due in 2030 (the \"2030 Notes\") for $68.9 million, partially offset by the issuance of the 2030 Notes for net proceeds of $740.4 million and the termination of the 2025 Capped Call Transactions for proceeds of $62.7 million. Activities relating to our senior notes and convertible senior notes, including the capped call transactions, are discussed within Note 7 to our consolidated financial statements included elsewhere in this Annual Report on Form 10-K.",
+   "diff_ops": [
+    [
+     "=",
+     "Net cash used in financing activities was"
+    ],
+    [
+     "-",
+     "$428.6"
+    ],
+    [
+     "+",
+     "$848.1"
+    ],
+    [
+     "=",
+     "million for the year ended December 31,"
+    ],
+    [
+     "-",
+     "2024,"
+    ],
+    [
+     "+",
+     "2025,"
+    ],
+    [
+     "=",
+     "compared to net cash used in financing activities of"
+    ],
+    [
+     "-",
+     "$458.8"
+    ],
+    [
+     "+",
+     "$428.6"
+    ],
+    [
+     "=",
+     "million for the year ended December 31,"
+    ],
+    [
+     "-",
+     "2023."
+    ],
+    [
+     "+",
+     "2024. Our financing activities for the year ended December 31, 2025 primarily consisted of the repurchases of certain outstanding convertible notes for $2.0 billion, repurchases of our Class A common stock for $750.9 million, deferred payments for acquisitions of $72.5 million, and the repayment of our convertible senior notes due in 2025 (the \"2025 Notes\") for $36.2 million, partially offset by the issuance of the 2033 Notes and 2034 Notes for total net proceeds of $2.0 billion."
+    ],
+    [
+     "=",
+     "Our financing activities for the year ended December 31, 2024 primarily consisted of the"
+    ],
+    [
+     "-",
+     "Note Repurchases"
+    ],
+    [
+     "+",
+     "repurchases of certain outstanding convertible notes"
+    ],
+    [
+     "=",
+     "for $859.0 million, repurchases of our Class A common stock for $311.1 million, and the purchase of the"
+    ],
+    [
+     "+",
+     "capped call transactions entered into in connection with the pricing of our convertible senior notes due in"
+    ],
+    [
+     "=",
+     "2030"
+    ],
+    [
+     "-",
+     "Capped Call Transactions"
+    ],
+    [
+     "+",
+     "(the \"2030 Notes\")"
+    ],
+    [
+     "=",
+     "for $68.9 million, partially offset by the issuance of the 2030 Notes for net proceeds of $740.4 million and the termination of the 2025 Capped Call Transactions for proceeds of $62.7 million."
+    ],
+    [
+     "-",
+     "Our financing activities for"
+    ],
+    [
+     "+",
+     "Activities relating to our senior notes and convertible senior notes, including"
+    ],
+    [
+     "=",
+     "the"
+    ],
+    [
+     "-",
+     "year ended December 31, 2023 primarily consisted of $189.4 million of repurchases of"
+    ],
+    [
+     "+",
+     "capped call transactions, are discussed within Note 7 to"
+    ],
+    [
+     "=",
+     "our"
+    ],
+    [
+     "-",
+     "Class A common stock and $270.4 million of deferred payments for acquisitions completed"
+    ],
+    [
+     "+",
+     "consolidated financial statements included elsewhere"
+    ],
+    [
+     "=",
+     "in"
+    ],
+    [
+     "-",
+     "prior periods."
+    ],
+    [
+     "+",
+     "this Annual Report on Form 10-K."
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "change_id": "md15",
+   "material": true,
+   "category": "BUSINESS_UPDATE",
+   "severity": 3,
+   "headline": "Other income boosted by gains on convertible note repurchases",
+   "takeaway": "Other income swung to $68.9 million driven by $96.7 million in gains on extinguishment from repurchasing convertible notes.",
+   "evidence_quote": "Other income, net for the year ended December 31, 2025 was $68.9 million, compared to other expense, net of $16.8 million for the same period in 2024.",
+   "evidence_side": "new",
+   "section": "mdna",
+   "kind": "modified",
+   "old": "Other expense, net for the year ended December 31, 2024 was $16.8 million, compared to other expense, net of $42.4 million for the same period in 2023. Other expense, net for the current year was primarily the result of $7.4 million in net losses on strategic investments and a $6.7 million net loss on extinguishment associated with the Note Repurchases, which is discussed within Note 7 to our consolidated financial statements included elsewhere in this Annual Report on Form 10-K. Other expense, net in the prior year was primarily the result of $27.1 million in net losses on strategic investments and $6.7 million in net losses on publicly traded securities classified as marketable securities.",
+   "new": "Other income, net for the year ended December 31, 2025 was $68.9 million, compared to other expense, net of $16.8 million for the same period in 2024. Other income, net for the current year was primarily driven by $96.7 million in gains on extinguishment associated with the repurchases of certain outstanding convertible notes, which is discussed within Note 7 to our consolidated financial statements included elsewhere in this Annual Report on Form 10-K, partially offset by $12.6 million in net losses on strategic investments. Other expense, net in the prior year was primarily the result of $7.4 million in net losses on strategic investments and a $6.7 million net loss on extinguishment associated with the repurchases of certain outstanding convertible notes in the prior year.",
+   "diff_ops": [
+    [
+     "=",
+     "Other"
+    ],
+    [
+     "-",
+     "expense,"
+    ],
+    [
+     "+",
+     "income,"
+    ],
+    [
+     "=",
+     "net for the year ended December 31,"
+    ],
+    [
+     "-",
+     "2024"
+    ],
+    [
+     "+",
+     "2025"
+    ],
+    [
+     "=",
+     "was"
+    ],
+    [
+     "-",
+     "$16.8"
+    ],
+    [
+     "+",
+     "$68.9"
+    ],
+    [
+     "=",
+     "million, compared to other expense, net of"
+    ],
+    [
+     "-",
+     "$42.4"
+    ],
+    [
+     "+",
+     "$16.8"
+    ],
+    [
+     "=",
+     "million for the same period in"
+    ],
+    [
+     "-",
+     "2023."
+    ],
+    [
+     "+",
+     "2024."
+    ],
+    [
+     "=",
+     "Other"
+    ],
+    [
+     "-",
+     "expense,"
+    ],
+    [
+     "+",
+     "income,"
+    ],
+    [
+     "=",
+     "net for the current"
+    ],
+    [
+     "+",
+     "year was primarily driven by $96.7 million in gains on extinguishment associated with the repurchases of certain outstanding convertible notes, which is discussed within Note 7 to our consolidated financial statements included elsewhere in this Annual Report on Form 10-K, partially offset by $12.6 million in net losses on strategic investments. Other expense, net in the prior"
+    ],
+    [
+     "=",
+     "year was primarily the result of $7.4 million in net losses on strategic investments and a $6.7 million net loss on extinguishment associated with the"
+    ],
+    [
+     "-",
+     "Note Repurchases, which is discussed within Note 7 to our consolidated financial statements included elsewhere in this Annual Report on Form 10-K. Other expense, net"
+    ],
+    [
+     "+",
+     "repurchases of certain outstanding convertible notes"
+    ],
+    [
+     "=",
+     "in the prior"
+    ],
+    [
+     "-",
+     "year was primarily the result of $27.1 million in net losses on strategic investments and $6.7 million in net losses on publicly traded securities classified as marketable securities."
+    ],
+    [
+     "+",
+     "year."
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "change_id": "md27",
+   "material": true,
+   "category": "GUIDANCE_CHANGE",
+   "severity": 3,
+   "headline": "Board authorizes new $500 million stock repurchase program",
+   "takeaway": "Snap announced a fresh $500 million share buyback authorization covering the next 12 months.",
+   "evidence_quote": "In February 2026, our board of directors authorized an additional stock repurchase program of up to $500 million of our Class A common stock.",
+   "evidence_side": "new",
+   "section": "mdna",
+   "kind": "added",
+   "old": "",
+   "new": "In February 2026, our board of directors authorized an additional stock repurchase program of up to $500 million of our Class A common stock. Repurchases of Class A common stock may be made from time to time and will be funded from existing cash and cash equivalents. Repurchases have been authorized for the next 12 months but the program may be initiated, modified, suspended, or terminated at any time during such period. For additional discussion on the program, see Note 20 to our consolidated financial statements included elsewhere in this Annual Report on Form 10-K.",
+   "diff_ops": [],
+   "verified": true
+  },
+  {
+   "change_id": "md8",
+   "material": true,
+   "category": "BUSINESS_UPDATE",
+   "severity": 3,
+   "headline": "Revenue grew $570 million driven by ads and subscriptions",
+   "takeaway": "Revenue rose by $570.0 million supported by 17% higher ad impressions and strong subscriber growth in other revenue.",
+   "evidence_quote": "Revenue for the year ended December 31, 2025 increased $570.0 million compared to the same period in 2024.",
+   "evidence_side": "new",
+   "section": "mdna",
+   "kind": "modified",
+   "old": "Revenue for the year ended December 31, 2024 increased $755.3 million compared to the same period in 2023. The increase in advertising revenue was primarily driven by an increase in global advertising impressions volume of approximately 16% compared to the prior year, partially offset by a decrease in the cost per advertising impression of approximately 4%. The increase in global advertising impressions volume was driven by expanded advertising delivery within Spotlight and Creator Stories and the decrease in the cost per advertising impression was due to inventory growth exceeding advertising demand growth. The increase in revenue was also driven by higher subscription revenue due to an increase in the number of subscribers.",
+   "new": "Revenue for the year ended December 31, 2025 increased $570.0 million compared to the same period in 2024. The increase was driven by a $282.4 million increase in advertising revenue for the year ended December 31, 2025. The increase in advertising revenue was primarily driven by an increase in global advertising impressions volume of approximately 17% compared to the prior year, largely due to expanded advertising delivery within Sponsored Snaps and Spotlight. The increase in advertising revenue was partially offset by a decrease in the cost per advertising impression of approximately 10%, which is driven by strong growth in impressions delivery. The increase in total revenue was also driven by a $287.6 million increase in other revenue, which is predominantly due to higher subscription revenue from growth in the number of subscribers.",
+   "diff_ops": [
+    [
+     "=",
+     "Revenue for the year ended December 31,"
+    ],
+    [
+     "-",
+     "2024"
+    ],
+    [
+     "+",
+     "2025"
+    ],
+    [
+     "=",
+     "increased"
+    ],
+    [
+     "-",
+     "$755.3"
+    ],
+    [
+     "+",
+     "$570.0"
+    ],
+    [
+     "=",
+     "million compared to the same period in"
+    ],
+    [
+     "-",
+     "2023."
+    ],
+    [
+     "+",
+     "2024. The increase was driven by a $282.4 million increase in advertising revenue for the year ended December 31, 2025."
+    ],
+    [
+     "=",
+     "The increase in advertising revenue was primarily driven by an increase in global advertising impressions volume of approximately"
+    ],
+    [
+     "-",
+     "16%"
+    ],
+    [
+     "+",
+     "17%"
+    ],
+    [
+     "=",
+     "compared to the prior year,"
+    ],
+    [
+     "+",
+     "largely due to expanded advertising delivery within Sponsored Snaps and Spotlight. The increase in advertising revenue was"
+    ],
+    [
+     "=",
+     "partially offset by a decrease in the cost per advertising impression of approximately"
+    ],
+    [
+     "-",
+     "4%."
+    ],
+    [
+     "+",
+     "10%, which is driven by strong growth in impressions delivery."
+    ],
+    [
+     "=",
+     "The increase in"
+    ],
+    [
+     "-",
+     "global advertising impressions volume was driven by expanded advertising delivery within Spotlight and Creator Stories and the decrease in the cost per advertising impression was due to inventory growth exceeding advertising demand growth. The increase in"
+    ],
+    [
+     "+",
+     "total"
+    ],
+    [
+     "=",
+     "revenue was also driven by"
+    ],
+    [
+     "+",
+     "a $287.6 million increase in other revenue, which is predominantly due to"
+    ],
+    [
+     "=",
+     "higher subscription revenue"
+    ],
+    [
+     "-",
+     "due to an increase"
+    ],
+    [
+     "+",
+     "from growth"
+    ],
+    [
+     "=",
+     "in the number of subscribers."
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "change_id": "ri20",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 2,
+   "headline": "New disclosure on user demographic and location data limitations",
+   "takeaway": "Snap added a risk factor warning that reliance on self-reported user data and IP-based geolocation could create inaccuracies in demographic metrics and affect regulatory compliance.",
+   "evidence_quote": "Some of our demographic data may be incomplete or inaccurate. For example, because users self-report their dates of birth, our age-demographic data may differ from our users' actual ages.",
+   "evidence_side": "new",
+   "section": "risk_factors",
+   "kind": "modified",
+   "old": "Errors or inaccuracies in our metrics or data could also result in incorrect business decisions and inefficiencies. For instance, if a significant understatement or overstatement of active users were to occur, we may expend resources to implement unnecessary business measures or fail to take required actions to attract a sufficient number of users to satisfy our growth strategies. We count a DAU when a user visits Snapchat through our applications or websites, and only once per user per day. We have multiple pipelines of user data that we use to determine whether a user has visited Snapchat through our applications or websites during a particular day. This provides redundancy in the event one pipeline of data were to become unavailable for technical reasons, and also gives us redundant data to help measure how users interact with our application. However, we believe that we do not capture all data regarding our active users, which has in the past and may in the future result in understated metrics. This generally occurs because of technical issues, for instance when our systems do not record data from a user's application or when a user opens the Snapchat application and contacts our servers but is not recorded as an active user. We continually seek to address these technical issues and improve our measurement processes and accuracy, such as comparing our active users and other metrics with data received from other pipelines, including data recorded by our servers and systems. But given the complexity of the systems involved and the rapidly changing nature of mobile devices and systems, we expect these issues to continue, particularly if we continue to expand in parts of the world where mobile data systems and connections are less stable. If we fail to maintain an effective analytics platform, our metrics calculations may be inaccurate. We regularly review, have adjusted in the past, and are likely to adjust in the future our processes for calculating our internal metrics to improve their accuracy. As a result of such adjustments, our DAUs or other metrics may not be comparable to those in prior periods. Our measures of DAU and other metrics may also differ from estimates published by third parties or from similarly titled metrics of our competitors due to differences in methodology, data used, data limitations, or other challenges in measuring large online and mobile populations. If advertisers, partners, or investors do not perceive our user, geographic, other demographic metrics, or measurements of advertising effectiveness to be accurate, or if we discover material inaccuracies in our metrics, our reputation may be seriously harmed. Our advertisers and partners may also be less willing to allocate their budgets or resources to Snapchat, which could seriously harm our business. In addition, we calculate average DAUs for a particular quarter by adding the number of DAUs on each day of that quarter and dividing that sum by the number of days in that quarter. This calculation may mask any individual days or months within the quarter that are significantly higher or lower than the quarterly average.",
+   "new": "Some of our demographic data may be incomplete or inaccurate. For example, because users self-report their dates of birth, our age-demographic data may differ from our users' actual ages. And because users who signed up for Snapchat before June 2013 were not asked to supply their date of birth, we may exclude those users from age demographics or estimate their ages based on a sample of the self-reported ages we do have. If our users provide us with incorrect or incomplete information regarding their age or other attributes, then our estimates may prove inaccurate and fail to meet investor or advertiser expectations. In addition, our estimates for revenue and DAU by user location may also be affected by data limitations and other challenges in measuring user locations. Our data regarding the geographic location of our users is estimated based on a number of factors, such as the user's IP address. If a user utilizes a proxy server or if there are other data limitations, we may not be able to accurately reflect the user's actual location, and we may inadvertently fail to apply local age-gating, content moderation, or data-retention standards required by that specific location. The increasing availability and use of proxy servers, and other geolocation-masking tools, makes it more challenging to effectively determine our users' location and effectively attribute a user to a region, which may diminish the perceived effectiveness of our products and services and our ability to comply with applicable law which may result in government enforcement actions or monetary fines, all of which may seriously harm our business. Errors or inaccuracies in our metrics or data could also result in incorrect business decisions and inefficiencies. For instance, if a significant understatement or overstatement of active users were to occur, we may expend resources to implement unnecessary business measures or fail to take required actions to attract a sufficient number of users to satisfy our growth strategies. We count a DAU when a user visits Snapchat through our applications or websites, and only once per user per day. We have multiple pipelines of user data that we use to determine whether a user has visited Snapchat through our applications or websites during a particular day. This provides redundancy in the event one pipeline of data were to become unavailable for technical reasons, and also gives us redundant data to help measure how users interact with our application. However, we believe that we do not capture all data regarding our active users, which has in the past and may in the future result in understated metrics. This generally occurs because of technical issues, for instance when our systems do not record data from a user's application or when a user opens the Snapchat application and contacts our servers but is not recorded as an active user. We continually seek to address these technical issues and improve our measurement processes and accuracy, such as comparing our active users and other metrics with data received from other pipelines, including data recorded by our servers and systems. But given the complexity of the systems involved and the rapidly changing nature of mobile devices and systems, we expect these issues to continue, particularly if we continue to expand in parts of the world where mobile data systems and connections are less stable. If we fail to maintain an effective analytics platform, our metrics calculations may be inaccurate. We regularly review, have adjusted in the past, and are likely to adjust in the future our processes for calculating our internal metrics to improve their accuracy. As a result of such adjustments, our DAUs or other metrics may not be comparable to those in prior periods. Our measures of DAU and other metrics may also differ from estimates published by third parties or from similarly titled metrics of our competitors due to differences in methodology, data used, data limitations, or other challenges in measuring large online and mobile populations. If advertisers, partners, or investors do not perceive our user, geographic, other demographic metrics, or measurements of advertising effectiveness to be accurate, or if we discover material inaccuracies in our metrics, our reputation may be seriously harmed. Our advertisers and partners may also be less willing to allocate their budgets or resources to Snapchat, which could seriously harm our business. In addition, we calculate average DAUs for a particular quarter by adding the number of DAUs on each day of that quarter and dividing that sum by the number of days in that quarter. This calculation may mask any individual days or months within the quarter that are significantly higher or lower than the quarterly average.",
+   "diff_ops": [
+    [
+     "+",
+     "Some of our demographic data may be incomplete or inaccurate. For example, because users self-report their dates of birth, our age-demographic data may differ from our users' actual ages. And because users who signed up for Snapchat before June 2013 were not asked to supply their date of birth, we may exclude those users from age demographics or estimate their ages based on a sample of the self-reported ages we do have. If our users provide us with incorrect or incomplete information regarding their age or other attributes, then our estimates may prove inaccurate and fail to meet investor or advertiser expectations. In addition, our estimates for revenue and DAU by user location may also be affected by data limitations and other challenges in measuring user locations. Our data regarding the geographic location of our users is estimated based on a number of factors, such as the user's IP address. If a user utilizes a proxy server or if there are other data limitations, we may not be able to accurately reflect the user's actual location, and we may inadvertently fail to apply local age-gating, content moderation, or data-retention standards required by that specific location. The increasing availability and use of proxy servers, and other geolocation-masking tools, makes it more challenging to effectively determine our users' location and effectively attribute a user to a region, which may diminish the perceived effectiveness of our products and services and our ability to comply with applicable law which may result in government enforcement actions or monetary fines, all of which may seriously harm our business."
+    ],
+    [
+     "=",
+     "Errors or inaccuracies in our metrics or data could also result in incorrect business decisions and inefficiencies. For instance, if a significant understatement or overstatement of active users were to occur, we may expend resources to implement unnecessary business measures or fail to take required actions to attract a sufficient number of users to satisfy our growth strategies. We count a DAU when a user visits Snapchat through our applications or websites, and only once per user per day. We have multiple pipelines of user data that we use to determine whether a user has visited Snapchat through our applications or websites during a particular day. This provides redundancy in the event one pipeline of data were to become unavailable for technical reasons, and also gives us redundant data to help measure how users interact with our application. However, we believe that we do not capture all data regarding our active users, which has in the past and may in the future result in understated metrics. This generally occurs because of technical issues, for instance when our systems do not record data from a user's application or when a user opens the Snapchat application and contacts our servers but is not recorded as an active user. We continually seek to address these technical issues and improve our measurement processes and accuracy, such as comparing our active users and other metrics with data received from other pipelines, including data recorded by our servers and systems. But given the complexity of the systems involved and the rapidly changing nature of mobile devices and systems, we expect these issues to continue, particularly if we continue to expand in parts of the world where mobile data systems and connections are less stable. If we fail to maintain an effective analytics platform, our metrics calculations may be inaccurate. We regularly review, have adjusted in the past, and are likely to adjust in the future our processes for calculating our internal metrics to improve their accuracy. As a result of such adjustments, our DAUs or other metrics may not be comparable to those in prior periods. Our measures of DAU and other metrics may also differ from estimates published by third parties or from similarly titled metrics of our competitors due to differences in methodology, data used, data limitations, or other challenges in measuring large online and mobile populations. If advertisers, partners, or investors do not perceive our user, geographic, other demographic metrics, or measurements of advertising effectiveness to be accurate, or if we discover material inaccuracies in our metrics, our reputation may be seriously harmed. Our advertisers and partners may also be less willing to allocate their budgets or resources to Snapchat, which could seriously harm our business. In addition, we calculate average DAUs for a particular quarter by adding the number of DAUs on each day of that quarter and dividing that sum by the number of days in that quarter. This calculation may mask any individual days or months within the quarter that are significantly higher or lower than the quarterly average."
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "change_id": "ri16",
+   "material": true,
+   "category": "ESCALATED",
+   "severity": 2,
+   "headline": "Added risk factors regarding immigration restrictions and return-to-office attrition",
+   "takeaway": "Snap expanded its personnel risks to include visa/immigration hurdles and the retention challenges of in-office attendance mandates.",
+   "evidence_quote": "fluctuating interest rates, intensified restrictions on immigration or the availability of visas, other macroeconomic uncertainties",
+   "evidence_side": "new",
+   "section": "risk_factors",
+   "kind": "modified",
+   "old": "We cannot guarantee we will continue to attract and retain the personnel we need to maintain our competitive position. We face significant competition in hiring and attracting qualified engineers, designers, and sales personnel, and the change by companies to offer a remote or hybrid work environment may increase the competition for such employees from employers outside of our traditional office locations. In February 2023, we implemented our return to office plan that requires greater in-office attendance. While we intend to continue offering flexible work arrangements based on the different needs of teams across our company on a case-by-case basis, we may face difficulty in hiring and retaining our workforce as a result of this shift to have greater in-office attendance. Further, labor is subject to external factors that are beyond our control, including our industry's highly competitive market for skilled workers and leaders, inflation, other macroeconomic uncertainties, and workforce participation rates. In addition, if our reputation were to be harmed, whether as a result of our strategic decisions or media, legislative, or regulatory scrutiny or otherwise, it could make it more difficult to attract and retain personnel that are critical to the success of our business. Further, negative perception of our DEI strategy, whether due to our perceived over- or under-pursuit of such initiatives, may result in issues hiring or retaining employees, as well as potential litigation or other adverse impacts.",
+   "new": "We cannot guarantee we will continue to attract and retain the personnel we need to maintain our competitive position. We face significant competition in hiring and attracting qualified engineers, designers, and sales personnel, including from companies that offer a remote or hybrid work environment, which may increase the competition for such employees from employers outside of our traditional office locations. While we intend to continue offering flexible work arrangements based on the different needs of teams across our company on a case-by-case basis, we may face difficulty in hiring and retaining our workforce as a result of our policies which require greater in-office attendance. Further, labor is subject to external factors that are beyond our control, including our industry's highly competitive market for skilled workers and leaders, inflation, fluctuating interest rates, intensified restrictions on immigration or the availability of visas, other macroeconomic uncertainties, and workforce participation rates. In addition, if our reputation were to be harmed, whether as a result of our strategic decisions or media, legislative, or regulatory scrutiny or otherwise, it could make it more difficult to attract and retain personnel that are critical to the success of our business. Recently, there has also been increased scrutiny of companies' human capital practices and initiatives. Negative perception of certain of these practices and initiatives, whether due to our perceived over- or under-pursuit of such initiatives, may result in issues hiring or retaining employees, as well as potential litigation or other adverse impacts.",
+   "diff_ops": [
+    [
+     "=",
+     "We cannot guarantee we will continue to attract and retain the personnel we need to maintain our competitive position. We face significant competition in hiring and attracting qualified engineers, designers, and sales personnel,"
+    ],
+    [
+     "-",
+     "and the change by"
+    ],
+    [
+     "+",
+     "including from"
+    ],
+    [
+     "=",
+     "companies"
+    ],
+    [
+     "-",
+     "to"
+    ],
+    [
+     "+",
+     "that"
+    ],
+    [
+     "=",
+     "offer a remote or hybrid work"
+    ],
+    [
+     "-",
+     "environment"
+    ],
+    [
+     "+",
+     "environment, which"
+    ],
+    [
+     "=",
+     "may increase the competition for such employees from employers outside of our traditional office locations."
+    ],
+    [
+     "-",
+     "In February 2023, we implemented our return to office plan that requires greater in-office attendance."
+    ],
+    [
+     "=",
+     "While we intend to continue offering flexible work arrangements based on the different needs of teams across our company on a case-by-case basis, we may face difficulty in hiring and retaining our workforce as a result of"
+    ],
+    [
+     "-",
+     "this shift to have"
+    ],
+    [
+     "+",
+     "our policies which require"
+    ],
+    [
+     "=",
+     "greater in-office attendance. Further, labor is subject to external factors that are beyond our control, including our industry's highly competitive market for skilled workers and leaders, inflation,"
+    ],
+    [
+     "+",
+     "fluctuating interest rates, intensified restrictions on immigration or the availability of visas,"
+    ],
+    [
+     "=",
+     "other macroeconomic uncertainties, and workforce participation rates. In addition, if our reputation were to be harmed, whether as a result of our strategic decisions or media, legislative, or regulatory scrutiny or otherwise, it could make it more difficult to attract and retain personnel that are critical to the success of our business."
+    ],
+    [
+     "-",
+     "Further, negative"
+    ],
+    [
+     "+",
+     "Recently, there has also been increased scrutiny of companies' human capital practices and initiatives. Negative"
+    ],
+    [
+     "=",
+     "perception of"
+    ],
+    [
+     "-",
+     "our DEI strategy,"
+    ],
+    [
+     "+",
+     "certain of these practices and initiatives,"
+    ],
+    [
+     "=",
+     "whether due to our perceived over- or under-pursuit of such initiatives, may result in issues hiring or retaining employees, as well as potential litigation or other adverse impacts."
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "change_id": "ri26",
+   "material": true,
+   "category": "ESCALATED",
+   "severity": 2,
+   "headline": "Expanded privacy risks to include artificial intelligence and automated decision-making",
+   "takeaway": "Privacy compliance disclosures were broadened to explicitly include user rights related to artificial intelligence and profiling.",
+   "evidence_quote": "such as targeted advertising, profiling, and artificial intelligence, including automated decision-making.",
+   "evidence_side": "new",
+   "section": "risk_factors",
+   "kind": "modified",
+   "old": "Laws and regulations focused on privacy, security, and data protection, including data breach notification laws, personal data privacy laws, consumer protection laws, wiretapping laws, invasion of privacy laws, and other similar laws have imposed obligations on companies that collect personal data from users, including providing specific disclosures in privacy notices, expanding the requirements for handling personal data, requiring consents to process personal data in certain circumstances, and affording residents with certain rights concerning their personal data. Such rights include the right to access, correct, or delete certain personal data, and to opt-out of certain data processing activities, such as targeted advertising, profiling, and automated decision-making. The exercise of these rights impact our business and ability to provide our products and services, and our inability or failure to obtain consent or otherwise identify a lawful basis for data processing that is acceptable to a regulator, where required, could result in adverse consequences, including class-action litigation, regulatory enforcement, and mass arbitration demands. Certain of these laws also impose stricter requirements for processing certain personal data, including sensitive information, such as conducting data privacy impact assessments. These laws also allow for statutory fines for noncompliance and, in some instances, provide for civil penalties for violations and a private right of action for data breaches, which may increase the likelihood and cost of data breach litigation, and could seriously harm our business.",
+   "new": "Laws and regulations focused on privacy, security, and data protection, including data breach notification laws, personal data privacy laws, consumer protection laws, wiretapping laws, invasion of privacy laws, and other similar laws have imposed obligations on companies that collect personal data, including providing specific disclosures in privacy notices, expanding the requirements for handling personal data, requiring consents to process personal data in certain circumstances, and affording residents with certain rights concerning their personal data. Such rights include the right to access, correct, or delete certain personal data, appeal the denial of a right, and to opt-out of or limit certain data processing activities, such as targeted advertising, profiling, and artificial intelligence, including automated decision-making. The exercise of these rights impacts our business and ability to provide our products and services, and our inability or failure to obtain consent or otherwise identify a lawful basis for data processing that is acceptable to a regulator, where required, could result in adverse consequences, including class action litigation, regulatory enforcement, and mass arbitration demands. Certain of these laws also impose stricter requirements for processing certain personal data, including sensitive information, such as conducting data privacy impact assessments.",
+   "diff_ops": [
+    [
+     "=",
+     "Laws and regulations focused on privacy, security, and data protection, including data breach notification laws, personal data privacy laws, consumer protection laws, wiretapping laws, invasion of privacy laws, and other similar laws have imposed obligations on companies that collect personal"
+    ],
+    [
+     "-",
+     "data from users,"
+    ],
+    [
+     "+",
+     "data,"
+    ],
+    [
+     "=",
+     "including providing specific disclosures in privacy notices, expanding the requirements for handling personal data, requiring consents to process personal data in certain circumstances, and affording residents with certain rights concerning their personal data. Such rights include the right to access, correct, or delete certain personal data,"
+    ],
+    [
+     "+",
+     "appeal the denial of a right,"
+    ],
+    [
+     "=",
+     "and to opt-out of"
+    ],
+    [
+     "+",
+     "or limit"
+    ],
+    [
+     "=",
+     "certain data processing activities, such as targeted advertising, profiling, and"
+    ],
+    [
+     "+",
+     "artificial intelligence, including"
+    ],
+    [
+     "=",
+     "automated decision-making. The exercise of these rights"
+    ],
+    [
+     "-",
+     "impact"
+    ],
+    [
+     "+",
+     "impacts"
+    ],
+    [
+     "=",
+     "our business and ability to provide our products and services, and our inability or failure to obtain consent or otherwise identify a lawful basis for data processing that is acceptable to a regulator, where required, could result in adverse consequences, including"
+    ],
+    [
+     "-",
+     "class-action"
+    ],
+    [
+     "+",
+     "class action"
+    ],
+    [
+     "=",
+     "litigation, regulatory enforcement, and mass arbitration demands. Certain of these laws also impose stricter requirements for processing certain personal data, including sensitive information, such as conducting data privacy impact assessments."
+    ],
+    [
+     "-",
+     "These laws also allow for statutory fines for noncompliance and, in some instances, provide for civil penalties for violations and a private right of action for data breaches, which may increase the likelihood and cost of data breach litigation, and could seriously harm our business."
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "change_id": "ri63",
+   "material": true,
+   "category": "BUSINESS_UPDATE",
+   "severity": 2,
+   "headline": "Senior Notes terms added to disclosures",
+   "takeaway": "The company added specific repurchase and change of control terms for Senior Notes to its risk factors, reflecting capital structure updates.",
+   "evidence_quote": "holders of the Senior Notes have the right to require us to repurchase all or a portion of the Senior Notes on the occurrence of specific kinds of change of control events at a repurchase price equal to 101% of the principal amount of the Senior Notes to be repurchased",
+   "evidence_side": "new",
+   "section": "risk_factors",
+   "kind": "modified",
+   "old": "In addition, holders of the Convertible Notes have the right to require us to repurchase all or a portion of the Convertible Notes on the occurrence of a fundamental change at a repurchase price equal to 100% of the principal amount of the Convertible Notes to be repurchased, plus accrued and unpaid interest, if any, to, but excluding, the fundamental change repurchase date. Further, if a make-whole fundamental change as defined in each of the indentures governing the Convertible Notes, or the Indentures, occurs prior to the maturity date of the Convertible Notes, we will in some cases be required to increase the conversion rate for a holder that elects to convert its Convertible Notes in connection with such make-whole fundamental change. On the conversion of the Convertible Notes, unless we elect to deliver solely shares of our Class A common stock to settle such conversion (other than paying cash in lieu of delivering any fractional share), we will be required to make cash payments for the Convertible Notes being converted. However, we may not have enough available cash or be able to obtain financing at the time we are required to make such repurchases of the Convertible Notes surrendered or pay cash with respect to the Convertible Notes being converted.",
+   "new": "In addition, holders of the Senior Notes have the right to require us to repurchase all or a portion of the Senior Notes on the occurrence of specific kinds of change of control events at a repurchase price equal to 101% of the principal amount of the Senior Notes to be repurchased, plus accrued and unpaid interest, if any, to, but excluding, the change of control repurchase date, and holders of the Convertible Notes have the right to require us to repurchase all or a portion of the Convertible Notes on the occurrence of a fundamental change at a repurchase price equal to 100% of the principal amount of the Convertible Notes to be repurchased, plus accrued and unpaid interest, if any, to, but excluding, the fundamental change repurchase date. Further, if a make-whole fundamental change as defined in each of the indentures governing the Convertible Notes, or the Indentures, occurs prior to the maturity date of the Convertible Notes, we will in some cases be required to increase the conversion rate for a holder that elects to convert its Convertible Notes in connection with such make-whole fundamental change. On the conversion of the Convertible Notes, unless we elect to deliver solely shares of our Class A common stock to settle such conversion (other than paying cash in lieu of delivering any fractional share), we will be required to make cash payments for the Convertible Notes being converted. However, we may not have enough available cash or be able to obtain financing at the time we are required to make such repurchases of the Convertible Notes surrendered or pay cash with respect to the Convertible Notes being converted.",
+   "diff_ops": [
+    [
+     "=",
+     "In addition,"
+    ],
+    [
+     "+",
+     "holders of the Senior Notes have the right to require us to repurchase all or a portion of the Senior Notes on the occurrence of specific kinds of change of control events at a repurchase price equal to 101% of the principal amount of the Senior Notes to be repurchased, plus accrued and unpaid interest, if any, to, but excluding, the change of control repurchase date, and"
+    ],
+    [
+     "=",
+     "holders of the Convertible Notes have the right to require us to repurchase all or a portion of the Convertible Notes on the occurrence of a fundamental change at a repurchase price equal to 100% of the principal amount of the Convertible Notes to be repurchased, plus accrued and unpaid interest, if any, to, but excluding, the fundamental change repurchase date. Further, if a make-whole fundamental change as defined in each of the indentures governing the Convertible Notes, or the Indentures, occurs prior to the maturity date of the Convertible Notes, we will in some cases be required to increase the conversion rate for a holder that elects to convert its Convertible Notes in connection with such make-whole fundamental change. On the conversion of the Convertible Notes, unless we elect to deliver solely shares of our Class A common stock to settle such conversion (other than paying cash in lieu of delivering any fractional share), we will be required to make cash payments for the Convertible Notes being converted. However, we may not have enough available cash or be able to obtain financing at the time we are required to make such repurchases of the Convertible Notes surrendered or pay cash with respect to the Convertible Notes being converted."
+    ]
+   ],
+   "verified": true
+  },
+  {
+   "change_id": "md5",
+   "material": true,
+   "category": "BUSINESS_UPDATE",
+   "severity": 2,
+   "headline": "Updated revenue streams to include new subscription tiers and cloud storage",
+   "takeaway": "The company added specific details on new revenue streams such as Snapchat+, Lens+, Snapchat Platinum, and Memories Storage Plans.",
+   "evidence_quote": "Additionally, we generate revenue from subscriptions, such as Snapchat+, Lens+, and Snapchat Platinum, which provide subscribers access to exclusive, experimental, and pre-release features, as well as an ad-free experience for Snapchat Platinum subscribers.",
+   "evidence_side": "new",
+   "section": "mdna",
+   "kind": "added",
+   "old": "",
+   "new": "We generate the substantial majority of our revenue through the sale of our advertising products on Snapchat, which include Snap Ads and AR Ads, referred to as advertising revenue. Snap Ads may be subject to revenue sharing arrangements between us and the content partner. Additionally, we generate revenue from subscriptions, such as Snapchat+, Lens+, and Snapchat Platinum, which provide subscribers access to exclusive, experimental, and pre-release features, as well as an ad-free experience for Snapchat Platinum subscribers. We generate revenue from Memories Storage Plans, which provide subscribers with the ability to purchase cloud storage. We also generate revenue from partnerships which allow leading companies to connect with our global community on Snapchat, such as an agreement with our AI platform partner, and through subscriptions and sales of physical products. Sales of physical products are reported net of allowances for returns.",
+   "diff_ops": [],
+   "verified": true
+  },
+  {
+   "change_id": "md22",
+   "material": true,
+   "category": "BUSINESS_UPDATE",
+   "severity": 2,
+   "headline": "Details on $1.05 billion revolving credit facility disclosed",
+   "takeaway": "The company reported details of its revolving credit facility including expiration dates and letters of credit outstanding.",
+   "evidence_quote": "As of December 31, 2025 we had $1.05 billion under our revolving credit facility (the \"Credit Facility\"), of which $250.0 million expires in May 2027 and $800.0 million expires in February 2030.",
+   "evidence_side": "new",
+   "section": "mdna",
+   "kind": "added",
+   "old": "",
+   "new": "As of December 31, 2025 we had $1.05 billion under our revolving credit facility (the \"Credit Facility\"), of which $250.0 million expires in May 2027 and $800.0 million expires in February 2030. The interest rates for the Credit Facility are determined based on a formula using certain market rates, as described in Note 7 to our consolidated financial statements included elsewhere in this Annual Report on Form 10-K. The Credit Facility also contains an annual commitment fee of 0.10% on the daily undrawn balance of the facility. As of December 31, 2025, we had $82.2 million in the form of outstanding standby letters of credit, with no amounts outstanding under the Credit Facility.",
+   "diff_ops": [],
+   "verified": true
+  }
+ ],
+ "generated_at": "2026-12-01 21:12:19 UTC",
+ "trace": [
+  {
+   "agent": "Fetcher",
+   "action": "Resolve ticker to SEC CIK",
+   "status": "ok",
+   "started": 1796159524.491534,
+   "ms": 63,
+   "detail": "Snap Inc (CIK 0001564408)",
+   "meta": {},
+   "t_offset_ms": 0
+  },
+  {
+   "agent": "Fetcher",
+   "action": "Locate the two latest 10-K filings",
+   "status": "ok",
+   "started": 1796159524.5554147,
+   "ms": 13,
+   "detail": "10-K filed 2026-02-05 vs 10-K filed 2025-02-05",
+   "meta": {},
+   "t_offset_ms": 63
+  },
+  {
+   "agent": "Fetcher",
+   "action": "Download filings from EDGAR (rate-limited, cached)",
+   "status": "ok",
+   "started": 1796159524.5689342,
+   "ms": 116,
+   "detail": "2989 KB + 2876 KB",
+   "meta": {},
+   "t_offset_ms": 77
+  },
+  {
+   "agent": "Extractor",
+   "action": "Isolate Item 1A Risk Factors and Item 7 MD&A",
+   "status": "ok",
+   "started": 1796159524.6858046,
+   "ms": 6262,
+   "detail": "Risk Factors 375->391 paragraphs, MD&A 105->104 paragraphs",
+   "meta": {},
+   "t_offset_ms": 194
+  },
+  {
+   "agent": "Differ",
+   "action": "Align paragraphs year over year (fuzzy similarity matrix)",
+   "status": "ok",
+   "started": 1796159530.9485142,
+   "ms": 634,
+   "detail": "Risk Factors: +22 / -6 / ~46; MD&A: +10 / -11 / ~26; top 42 sent to Analyst",
+   "meta": {},
+   "t_offset_ms": 6457
+  },
+  {
+   "agent": "Analyst",
+   "action": "Classify 42 changes with Gemini (structured JSON)",
+   "status": "ok",
+   "started": 1796159531.583401,
+   "ms": 7608,
+   "detail": "42 raw findings from 7 batches; models: gemini-3.5-flash-lite x7",
+   "meta": {},
+   "t_offset_ms": 7091
+  },
+  {
+   "agent": "Analyst",
+   "action": "batch ri13..ri68: 6 findings via gemini-3.5-flash-lite",
+   "status": "ok",
+   "started": 1796159534.7696137,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 10278
+  },
+  {
+   "agent": "Analyst",
+   "action": "batch ri38..ri41: 6 findings via gemini-3.5-flash-lite",
+   "status": "ok",
+   "started": 1796159534.7780106,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 10286
+  },
+  {
+   "agent": "Analyst",
+   "action": "batch ri11..ri20: 6 findings via gemini-3.5-flash-lite",
+   "status": "ok",
+   "started": 1796159535.1403532,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 10648
+  },
+  {
+   "agent": "Analyst",
+   "action": "batch ri16..ri10: 6 findings via gemini-3.5-flash-lite",
+   "status": "ok",
+   "started": 1796159536.969482,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 12478
+  },
+  {
+   "agent": "Analyst",
+   "action": "batch ri63..ri66: 6 findings via gemini-3.5-flash-lite",
+   "status": "ok",
+   "started": 1796159537.3970044,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 12905
+  },
+  {
+   "agent": "Analyst",
+   "action": "batch md43..md41: 6 findings via gemini-3.5-flash-lite",
+   "status": "ok",
+   "started": 1796159537.6281621,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 13136
+  },
+  {
+   "agent": "Analyst",
+   "action": "batch md42..md8: 6 findings via gemini-3.5-flash-lite",
+   "status": "ok",
+   "started": 1796159539.1826482,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 14691
+  },
+  {
+   "agent": "Verifier",
+   "action": "Ground every claim in verbatim filing text",
+   "status": "ok",
+   "started": 1796159539.1918678,
+   "ms": 9,
+   "detail": "kept 30 of 42; dropped 12 (immaterial (analyst): 12)",
+   "meta": {},
+   "t_offset_ms": 14700
+  },
+  {
+   "agent": "Reporter",
+   "action": "Assemble report and cache it",
+   "status": "ok",
+   "started": 1796159539.2012403,
+   "ms": 0,
+   "detail": "30 verified findings",
+   "meta": {},
+   "t_offset_ms": 14709
+  }
+ ],
+ "elapsed_s": 14.7
+}

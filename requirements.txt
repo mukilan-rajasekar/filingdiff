@@ -1,0 +1,10 @@
+beautifulsoup4==4.15.0
+fastapi==0.165.0
+google-genai==3.6.1
+httpx==0.29.0
+lxml==6.2.1
+numpy==2.5.5
+pydantic==2.14.4
+python-dotenv==1.2.4
+RapidFuzz==3.14.7
+uvicorn[standard]==0.55.0

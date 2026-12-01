@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FilingDiff: what changed in the 10-K</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="logo">&#916;</span> FilingDiff</div>
+  <div class="tag">Multi-agent detector of what changed between a company's last two 10-Ks. Every claim is verified against the filing text.</div>
+</header>
+
+<section class="search">
+  <form id="form">
+    <input id="ticker" placeholder="Ticker, e.g. NVDA" autocomplete="off" maxlength="10">
+    <button type="submit" id="go">Analyze</button>
+    <label class="refresh"><input type="checkbox" id="refresh"> re-run agents (skip cache)</label>
+  </form>
+  <div id="demos" class="demos"></div>
+</section>
+
+<details class="how" id="how">
+  <summary>How it works: 6 agents</summary>
+  <div class="pipeline">
+    <div class="agent a1"><b>1 Fetcher</b><span>SEC EDGAR APIs, rate-limited, disk cache</span></div><i>&#8594;</i>
+    <div class="agent a2"><b>2 Extractor</b><span>Item 1A Risk Factors + Item 7 MD&amp;A</span></div><i>&#8594;</i>
+    <div class="agent a3"><b>3 Differ</b><span>fuzzy paragraph alignment, ranked edits</span></div><i>&#8594;</i>
+    <div class="agent a4"><b>4 Analyst</b><span>Gemini, JSON schema, model fallback</span></div><i>&#8594;</i>
+    <div class="agent a5"><b>5 Verifier</b><span>drops any claim not quoted verbatim</span></div><i>&#8594;</i>
+    <div class="agent a6"><b>6 Reporter</b><span>cached report + agent trace</span></div>
+  </div>
+</details>
+
+<main class="layout">
+  <section id="report" class="report">
+    <div class="empty">Pick a demo ticker or type any US-listed ticker to compare its two latest annual reports.</div>
+  </section>
+  <aside class="timeline">
+    <h3>Agent timeline</h3>
+    <div id="status" class="status idle">idle</div>
+    <ol id="trace"></ol>
+  </aside>
+</main>
+<footer>Data: SEC EDGAR public APIs. Analysis: Google Gemini. Not investment advice.</footer>
+<script src="/static/app.js"></script>
+</body>
+</html>
