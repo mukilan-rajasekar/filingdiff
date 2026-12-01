@@ -16,3 +16,5 @@ video_build/s*_imgs.txt
 video_build/concat.txt
 video_build/check*.png
 deploy_hf.py
+eval/live_log.txt
+video_build/tts_test*

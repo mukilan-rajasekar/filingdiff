@@ -1,0 +1,234 @@
+[
+ {
+  "ticker": "NVDA",
+  "ok": true,
+  "complete": true,
+  "seconds": 17.1,
+  "edits_detected": 151,
+  "sent_to_analyst": 42,
+  "sent_via_triggers": 9,
+  "analyst_findings": 42,
+  "unreviewed": 0,
+  "verifier_dropped": 11,
+  "verifier_dropped_by_reason": {
+   "immaterial (analyst)": 10,
+   "quote cites unchanged text": 1
+  },
+  "checker_supported": 31,
+  "checker_partial": 0,
+  "checker_unsupported": 0,
+  "findings_shown": 31,
+  "tokens": {
+   "input": 25033,
+   "output": 8082,
+   "llm_calls": 11
+  }
+ },
+ {
+  "ticker": "TSLA",
+  "ok": true,
+  "complete": true,
+  "seconds": 18.2,
+  "edits_detected": 130,
+  "sent_to_analyst": 42,
+  "sent_via_triggers": 6,
+  "analyst_findings": 42,
+  "unreviewed": 0,
+  "verifier_dropped": 11,
+  "verifier_dropped_by_reason": {
+   "immaterial (analyst)": 11
+  },
+  "checker_supported": 31,
+  "checker_partial": 0,
+  "checker_unsupported": 0,
+  "findings_shown": 31,
+  "tokens": {
+   "input": 39987,
+   "output": 8782,
+   "llm_calls": 11
+  }
+ },
+ {
+  "ticker": "KO",
+  "ok": true,
+  "complete": true,
+  "seconds": 22.0,
+  "edits_detected": 137,
+  "sent_to_analyst": 42,
+  "sent_via_triggers": 17,
+  "analyst_findings": 42,
+  "unreviewed": 0,
+  "verifier_dropped": 24,
+  "verifier_dropped_by_reason": {
+   "immaterial (analyst)": 24
+  },
+  "checker_supported": 17,
+  "checker_partial": 1,
+  "checker_unsupported": 0,
+  "findings_shown": 18,
+  "tokens": {
+   "input": 42807,
+   "output": 6923,
+   "llm_calls": 10
+  }
+ },
+ {
+  "ticker": "MSFT",
+  "ok": true,
+  "complete": true,
+  "seconds": 26.8,
+  "edits_detected": 148,
+  "sent_to_analyst": 42,
+  "sent_via_triggers": 4,
+  "analyst_findings": 42,
+  "unreviewed": 0,
+  "verifier_dropped": 10,
+  "verifier_dropped_by_reason": {
+   "immaterial (analyst)": 10
+  },
+  "checker_supported": 31,
+  "checker_partial": 1,
+  "checker_unsupported": 0,
+  "findings_shown": 32,
+  "tokens": {
+   "input": 31256,
+   "output": 8637,
+   "llm_calls": 11
+  }
+ },
+ {
+  "ticker": "AAPL",
+  "ok": true,
+  "complete": true,
+  "seconds": 17.0,
+  "edits_detected": 125,
+  "sent_to_analyst": 42,
+  "sent_via_triggers": 9,
+  "analyst_findings": 42,
+  "unreviewed": 0,
+  "verifier_dropped": 12,
+  "verifier_dropped_by_reason": {
+   "immaterial (analyst)": 11,
+   "quote cites unchanged text": 1
+  },
+  "checker_supported": 30,
+  "checker_partial": 0,
+  "checker_unsupported": 0,
+  "findings_shown": 30,
+  "tokens": {
+   "input": 34672,
+   "output": 8463,
+   "llm_calls": 11
+  }
+ },
+ {
+  "ticker": "PFE",
+  "ok": true,
+  "complete": true,
+  "seconds": 27.3,
+  "edits_detected": 51,
+  "sent_to_analyst": 42,
+  "sent_via_triggers": 4,
+  "analyst_findings": 42,
+  "unreviewed": 0,
+  "verifier_dropped": 17,
+  "verifier_dropped_by_reason": {
+   "immaterial (analyst)": 14,
+   "quote not found verbatim (hallucination guard)": 3
+  },
+  "checker_supported": 25,
+  "checker_partial": 0,
+  "checker_unsupported": 0,
+  "findings_shown": 25,
+  "tokens": {
+   "input": 43316,
+   "output": 8068,
+   "llm_calls": 11
+  }
+ },
+ {
+  "ticker": "JPM",
+  "ok": true,
+  "complete": true,
+  "seconds": 163.0,
+  "edits_detected": 590,
+  "sent_to_analyst": 42,
+  "sent_via_triggers": 11,
+  "analyst_findings": 42,
+  "unreviewed": 0,
+  "verifier_dropped": 16,
+  "verifier_dropped_by_reason": {
+   "immaterial (analyst)": 14,
+   "quote not found verbatim (hallucination guard)": 2
+  },
+  "checker_supported": 25,
+  "checker_partial": 0,
+  "checker_unsupported": 1,
+  "findings_shown": 25,
+  "tokens": {
+   "input": 20105,
+   "output": 8231,
+   "llm_calls": 11
+  }
+ },
+ {
+  "ticker": "SNAP",
+  "ok": true,
+  "complete": true,
+  "seconds": 19.7,
+  "edits_detected": 160,
+  "sent_to_analyst": 42,
+  "sent_via_triggers": 20,
+  "analyst_findings": 42,
+  "unreviewed": 0,
+  "verifier_dropped": 14,
+  "verifier_dropped_by_reason": {
+   "immaterial (analyst)": 14
+  },
+  "checker_supported": 28,
+  "checker_partial": 0,
+  "checker_unsupported": 0,
+  "findings_shown": 28,
+  "tokens": {
+   "input": 45452,
+   "output": 8798,
+   "llm_calls": 11
+  }
+ },
+ {
+  "ticker": "GOOGL",
+  "ok": true,
+  "complete": true,
+  "seconds": 16.5,
+  "edits_detected": 241,
+  "sent_to_analyst": 42,
+  "sent_via_triggers": 7,
+  "analyst_findings": 42,
+  "unreviewed": 0,
+  "verifier_dropped": 17,
+  "verifier_dropped_by_reason": {
+   "immaterial (analyst)": 14,
+   "quote too short": 1,
+   "quote not found verbatim (hallucination guard)": 2
+  },
+  "checker_supported": 25,
+  "checker_partial": 0,
+  "checker_unsupported": 0,
+  "findings_shown": 25,
+  "tokens": {
+   "input": 27075,
+   "output": 7767,
+   "llm_calls": 11
+  }
+ },
+ {
+  "summary": {
+   "runs": 9,
+   "succeeded": 9,
+   "complete": 9,
+   "p50_seconds": 19.7,
+   "max_seconds": 163.0,
+   "mean_tokens": 42606
+  }
+ }
+]

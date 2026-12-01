@@ -1,8 +1,6 @@
 """FastAPI entry point: JSON API + static single-page UI."""
 from __future__ import annotations
 
-import re
-
 from fastapi import FastAPI, HTTPException
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
@@ -45,8 +43,9 @@ def report(ticker: str):
 
 @app.post("/api/analyze")
 def analyze(req: AnalyzeRequest):
-    t = req.ticker.upper().strip()
-    if not re.fullmatch(r"[A-Z][A-Z0-9.\-]{0,9}", t):
+    try:
+        t = pipeline.valid_ticker(req.ticker)
+    except ValueError:
         raise HTTPException(400, "Invalid ticker")
     if not req.refresh:
         cached = pipeline.cached_report(t)

@@ -1,0 +1,2659 @@
+{
+ "ticker": "GOOGL",
+ "version": 2,
+ "company": "Alphabet Inc.",
+ "cik": "0001652044",
+ "filings": {
+  "new": {
+   "form": "10-K",
+   "accession": "0001652044-26-000018",
+   "filing_date": "2026-02-05",
+   "report_date": "2025-12-31",
+   "primary_doc": "goog-20251231.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm"
+  },
+  "old": {
+   "form": "10-K",
+   "accession": "0001652044-25-000014",
+   "filing_date": "2025-02-05",
+   "report_date": "2024-12-31",
+   "primary_doc": "goog-20241231.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/goog-20241231.htm"
+  }
+ },
+ "sections_unavailable": [],
+ "diff_stats": {
+  "risk_factors": {
+   "old_paragraphs": 152,
+   "new_paragraphs": 155,
+   "unchanged": 73,
+   "modified": 64,
+   "added": 18,
+   "removed": 15,
+   "flagged_small_edits": 1,
+   "section_found": true,
+   "candidates_sent": 30
+  },
+  "mdna": {
+   "old_paragraphs": 198,
+   "new_paragraphs": 186,
+   "unchanged": 95,
+   "modified": 50,
+   "added": 41,
+   "removed": 53,
+   "flagged_small_edits": 1,
+   "section_found": true,
+   "candidates_sent": 12
+  }
+ },
+ "candidates": [
+  {
+   "id": "ri50",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 368.0,
+   "flags": [
+    "date_shift"
+   ],
+   "preview": "\u2022AI: Laws and regulations focused on the development, use, and provision of AI technologies and other digital products and services, which could result in monet"
+  },
+  {
+   "id": "ri26",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 220.0,
+   "flags": [],
+   "preview": "Our ability to scale our technical infrastructure is increasingly constrained by the availability of power, water, and land. For example, energy supply is const"
+  },
+  {
+   "id": "ri44",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 220.0,
+   "flags": [],
+   "preview": "and other critical infrastructure, which could affect our or other parties' systems. We expect to continue to experience such incidents or vulnerabilities in th"
+  },
+  {
+   "id": "ri17",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 192.0,
+   "flags": [],
+   "preview": "We may experience downward pressure on our operating margin resulting from a variety of factors. These include increasing costs for many aspects of our business"
+  },
+  {
+   "id": "ri7",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 164.0,
+   "flags": [],
+   "preview": "To meet the compute capacity demands of AI training and inference, as well as traditional cloud computing services, we are entering into significant leasing arr"
+  },
+  {
+   "id": "ri59",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 164.0,
+   "flags": [],
+   "preview": "Furthermore, in December 2020, a number of state Attorneys General, led by the Texas Attorney General, filed a lawsuit in the US District Court for the Eastern "
+  },
+  {
+   "id": "ri84",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 153.6,
+   "flags": [],
+   "preview": "In addition, we may experience downward pressure on our operating margin resulting from a variety of factors, such as an increase in the mix of lower-margin pro"
+  },
+  {
+   "id": "ri97",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 153.6,
+   "flags": [],
+   "preview": "The trading price of our stock has at times experienced significant volatility and may continue to be volatile. In addition to the factors discussed in this rep"
+  },
+  {
+   "id": "ri53",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 137.3,
+   "flags": [],
+   "preview": "\u2022Content moderation: Various laws covering content moderation and removal, and related disclosure obligations, such as the EU's Digital Services Act, Florida's "
+  },
+  {
+   "id": "ri42",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 137.0,
+   "flags": [
+    "signal"
+   ],
+   "preview": "Our products and services involve the storage, handling, and transmission of proprietary and other sensitive information. Malicious software such as viruses, so"
+  },
+  {
+   "id": "ri58",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 136.0,
+   "flags": [],
+   "preview": "For example, the DOJ and a number of state Attorneys General filed a lawsuit concerning our Search and Search advertising practices and our compliance with US a"
+  },
+  {
+   "id": "ri92",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 131.2,
+   "flags": [],
+   "preview": "Furthermore, in December 2020, several State Attorneys General, led by the Texas Attorney General, filed an antitrust lawsuit in the U.S. District Court for the"
+  },
+  {
+   "id": "ri63",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 125.8,
+   "flags": [],
+   "preview": "of data protection laws, imposing specific obligations with respect to the processing of personal data, including required notices, consents, and opt-outs. Furt"
+  },
+  {
+   "id": "ri1",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 125.4,
+   "flags": [
+    "signal"
+   ],
+   "preview": "Our operations and financial results are subject to various risks and uncertainties, including but not limited to those described below, which could harm our bu"
+  },
+  {
+   "id": "ri10",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 125.0,
+   "flags": [
+    "signal"
+   ],
+   "preview": "In addition, new and evolving products and services, including those that use AI, raise ethical, technological, legal, regulatory, and other challenges, which c"
+  },
+  {
+   "id": "ri76",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 123.8,
+   "flags": [],
+   "preview": "\u2022failure to obtain required approvals on a timely basis, if at all, from governmental authorities, or conditions placed upon approval, either of which could, am"
+  },
+  {
+   "id": "ri66",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 123.0,
+   "flags": [
+    "signal"
+   ],
+   "preview": "\u2022The EU's Digital Markets Act, which requires in-scope companies to obtain user consent for combining data across certain products and require search engines to"
+  },
+  {
+   "id": "ri9",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 117.3,
+   "flags": [],
+   "preview": "Within Google Cloud, we devote significant resources to develop and deploy our enterprise-ready cloud services, including Google Cloud Platform and Google Works"
+  },
+  {
+   "id": "ri62",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 117.3,
+   "flags": [],
+   "preview": "Authorities around the world have adopted and are considering a number of legislative and regulatory proposals concerning data protection, data usage and portab"
+  },
+  {
+   "id": "ri88",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 112.2,
+   "flags": [],
+   "preview": "we face the risk of cyber attacks by nation-states and state-sponsored actors. These attacks may target us or our customers, particularly our public sector cust"
+  },
+  {
+   "id": "ri60",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 110.5,
+   "flags": [],
+   "preview": "We are also subject to a variety of claims including product warranty, product liability, and consumer protection claims related to product defects, among other"
+  },
+  {
+   "id": "ri90",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 108.8,
+   "flags": [],
+   "preview": "For example, the DOJ and a number of state Attorneys General filed a lawsuit alleging that Google violated antitrust laws relating to Search and Search advertis"
+  },
+  {
+   "id": "ri13",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 108.0,
+   "flags": [],
+   "preview": "We are developing frontier generative AI models and building AI capabilities into products and services across the company, tailoring them to the evolving prefe"
+  },
+  {
+   "id": "ri27",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 108.0,
+   "flags": [],
+   "preview": "We may enter into long-term contracts for materials and products that commit us to significant terms and conditions. We may face costs for materials and product"
+  },
+  {
+   "id": "ri41",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 108.0,
+   "flags": [],
+   "preview": "Many websites violate or attempt to violate our guidelines, including by seeking to inappropriately rank higher in search results than our search engine's asses"
+  },
+  {
+   "id": "ri72",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 108.0,
+   "flags": [],
+   "preview": "Further, due to shifting economic and political conditions, tax policies, laws, or rates in various jurisdictions may be subject to significant changes in ways "
+  },
+  {
+   "id": "ri54",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 105.6,
+   "flags": [],
+   "preview": "In addition, the applicability and scope of these and other laws and regulations, as interpreted by courts, regulators, or administrative bodies, remain uncerta"
+  },
+  {
+   "id": "ri18",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 105.3,
+   "flags": [],
+   "preview": "Our patents, trademarks, trade secrets, copyrights, and other intellectual property rights are important assets for us. Various events outside of our control po"
+  },
+  {
+   "id": "ri33",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 97.2,
+   "flags": [],
+   "preview": "We may from time to time access capital markets for debt or seek to enter into other forms of financing, such as leases. Any difficulty in accessing capital mar"
+  },
+  {
+   "id": "ri93",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 88.4,
+   "flags": [],
+   "preview": "defamation, negligence, breaches of contract, patent, copyright and trademark infringement, unfair competition, unlawful activity, torts, privacy rights violati"
+  },
+  {
+   "id": "md6",
+   "section": "mdna",
+   "kind": "added",
+   "score": 220.0,
+   "flags": [],
+   "preview": "Increased Investment in Technical Infrastructure: We continue to invest in capital expenditures as we scale our technical infrastructure, in particular for AI, "
+  },
+  {
+   "id": "md4",
+   "section": "mdna",
+   "kind": "added",
+   "score": 164.0,
+   "flags": [],
+   "preview": "Expanded AI Offerings in our Products and Services: The continuing evolution of the online world has contributed to the growth of our business. We expect that t"
+  },
+  {
+   "id": "md28",
+   "section": "mdna",
+   "kind": "added",
+   "score": 159.5,
+   "flags": [],
+   "preview": "\u2022In 2025, we entered into definitive agreements to acquire Wiz, a leading cloud security platform, for $32.0 billion, and Intersect, a provider of data center a"
+  },
+  {
+   "id": "md40",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 159.0,
+   "flags": [
+    "date_shift"
+   ],
+   "preview": "The increase in TAC from 2024 to 2025 was largely due to an increase in TAC paid to distribution partners, primarily driven by growth in revenues subject to TAC"
+  },
+  {
+   "id": "md7",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 125.0,
+   "flags": [],
+   "preview": "Continued Investment in Intellectual Property through R&D and Acquisitions: We continue to make significant research and development investments in areas of str"
+  },
+  {
+   "id": "md1",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 121.0,
+   "flags": [
+    "date_shift"
+   ],
+   "preview": "The following section generally discusses 2025 results compared to 2024 results. Discussion of 2024 results compared to 2023 results to the extent not included "
+  },
+  {
+   "id": "md11",
+   "section": "mdna",
+   "kind": "added",
+   "score": 120.7,
+   "flags": [],
+   "preview": "In 2025, we raised capital through the issuance of debt and we expect to continue to assess the use of debt and other forms of financing in the future. We expec"
+  },
+  {
+   "id": "md12",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 119.0,
+   "flags": [],
+   "preview": "Changes in social, political, economic, tax, and regulatory conditions or in laws and policies governing a wide range of topics and related legal matters, inclu"
+  },
+  {
+   "id": "md84",
+   "section": "mdna",
+   "kind": "added",
+   "score": 117.6,
+   "flags": [],
+   "preview": "In December 2025, we entered into a definitive agreement to acquire Intersect, which provides data center and energy infrastructure solutions, for $4.8 billion "
+  },
+  {
+   "id": "md79",
+   "section": "mdna",
+   "kind": "added",
+   "score": 108.0,
+   "flags": [],
+   "preview": "We have material purchase commitments and other contractual obligations primarily related to energy take-or-pay contracts, licenses (including content licenses)"
+  },
+  {
+   "id": "md53",
+   "section": "mdna",
+   "kind": "added",
+   "score": 103.7,
+   "flags": [],
+   "preview": "In January 2026, the OECD introduced new guidance including a \"Side-by-Side Safe Harbor\" which, if elected, exempts U.S. domestic operations from being taxed by"
+  },
+  {
+   "id": "md77",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 98.4,
+   "flags": [],
+   "preview": "As of December 31, 2025, we had short-term accrued legal and regulatory fines and settlements of $15.6 billion. This amount primarily included EC fines, in addi"
+  }
+ ],
+ "not_sent": [
+  {
+   "id": "ri91",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 86.4,
+   "flags": [],
+   "preview": "Also, in December 2023, a California jury delivered a verdict in Epic Games v. Google finding that Google violated antitrust laws relating to Google Play's business. The presiding judge issued a remed"
+  },
+  {
+   "id": "ri95",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 86.4,
+   "flags": [],
+   "preview": "regimes. The U.S. has imposed a 1% excise tax on the fair market value of shares repurchased, which could potentially increase in the future. The Organization for Economic Cooperation and Development "
+  },
+  {
+   "id": "ri55",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 84.0,
+   "flags": [],
+   "preview": "Further, we are subject to evolving laws, regulations, policies, and international accords relating to matters beyond our core products and services, including environmental sustainability, climate ch"
+  },
+  {
+   "id": "ri4",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 81.0,
+   "flags": [],
+   "preview": "We believe AI is quickly reshaping the advertising industry, including how ads are delivered online, and we and our competitors are constantly adjusting to meet this shift and provide new and evolving"
+  },
+  {
+   "id": "ri22",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 80.0,
+   "flags": [],
+   "preview": "new and innovative products and services that better serve the needs of our users, advertisers, customers, content providers, and other partners. Our brands have been, and may in the future be, harmed"
+  },
+  {
+   "id": "ri69",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 80.0,
+   "flags": [],
+   "preview": "Many of our agreements with our customers and partners, including certain suppliers, require us to defend against certain intellectual property infringement claims and in some cases indemnify them for"
+  },
+  {
+   "id": "ri70",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 80.0,
+   "flags": [],
+   "preview": "result in loss of revenues and harm our business. Moreover, intellectual property indemnities provided to us by our suppliers, when obtainable, may not cover all damages and losses suffered by us and "
+  },
+  {
+   "id": "ri89",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 76.8,
+   "flags": [],
+   "preview": "implementation of AI in our offerings and internal systems) could subject us to regulatory action and legal liability, including under specific legislation regulating AI, as well as new applications o"
+  },
+  {
+   "id": "ri11",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 74.2,
+   "flags": [],
+   "preview": "Our business environment is rapidly evolving and intensely competitive. Our businesses face changing technologies, shifting user needs, and frequent introductions of rival products and services. To co"
+  },
+  {
+   "id": "ri14",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 74.2,
+   "flags": [],
+   "preview": "AI products and technologies that are similar or superior to our technologies or more cost-effective to develop or deploy. Other companies may also have (or in the future may obtain) patents or other "
+  },
+  {
+   "id": "ri6",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 71.6,
+   "flags": [],
+   "preview": "We have invested and expect to expand our investment in new businesses, products, services, and technologies in a wide range of industries beyond online advertising. The investments that we are making"
+  },
+  {
+   "id": "ri77",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 62.4,
+   "flags": [],
+   "preview": "realize the expected financial or strategic goals of a transaction; or investigations or litigation by governmental authorities related to our acquisitions, investments, and other strategic arrangemen"
+  },
+  {
+   "id": "ri40",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 62.0,
+   "flags": [],
+   "preview": "significantly in efforts to promote high-quality and relevant results and to detect and prevent low-quality content and invalid traffic, we have been unable and may continue to be unable to detect and"
+  },
+  {
+   "id": "ri43",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 61.0,
+   "flags": [],
+   "preview": "We experience cyber attacks and other attempts to gain unauthorized access to our systems on a regular basis. Cyber attacks continue to evolve in sophistication and volume, and inherently may be diffi"
+  },
+  {
+   "id": "ri5",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 59.4,
+   "flags": [],
+   "preview": "Changes to our advertising policies and data privacy practices, as well as changes to other companies' advertising or data privacy practices have in the past, and may in the future, affect the adverti"
+  },
+  {
+   "id": "ri29",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 56.1,
+   "flags": [],
+   "preview": "The availability of our products and services and fulfillment of our customer contracts depend on the continuing operation of our information technology and communications systems. Our systems are vul"
+  },
+  {
+   "id": "ri94",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 52.8,
+   "flags": [],
+   "preview": "Furthermore, due to shifting economic and political conditions, tax policies, laws, or rates in various jurisdictions may be subject to significant changes in ways that could harm our financial condit"
+  },
+  {
+   "id": "ri28",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 52.7,
+   "flags": [],
+   "preview": "Our devices have had, and in the future may have, quality issues resulting from design, manufacturing, or operations. Sometimes, these issues may be caused by components we purchase from other manufac"
+  },
+  {
+   "id": "ri39",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 49.0,
+   "flags": [],
+   "preview": "We, like others in the industry, face violations of our content guidelines across our platforms, including sophisticated attempts by bad actors to manipulate our hosting and advertising systems to fra"
+  },
+  {
+   "id": "ri57",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 48.6,
+   "flags": [],
+   "preview": "The US Department of Justice (DOJ), various states, and other plaintiffs have filed, and may continue to file in the future, several antitrust lawsuits about aspects of our business, including our adv"
+  },
+  {
+   "id": "ri75",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 45.0,
+   "flags": [],
+   "preview": "outstanding Class B stock, which represented approximately 52.7% of the voting power of our outstanding common stock. Through their stock ownership, Larry and Sergey have significant influence over al"
+  },
+  {
+   "id": "ri85",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 44.0,
+   "flags": [],
+   "preview": "Furthermore, failure to maintain and enhance our brands could harm our business, reputation, financial condition, and operating results. Our success will depend largely on our ability to remain a tech"
+  },
+  {
+   "id": "ri16",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 43.2,
+   "flags": [],
+   "preview": "Our revenue growth rate could decline over time as a result of a number of factors, including changes in customer usage and demand for our existing products and increasing demand for competing technol"
+  },
+  {
+   "id": "ri74",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 43.0,
+   "flags": [],
+   "preview": "Our Class B stock has 10 votes per share, our Class A stock has one vote per share, and our Class C stock has no voting rights. As of December 31, 2025, Larry Page and Sergey Brin beneficially owned a"
+  },
+  {
+   "id": "ri25",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 41.0,
+   "flags": [],
+   "preview": "We have experienced and may in the future experience supply shortages, price increases, quality issues, or longer lead times that could harm our operations, driven by raw material or component availab"
+  },
+  {
+   "id": "ri82",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 40.0,
+   "flags": [],
+   "preview": "We believe that our corporate culture fosters innovation, creativity, and teamwork. As our organization grows and evolves, we may need to adapt our corporate culture and work environments to ever-chan"
+  },
+  {
+   "id": "ri49",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 37.8,
+   "flags": [],
+   "preview": "\u2022Competition and technology platforms' business practices: Laws and regulations focused on large technology platforms, including the Digital Markets Act in the European Union (EU) and the Act on Promo"
+  },
+  {
+   "id": "ri36",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 36.0,
+   "flags": [],
+   "preview": "We measure certain of our non-marketable equity and debt securities, and certain other instruments including stock-based compensation (SBC) awards of Other Bet companies, at fair value on a nonrecurri"
+  },
+  {
+   "id": "ri46",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 35.7,
+   "flags": [],
+   "preview": "We may also be unsuccessful in our efforts to enforce our policies or otherwise prevent or remediate any such incidents. Any of the foregoing developments may negatively affect user trust and engageme"
+  },
+  {
+   "id": "ri47",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 35.7,
+   "flags": [],
+   "preview": "regulatory inquiries, which could result in monetary penalties and damages, divert management's time and attention, and lead to enhanced regulatory oversight."
+  },
+  {
+   "id": "ri56",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 35.1,
+   "flags": [],
+   "preview": "We are subject to claims, lawsuits, regulatory and government inquiries and investigations, other proceedings, and orders involving competition, intellectual property, data privacy and security, tax a"
+  },
+  {
+   "id": "ri8",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 35.0,
+   "flags": [],
+   "preview": "We have invested and expect to significantly expand our investment in property and equipment, including our technical infrastructure, and we expect these assets to benefit our business over their esti"
+  },
+  {
+   "id": "ri21",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 34.0,
+   "flags": [],
+   "preview": "Our strong brands have significantly contributed to the success of our business. Maintaining and enhancing the brands within Google Services, Google Cloud, and Other Bets increases our ability to ente"
+  },
+  {
+   "id": "ri65",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 29.0,
+   "flags": [],
+   "preview": "\u2022Various US federal, US state, and foreign privacy laws related to the processing and security of personal data, including (1) comprehensive privacy laws that provide data privacy rights (including, i"
+  },
+  {
+   "id": "ri51",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 28.4,
+   "flags": [],
+   "preview": "\u2022Data privacy, collection, processing, and portability: Laws and regulations further restricting the collection, processing, or sharing of user or advertising-related data, including privacy and data "
+  },
+  {
+   "id": "ri86",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 28.1,
+   "flags": [],
+   "preview": "We face a number of risks related to manufacturing and supply chain management, which could affect our ability to supply both our products and our services."
+  },
+  {
+   "id": "ri83",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 28.0,
+   "flags": [],
+   "preview": "We have invested and expect to continue to invest in new businesses, products, services, and technologies in a wide range of industries beyond online advertising. The investments that we are making ac"
+  },
+  {
+   "id": "ri19",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 26.0,
+   "flags": [],
+   "preview": "We also seek to maintain certain intellectual property as trade secrets. The confidentiality of such trade secrets and other sensitive information could be compromised, which could cause us to lose th"
+  },
+  {
+   "id": "ri32",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 26.0,
+   "flags": [],
+   "preview": "Disruptions in our ability to access future financing or manage our indebtedness could adversely affect our ability to execute our strategy and harm our financial condition."
+  },
+  {
+   "id": "ri78",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 25.5,
+   "flags": [],
+   "preview": "\u2022failure to realize the value of investments and joint ventures due to a lack of liquidity or an inability to identify buyers or negotiate favorable terms for intended divestitures;"
+  },
+  {
+   "id": "ri52",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 25.0,
+   "flags": [],
+   "preview": "\u2022Copyright and other intellectual property: Copyright and related laws, including the EU Directive on Copyright in the Digital Single Market and European Economic Area transpositions, which have intro"
+  },
+  {
+   "id": "ri81",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 23.8,
+   "flags": [],
+   "preview": "Our ability to compete effectively and our future success depend on our continuing to identify, hire, develop, motivate, and retain highly skilled personnel for all areas of our organization. Competit"
+  },
+  {
+   "id": "ri35",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 23.0,
+   "flags": [],
+   "preview": "The fair value of our debt and equity investments may in the future be, and certain investments have been in the past, negatively affected by liquidity, credit deterioration or losses, performance and"
+  },
+  {
+   "id": "ri15",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 22.0,
+   "flags": [],
+   "preview": "Our financial condition and operating results may also suffer if our products and services are not responsive in a timely manner to the evolving needs and desires of our users, advertisers, publishers"
+  },
+  {
+   "id": "ri34",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 22.0,
+   "flags": [],
+   "preview": "leases, backstops, guarantees, and potential liabilities from large commercial agreements, could harm our financial condition and reduce our financial and business flexibility."
+  },
+  {
+   "id": "ri96",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 19.4,
+   "flags": [],
+   "preview": "The trading price for our Class A stock and non-voting Class C stock may continue to be volatile."
+  },
+  {
+   "id": "ri87",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 17.6,
+   "flags": [],
+   "preview": "As a result of these factors, the value of our investments could decline, which could harm our financial condition and operating results."
+  },
+  {
+   "id": "ri73",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 14.0,
+   "flags": [],
+   "preview": "We engage in share repurchases of our Class A and Class C stock from time to time in accordance with authorizations from the Board of Directors of Alphabet. Our repurchase program does not have an exp"
+  },
+  {
+   "id": "ri23",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 13.5,
+   "flags": [],
+   "preview": "We face a number of manufacturing and supply chain risks that could affect our ability to supply our products and services and harm our business, financial condition, and operating results."
+  },
+  {
+   "id": "ri2",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 13.0,
+   "flags": [],
+   "preview": "We generate a significant portion of our revenues from advertising. Reduced spending by advertisers, a loss of partners, shifts in online advertising, new and evolving advertising formats, or new or e"
+  },
+  {
+   "id": "ri38",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 11.0,
+   "flags": [],
+   "preview": "While the modalities used to access information is evolving, people access our products and services through a growing variety of devices such as phones, laptops and tablets, video game consoles, voic"
+  },
+  {
+   "id": "ri37",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 10.8,
+   "flags": [],
+   "preview": "Our evolving AI-enabled products and services may give rise to risks related to harmful content, inaccuracies, discrimination, intellectual property infringement or misappropriation, violation of righ"
+  },
+  {
+   "id": "ri30",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 10.0,
+   "flags": [],
+   "preview": "Our international operations are significant to our revenues and net income, and we plan to continue growing internationally. International revenues accounted for approximately 52% of consolidated rev"
+  },
+  {
+   "id": "ri20",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 9.0,
+   "flags": [],
+   "preview": "Any significant impairment of our intellectual property rights could harm our business and ability to compete. Protecting our intellectual property rights is costly and time consuming; any increase in"
+  },
+  {
+   "id": "ri31",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 9.0,
+   "flags": [],
+   "preview": "Because we conduct business in currencies other than US dollars but report our financial results in US dollars, we have faced, and will continue to face, exposure to fluctuations in foreign currency e"
+  },
+  {
+   "id": "ri45",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 9.0,
+   "flags": [],
+   "preview": "We may experience security and privacy issues, whether due to employee or insider error or malfeasance, system errors, or vulnerabilities in our or other parties' systems. While we may not determine s"
+  },
+  {
+   "id": "ri64",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 9.0,
+   "flags": [],
+   "preview": "\u2022The EU General Data Protection Regulation and the UK General Data Protection Regulations, which apply to all of our activities conducted from an establishment in the EU or the UK, respectively, or re"
+  },
+  {
+   "id": "ri68",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 9.0,
+   "flags": [],
+   "preview": "We, like other internet, technology, and media companies, are frequently subject to litigation based on allegations of infringement or other violations of intellectual property rights, including paten"
+  },
+  {
+   "id": "ri80",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 8.1,
+   "flags": [],
+   "preview": "Our acquisitions and other strategic arrangements could also result in dilutive issuances of our equity securities, the incurrence of debt, contingent liabilities, or amortization expenses, or impairm"
+  },
+  {
+   "id": "ri3",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 7.0,
+   "flags": [],
+   "preview": "We generated more than 70% of total revenues from online advertising in 2025. Many of our advertisers, companies that distribute our products and services, digital publishers, and content providers ca"
+  },
+  {
+   "id": "ri61",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 7.0,
+   "flags": [],
+   "preview": "Estimating liabilities for our pending proceedings is a complex, fact-specific, and speculative process that requires significant judgment, and the amounts we are ultimately liable for may differ from"
+  },
+  {
+   "id": "ri79",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 5.0,
+   "flags": [],
+   "preview": "\u2022liability for activities of the acquired company before the acquisition, including intellectual property infringement claims, data privacy and security issues, violations of laws, commercial disputes"
+  },
+  {
+   "id": "ri12",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 4.0,
+   "flags": [],
+   "preview": "We have many competitors in different industries. Our current and potential domestic and international competitors range from large and established companies to emerging start-ups. Some competitors ha"
+  },
+  {
+   "id": "ri24",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 4.0,
+   "flags": [],
+   "preview": "We rely on contract manufacturers to manufacture or assemble our devices as well as servers and networking equipment used in our technical infrastructure, certain components of which we may supply. We"
+  },
+  {
+   "id": "ri48",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 4.0,
+   "flags": [],
+   "preview": "Our products and services depend on the ability of our users to access the Internet, and certain of our products require significant network capacity to work effectively. Currently, this access is pro"
+  },
+  {
+   "id": "ri67",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 4.0,
+   "flags": [],
+   "preview": "Further, we are subject to evolving laws and regulations that dictate whether, how, and under what circumstances we can transfer, process, or receive personal data, as well as ongoing enforcement acti"
+  },
+  {
+   "id": "ri71",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 4.0,
+   "flags": [],
+   "preview": "We are subject to a variety of taxes and tax collection obligations in the US and numerous foreign jurisdictions. Our effective tax rates are affected by a variety of factors, including changes in the"
+  },
+  {
+   "id": "md93",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 96.6,
+   "flags": [],
+   "preview": "The continuing evolution of the online world has contributed to the growth of our business and our revenues since inception. We expect that this evolution will continue to benefit our business and our"
+  },
+  {
+   "id": "md80",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 93.2,
+   "flags": [],
+   "preview": "As of December 31, 2025, we provided backstops in the form of financial guarantees and credit derivatives with maximum potential amount of future payments of $5.7 billion and $16.9 billion, respective"
+  },
+  {
+   "id": "md83",
+   "section": "mdna",
+   "kind": "added",
+   "score": 86.7,
+   "flags": [],
+   "preview": "In March 2025, we entered into a definitive agreement to acquire Wiz, Inc. (\"Wiz\"), a leading cloud security platform, for $32.0 billion, subject to closing adjustments, in an all-cash transaction. Th"
+  },
+  {
+   "id": "md133",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 86.4,
+   "flags": [],
+   "preview": "As of December 31, 2024, we had $10.0 billion of revolving credit facilities, $4.0 billion expiring in April 2025 and $6.0 billion expiring in April 2028. The interest rates for all credit facilities "
+  },
+  {
+   "id": "md99",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 83.2,
+   "flags": [],
+   "preview": "As interactions between users and advertisers change, and as online user behavior evolves, for example with AI, we continue to expand our product offerings to serve these changing needs, which may aff"
+  },
+  {
+   "id": "md5",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 82.4,
+   "flags": [],
+   "preview": "Increasing Revenues Beyond Advertising: Revenues from cloud, consumer subscriptions, platforms, and devices, which may have differing characteristics than our advertising revenues, have grown over tim"
+  },
+  {
+   "id": "md44",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 81.0,
+   "flags": [],
+   "preview": "General and administrative expenses increased $7.3 billion from 2024 to 2025, primarily driven by an increase in expenses related to legal and other matters of $6.2 billion, largely the result of the "
+  },
+  {
+   "id": "md96",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 79.9,
+   "flags": [],
+   "preview": "We benefit from advertising revenues generated from different channels, including mobile, and newer advertising formats. The margins from these channels and newer products have generally been lower th"
+  },
+  {
+   "id": "md50",
+   "section": "mdna",
+   "kind": "added",
+   "score": 78.2,
+   "flags": [],
+   "preview": "The effective tax rate increased from 2024 to 2025. This increase was primarily due to a decrease in the US Federal Foreign Derived Intangible Income tax deduction, a non-deductible EC fine and legal "
+  },
+  {
+   "id": "md42",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 74.0,
+   "flags": [],
+   "preview": "Research and development expenses increased $11.8 billion from 2024 to 2025, primarily driven by increases in employee compensation expenses of $6.9 billion and depreciation expense of $2.4 billion. T"
+  },
+  {
+   "id": "md135",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 73.4,
+   "flags": [],
+   "preview": "In 2017, 2018, and 2019, the European Commission (EC) announced decisions that certain actions taken by Google infringed European competition law and imposed fines of \u20ac2.4 billion ($2.7 billion as of "
+  },
+  {
+   "id": "md82",
+   "section": "mdna",
+   "kind": "added",
+   "score": 72.9,
+   "flags": [],
+   "preview": "We may experience increases in the costs associated with our purchase commitments and other contractual obligations as a result of ongoing developments surrounding international trade. For details on "
+  },
+  {
+   "id": "md63",
+   "section": "mdna",
+   "kind": "added",
+   "score": 70.2,
+   "flags": [],
+   "preview": "As of December 31, 2025, we have entered into leases primarily related to data centers that have not yet commenced with short-term and long-term future lease payments of $5.8 billion and $52.7 billion"
+  }
+ ],
+ "analyst_stats": {
+  "batches": 7,
+  "failed_batches": 0,
+  "models": {
+   "gemini-3.5-flash-lite": 7
+  },
+  "retried_missing": 0,
+  "unreviewed": 0,
+  "unreviewed_ids": [],
+  "input_tokens": 17914,
+  "output_tokens": 6310,
+  "llm_calls": 7
+ },
+ "verifier_stats": {
+  "checked": 42,
+  "kept": 25,
+  "dropped": 17,
+  "dropped_by_reason": {
+   "immaterial (analyst)": 14,
+   "quote too short": 1,
+   "quote not found verbatim (hallucination guard)": 2
+  },
+  "side_corrected": 0,
+  "dropped_items": [
+   {
+    "change_id": "ri13",
+    "headline": "Modifications to AI competitive advantage and proprietary risks",
+    "category": "SOFTENED",
+    "reason": "quote too short",
+    "quote": "Additionally, other companies may develop"
+   },
+   {
+    "change_id": "md6",
+    "headline": "Alphabet expects significant capex and infrastructure cost increases for AI",
+    "category": "GUIDANCE_CHANGE",
+    "reason": "quote not found verbatim (hallucination guard)",
+    "quote": "In 2025, we invested heavily in capital expenditures and in 2026, we expect to significantly increase, relative to 2025, our investment in our technical infrastructure"
+   },
+   {
+    "change_id": "md28",
+    "headline": "Agreements to acquire Wiz for $32 billion and Intersect",
+    "category": "BUSINESS_UPDATE",
+    "reason": "quote not found verbatim (hallucination guard)",
+    "quote": "In 2025, we entered into definitive agreements to acquire Wiz, a leading cloud security platform, for $32.0 billion, and Intersect, a provider of data center and energy infrastructure solutions, for $4.8 billion in cash plus the assumption of debt."
+   }
+  ]
+ },
+ "checker_stats": {
+  "checked": 25,
+  "supported": 25,
+  "partial": 0,
+  "unsupported": 0,
+  "unchecked": 0,
+  "category_flags": 0,
+  "input_tokens": 9161,
+  "output_tokens": 1457,
+  "llm_calls": 4,
+  "dropped_items": []
+ },
+ "findings": [
+  {
+   "change_id": "ri59",
+   "material": true,
+   "category": "BUSINESS_UPDATE",
+   "severity": 5,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "Detailed antitrust litigation updates including DOJ ad tech case ruling",
+   "takeaway": "The company added specific disclosures on the April 2025 mixed decision in the DOJ ad tech antitrust trial and potential structural remedies.",
+   "evidence_quote": "In April 2025, the presiding judge issued a mixed decision in the DOJ case against us, ruling that neither our advertiser tools nor the DoubleClick and AdMeld acquisitions were anticompetitive, but that our publisher tools unfairly excluded rivals.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "Furthermore, in December 2020, a number of state Attorneys General, led by the Texas Attorney General, filed a lawsuit in the US District Court for the Eastern District of Texas concerning our advertising technology and our compliance with US antitrust laws and other laws. In January 2023, the DOJ and a number of state Attorneys General sued in the Eastern District of Virginia alleging similar antitrust violations relating to our advertising technology. In April 2025, the presiding judge issued a mixed decision in the DOJ case against us, ruling that neither our advertiser tools nor the DoubleClick and AdMeld acquisitions were anticompetitive, but that our publisher tools unfairly excluded rivals. A separate proceeding to determine remedies, the range of which varies widely, took place in September 2025 with the parties presenting differing remedy proposals. The DOJ's remedy proposal includes structural remedies that could harm our business. Closing arguments were held in November 2025, and we are awaiting a final judgment. After that judgment, we plan to appeal the adverse portion of the April 2025 decision and potentially aspects of the remedies decision. A trial in the state Attorneys General case in the Eastern District of Texas will take place after a decision on remedies is issued in the DOJ advertising technology case, and could result in remedies that could harm our business, reputation, financial condition, and operating results.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Excerpts show detailed new antitrust litigation disclosures.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri58",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 5,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "DOJ antitrust lawsuit remedies and final judgment disclosed",
+   "takeaway": "The company added a disclosure detailing the adverse court ruling in the DOJ search antitrust case and the entry of a final judgment requiring remedies and data sharing.",
+   "evidence_quote": "In August 2024, the US District Court for the District of Columbia ruled against Google, and in December 2025, entered a final judgment requiring remedies, which, among other things, imposes restrictions on how we distribute our services and requires us to share certain search data with and offer syndication services to certain competitors.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "For example, the DOJ and a number of state Attorneys General filed a lawsuit concerning our Search and Search advertising practices and our compliance with US antitrust laws. In August 2024, the US District Court for the District of Columbia ruled against Google, and in December 2025, entered a final judgment requiring remedies, which, among other things, imposes restrictions on how we distribute our services and requires us to share certain search data with and offer syndication services to certain competitors. In January 2026, we appealed the final judgment and moved to pause implementation of certain remedies. In February 2026, the DOJ and state Attorneys General also appealed.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Paragraph added for search antitrust remedy disclosures.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri26",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 4,
+   "impact": "OPERATIONS_SUPPLY",
+   "headline": "Power, water, and land constraints impacting AI infrastructure scaling",
+   "takeaway": "Alphabet warns that physical resource limitations and specialized chip supplier concentrations could restrict its ability to scale AI and Cloud infrastructure.",
+   "evidence_quote": "Our ability to scale our technical infrastructure is increasingly constrained by the availability of power, water, and land.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "Our ability to scale our technical infrastructure is increasingly constrained by the availability of power, water, and land. For example, energy supply is constrained globally due to the significant increase in demand for and limited availability of energy to power AI compute. Securing this capacity involves entering into complex, long-lead-time arrangements. Additionally, manufacturing and supply of servers and network equipment for our technical infrastructure, particularly for specialized AI chips, is limited to a small number of qualified suppliers. Extended or unforeseen disruptions at these suppliers could impact our ability to meet customer demand. Failure to secure sufficient capacity in a timely manner would limit our ability to train models and serve Cloud customers.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Paragraph correctly details constraints on power, water, land, and AI chips.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri17",
+   "material": true,
+   "category": "ESCALATED",
+   "severity": 4,
+   "impact": "MARGINS",
+   "headline": "Expanded warnings regarding downward pressure on operating margins",
+   "takeaway": "The risk factor now explicitly cites product mix shifts toward lower-margin offerings like devices and Cloud, alongside fixed cost pressures.",
+   "evidence_quote": "We may experience downward pressure on our operating margin resulting from a variety of factors.",
+   "evidence_side": "new",
+   "old_quote": "for many aspects of our business, including higher level of investment in technical infrastructure.",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
+   "old": "for many aspects of our business, including higher level of investment in technical infrastructure. Further, certain of our costs and expenses are generally less variable in nature and may not correlate to changes in revenue. We may also not be able to continue to execute our efficiency efforts successfully or in a timely manner. Due to these factors and the evolving nature of our business, our historical revenue growth rate and historical operating margin may not be indicative of our future performance. For additional information, see Trends in Our Business and Financial Effect and Revenues and Monetization Metrics in Part II, Item 7 of this Annual Report on Form 10-K.",
+   "new": "We may experience downward pressure on our operating margin resulting from a variety of factors. These include increasing costs for many aspects of our business resulting from a higher level of investment in technical infrastructure, increasing regulations, and increasing competition. Certain of our costs and expenses are relatively fixed and may not correlate to changes in revenue, and we may also not be able to continue to drive efficiencies at the rate we have in the past. We may also face margin compression from an increase in the mix of lower-margin products and services, in particular from the continued expansion of our business into new fields, including products and services such as Google Cloud, our devices, and consumer subscription products, as well as significant investments in Other Bets. For instance, margins on our devices have had, and may continue to have, an adverse effect on our consolidated margins due to pricing pressures and higher cost of sales. Due to these factors and the evolving nature of our business, our historical revenue growth rate and historical operating margin may not be indicative of our future performance. For additional information, see Trends in Our Business and Financial Effect and Revenues and Monetization Metrics in Part II, Item 7 of this Annual Report on Form 10-K.",
+   "diff_ops": [
+    [
+     "+",
+     "We may experience downward pressure on our operating margin resulting from a variety of factors. These include increasing costs"
+    ],
+    [
+     "=",
+     "for many aspects of our"
+    ],
+    [
+     "-",
+     "business, including"
+    ],
+    [
+     "+",
+     "business resulting from a"
+    ],
+    [
+     "=",
+     "higher level of investment in technical"
+    ],
+    [
+     "-",
+     "infrastructure. Further, certain"
+    ],
+    [
+     "+",
+     "infrastructure, increasing regulations, and increasing competition. Certain"
+    ],
+    [
+     "=",
+     "of our costs and expenses are"
+    ],
+    [
+     "-",
+     "generally less variable in nature"
+    ],
+    [
+     "+",
+     "relatively fixed"
+    ],
+    [
+     "=",
+     "and may not correlate to changes in"
+    ],
+    [
+     "-",
+     "revenue. We"
+    ],
+    [
+     "+",
+     "revenue, and we"
+    ],
+    [
+     "=",
+     "may also not be able to continue to"
+    ],
+    [
+     "-",
+     "execute"
+    ],
+    [
+     "+",
+     "drive efficiencies at the rate we have in the past. We may also face margin compression from an increase in the mix of lower-margin products and services, in particular from the continued expansion of"
+    ],
+    [
+     "=",
+     "our"
+    ],
+    [
+     "-",
+     "efficiency efforts successfully or"
+    ],
+    [
+     "+",
+     "business into new fields, including products and services such as Google Cloud, our devices, and consumer subscription products, as well as significant investments"
+    ],
+    [
+     "=",
+     "in"
+    ],
+    [
+     "-",
+     "a timely manner."
+    ],
+    [
+     "+",
+     "Other Bets. For instance, margins on our devices have had, and may continue to have, an adverse effect on our consolidated margins due to pricing pressures and higher cost of sales."
+    ],
+    [
+     "=",
+     "Due to these factors and the evolving nature of our business, our historical revenue growth rate and historical operating margin may not be indicative of our future performance. For additional information, see Trends in Our Business and Financial Effect and Revenues and Monetization Metrics in Part II, Item 7 of this Annual Report on Form 10-K."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Text modified to include device and cloud margin compression risks.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri62",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 4,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "New data protection risk regarding AI training data",
+   "takeaway": "The company added a risk factor highlighting how the adoption of AI technologies and their reliance on large datasets has triggered new and evolving interpretations by data protection authorities.",
+   "evidence_quote": "Additionally, the increasing adoption of AI technologies, which rely on the collection of large amounts of data and use of such data for training purposes, has led data protection authorities around the world to consider and adopt new and evolving interpretations",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "Authorities around the world have adopted and are considering a number of legislative and regulatory proposals concerning data protection, data usage and portability, and encryption of user data. Additionally, the increasing adoption of AI technologies, which rely on the collection of large amounts of data and use of such data for training purposes, has led data protection authorities around the world to consider and adopt new and evolving interpretations",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "New paragraph describes AI training data regulatory interpretations.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri60",
+   "material": true,
+   "category": "ESCALATED",
+   "severity": 4,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "Expanded legal liability disclosures for content and AI",
+   "takeaway": "The company expanded its litigation risk disclosures to explicitly enumerate claims like defamation, negligence, copyright infringement, and privacy violations based on content and product design.",
+   "evidence_quote": "Claims have been brought, and we expect will continue to be brought, against us for defamation, negligence, breaches of contract, patent, copyright, and trademark infringement, unfair competition, unlawful activity, torts, privacy rights violations, fraud, or other legal theories based on the nature and content of information available on or via our services, the design and effect of our products and services, or due to our involvement in hosting, transmitting, marketing, branding, or providing access to content created by third parties.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
+   "old": "We are also subject to a variety of claims including product warranty, product liability, and consumer protection claims related to product defects, among other litigation, and we may also be subject to claims involving health and safety, hazardous materials usage, other environmental effects, AI training, development, and commercialization, or service disruptions or failures. Claims have been brought, and we expect will continue to be brought, against us for",
+   "new": "We are also subject to a variety of claims including product warranty, product liability, and consumer protection claims related to product defects, among other litigation, and we may also be subject to claims involving health and safety, hazardous materials usage, other environmental effects, AI training, development, and commercialization, or service disruptions or failures. Claims have been brought, and we expect will continue to be brought, against us for defamation, negligence, breaches of contract, patent, copyright, and trademark infringement, unfair competition, unlawful activity, torts, privacy rights violations, fraud, or other legal theories based on the nature and content of information available on or via our services, the design and effect of our products and services, or due to our involvement in hosting, transmitting, marketing, branding, or providing access to content created by third parties.",
+   "diff_ops": [
+    [
+     "=",
+     "We are also subject to a variety of claims including product warranty, product liability, and consumer protection claims related to product defects, among other litigation, and we may also be subject to claims involving health and safety, hazardous materials usage, other environmental effects, AI training, development, and commercialization, or service disruptions or failures. Claims have been brought, and we expect will continue to be brought, against us for"
+    ],
+    [
+     "+",
+     "defamation, negligence, breaches of contract, patent, copyright, and trademark infringement, unfair competition, unlawful activity, torts, privacy rights violations, fraud, or other legal theories based on the nature and content of information available on or via our services, the design and effect of our products and services, or due to our involvement in hosting, transmitting, marketing, branding, or providing access to content created by third parties."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Added explicit claim types like defamation and negligence.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri72",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 4,
+   "impact": "CASH_FLOW_CAPEX",
+   "headline": "New tax risks including OECD global minimum tax rules",
+   "takeaway": "Alphabet added a disclosure warning that international tax initiatives like the 15% global minimum tax could increase effective tax rates and cash taxes.",
+   "evidence_quote": "Over 140 countries are negotiating changes to international tax policies led by the Organization for Economic Cooperation and Development (OECD), including a 15% global minimum tax rate.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "Further, due to shifting economic and political conditions, tax policies, laws, or rates in various jurisdictions may be subject to significant changes in ways that could harm our financial condition and operating results. For example, various jurisdictions around the world have enacted or are considering revenue-based taxes such as digital services taxes and other targeted taxes, which could lead to inconsistent and potentially overlapping international tax regimes. The US has imposed a 1% excise tax on the fair market value of shares repurchased, which could increase in the future. Over 140 countries are negotiating changes to international tax policies led by the Organization for Economic Cooperation and Development (OECD), including a 15% global minimum tax rate. In January 2026, the OECD announced a \"Side-by-Side Safe Harbor\" that exempts US operations of US-parented companies from global minimum tax rules. Adoption of minimum tax rules outside the US could increase our effective tax rate and cash tax payments.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "New paragraph details tax policies and OECD global minimum tax.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri54",
+   "material": true,
+   "category": "ESCALATED",
+   "severity": 4,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "Expanded AI regulatory and legal liability risk disclosures",
+   "takeaway": "Alphabet expanded its risk factors to explicitly warn of regulatory action and legal liability from implementing AI in its offerings and internal systems.",
+   "evidence_quote": "Our development, use, and commercialization of AI products and services (including our implementation of AI in our offerings and internal systems) could subject us to regulatory action and legal liability, including under specific legislation regulating AI, as well as new applications of existing data protection, cybersecurity, privacy, intellectual property, and other laws.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
+   "old": "In addition, the applicability and scope of these and other laws and regulations, as interpreted by courts, regulators, or administrative bodies, remain uncertain and could be interpreted in ways that harm our business. For example, we rely on statutory safe harbors, like those set forth in the Digital Millennium Copyright Act and Section 230 of the Communications Decency Act in the U.S. and the Digital Services Act in Europe, to protect against liability for various linking, caching, ranking, recommending, and hosting activities. Legislation or court rulings affecting these safe harbors may harm us and may impose significant operational challenges. There are legislative proposals and pending litigation in the U.S., EU, and around the world that could diminish or eliminate safe harbor protection for websites and online platforms. Our development, use, and commercialization of AI products and services (including our",
+   "new": "In addition, the applicability and scope of these and other laws and regulations, as interpreted by courts, regulators, or administrative bodies, remain uncertain and could be interpreted in ways that harm our business. For example, we rely on statutory safe harbors, like those set forth in the Digital Millennium Copyright Act and Section 230 of the Communications Decency Act in the US and the Digital Services Act in Europe, to protect against liability for various linking, caching, ranking, recommending, and hosting activities. Legislation or court rulings affecting these safe harbors may harm us and may impose significant operational challenges. There are legislative proposals and pending litigation in the US, EU, and around the world that could diminish or eliminate safe harbor protection for websites and online platforms. Our development, use, and commercialization of AI products and services (including our implementation of AI in our offerings and internal systems) could subject us to regulatory action and legal liability, including under specific legislation regulating AI, as well as new applications of existing data protection, cybersecurity, privacy, intellectual property, and other laws.",
+   "diff_ops": [
+    [
+     "=",
+     "In addition, the applicability and scope of these and other laws and regulations, as interpreted by courts, regulators, or administrative bodies, remain uncertain and could be interpreted in ways that harm our business. For example, we rely on statutory safe harbors, like those set forth in the Digital Millennium Copyright Act and Section 230 of the Communications Decency Act in the"
+    ],
+    [
+     "-",
+     "U.S."
+    ],
+    [
+     "+",
+     "US"
+    ],
+    [
+     "=",
+     "and the Digital Services Act in Europe, to protect against liability for various linking, caching, ranking, recommending, and hosting activities. Legislation or court rulings affecting these safe harbors may harm us and may impose significant operational challenges. There are legislative proposals and pending litigation in the"
+    ],
+    [
+     "-",
+     "U.S.,"
+    ],
+    [
+     "+",
+     "US,"
+    ],
+    [
+     "=",
+     "EU, and around the world that could diminish or eliminate safe harbor protection for websites and online platforms. Our development, use, and commercialization of AI products and services (including our"
+    ],
+    [
+     "+",
+     "implementation of AI in our offerings and internal systems) could subject us to regulatory action and legal liability, including under specific legislation regulating AI, as well as new applications of existing data protection, cybersecurity, privacy, intellectual property, and other laws."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Modified to add internal AI implementation risks.",
+   "category_ok": true
+  },
+  {
+   "change_id": "md4",
+   "material": true,
+   "category": "GUIDANCE_CHANGE",
+   "severity": 4,
+   "impact": "MARGINS",
+   "headline": "AI monetization may alter revenue growth rates and margin trends",
+   "takeaway": "Alphabet warned that incorporating AI into products like Search and Cloud could lead to different monetization patterns compared to legacy offerings, potentially impacting revenue growth and margins.",
+   "evidence_quote": "As we continue to incorporate AI into our products and services, such as with AI Overviews and AI Mode in Search, and with enterprise AI solutions on our Google Cloud Platform, we may monetize differently",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "mdna",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "Expanded AI Offerings in our Products and Services: The continuing evolution of the online world has contributed to the growth of our business. We expect that this evolution, including user engagement with AI products and services, will continue to benefit our business and our revenues. As we continue to incorporate AI into our products and services, such as with AI Overviews and AI Mode in Search, and with enterprise AI solutions on our Google Cloud Platform, we may monetize differently than our historical consumer and enterprise offerings which could affect revenue growth rates and margin trends. When developing new products and services we generally focus first on user experience and then on monetization. At the same time, we face increasing competition, including from other developers and providers of AI products and services, which may affect our revenues.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Excerpts show new disclosure about AI monetization impacts on revenue and margins.",
+   "category_ok": true
+  },
+  {
+   "change_id": "md84",
+   "material": true,
+   "category": "BUSINESS_UPDATE",
+   "severity": 4,
+   "impact": "CASH_FLOW_CAPEX",
+   "headline": "Agreement to acquire Intersect for $4.8 billion in cash",
+   "takeaway": "Alphabet agreed to acquire data center and energy infrastructure provider Intersect for $4.8 billion in cash plus debt assumption, expanding energy infrastructure commitments.",
+   "evidence_quote": "In December 2025, we entered into a definitive agreement to acquire Intersect, which provides data center and energy infrastructure solutions, for $4.8 billion in cash, plus the assumption of debt.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "mdna",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "In December 2025, we entered into a definitive agreement to acquire Intersect, which provides data center and energy infrastructure solutions, for $4.8 billion in cash, plus the assumption of debt. The acquisition of Intersect is expected to close in the first half of 2026, subject to customary closing conditions.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Excerpts confirm the Intersect acquisition agreement details and price.",
+   "category_ok": true
+  },
+  {
+   "change_id": "md77",
+   "material": true,
+   "category": "BUSINESS_UPDATE",
+   "severity": 4,
+   "impact": "BALANCE_SHEET",
+   "headline": "Disclosed $15.6 billion in short-term accrued legal and regulatory fines",
+   "takeaway": "Alphabet explicitly disclosed holding $15.6 billion in short-term accrued legal and regulatory fines and settlements as of year-end 2025.",
+   "evidence_quote": "As of December 31, 2025, we had short-term accrued legal and regulatory fines and settlements of $15.6 billion.",
+   "evidence_side": "new",
+   "old_quote": "We included the outstanding EC fines, including any under appeal, in accrued expenses and other current liabilities on our Consolidated Balance Sheets.",
+   "section": "mdna",
+   "kind": "modified",
+   "flags": [],
+   "old": "We included the outstanding EC fines, including any under appeal, in accrued expenses and other current liabilities on our Consolidated Balance Sheets. For additional information, see Note 10 of the Notes to Consolidated Financial Statements included in Item 8 of this Annual Report on Form 10-K.",
+   "new": "As of December 31, 2025, we had short-term accrued legal and regulatory fines and settlements of $15.6 billion. This amount primarily included EC fines, in addition to accruals related to other legal matters and regulatory fines and settlements. For additional information, see Note 10 of the Notes to Consolidated Financial Statements included in Item 8 of this Annual Report on Form 10-K.",
+   "diff_ops": [
+    [
+     "-",
+     "We"
+    ],
+    [
+     "+",
+     "As of December 31, 2025, we had short-term accrued legal and regulatory fines and settlements of $15.6 billion. This amount primarily"
+    ],
+    [
+     "=",
+     "included"
+    ],
+    [
+     "-",
+     "the outstanding"
+    ],
+    [
+     "=",
+     "EC fines,"
+    ],
+    [
+     "-",
+     "including any under appeal,"
+    ],
+    [
+     "=",
+     "in"
+    ],
+    [
+     "-",
+     "accrued expenses"
+    ],
+    [
+     "+",
+     "addition to accruals related to other legal matters"
+    ],
+    [
+     "=",
+     "and"
+    ],
+    [
+     "-",
+     "other current liabilities on our Consolidated Balance Sheets."
+    ],
+    [
+     "+",
+     "regulatory fines and settlements."
+    ],
+    [
+     "=",
+     "For additional information, see Note 10 of the Notes to Consolidated Financial Statements included in Item 8 of this Annual Report on Form 10-K."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Old text lacked the $15.6 billion figure, which is newly specified in the new text.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri50",
+   "material": true,
+   "category": "ESCALATED",
+   "severity": 3,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "Expanded AI regulatory risks covering global and state legislation",
+   "takeaway": "The company added significant detail regarding emerging global regulations and an increase in US state-level AI legislation and safety obligations.",
+   "evidence_quote": "Various countries, including Brazil, India, Japan, South Korea, Singapore, and Vietnam, have also enacted or are considering enacting regulations focused on AI.",
+   "evidence_side": "new",
+   "old_quote": "In the U.S., there is increasing uncertainty as to the federal government's approach to AI regulation going forward,",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [
+    "date_shift"
+   ],
+   "old": "\u2022AI: Laws and regulations focused on the development, use, and provision of AI technologies and other digital products and services, which could result in monetary penalties or other regulatory actions. For example, the EU AI Act came into force on August 1, 2024, and will generally become fully applicable after a two-year transitional period (although certain obligations will take effect at an earlier or later time). The EU AI Act introduces various requirements for AI systems and models placed on the market or put into service in the EU, including specific transparency and other requirements for general purpose AI systems and the models on which those systems are based. In the U.S., there is increasing uncertainty as to the federal government's approach to AI regulation going forward, as the continued applicability of the White House's 2023 Executive Order on the Safe, Secure, and Trustworthy Development and Use of Artificial Intelligence, which lays out a framework for the U.S. government, among other things, to monitor private sector development of certain foundation models, remains subject to regulatory development. Several states are considering enacting or have already enacted regulations concerning the use of AI technologies, including those focused on consumer protection, and depending on the scope of AI regulation at the federal level, some states may move to regulate AI model development and deployment. Further, at the federal and state level, there have been various proposals (and in some cases laws enacted) addressing \"deepfakes\" and other AI-generated synthetic media.",
+   "new": "\u2022AI: Laws and regulations focused on the development, use, and provision of AI technologies and other digital products and services, which could result in monetary penalties or other regulatory actions. For example, the EU AI Act came into force on August 1, 2024, and will generally become fully applicable after a two-year transitional period (although certain obligations have already taken effect). The EU AI Act introduces various requirements for AI systems and models placed on the market in the EU, including specific transparency, safety, and copyright requirements for general purpose AI systems and the models on which those systems are based. Various countries, including Brazil, India, Japan, South Korea, Singapore, and Vietnam, have also enacted or are considering enacting regulations focused on AI. In the US, an increasing amount of legislative and regulatory activity regarding AI is taking place at the state level. In 2025, state legislatures considered more than 1,000 AI-related bills, including on fundamental model research and development, synthetic media, algorithmic decision-making, and many others, and took a variety of approaches to AI regulation. For instance, in 2025, California and New York passed the Transparency in Frontier Artificial Intelligence Act and the Responsible AI Safety and Education Act, respectively, each of which imposes safety and reporting obligations on developers of frontier models. At the same time, the White House's Executive Order, Removing Barriers to American Leadership in Artificial Intelligence, prioritizes deregulation, while its AI Action Plan emphasizes accelerating American innovation leadership.",
+   "diff_ops": [
+    [
+     "=",
+     "\u2022AI: Laws and regulations focused on the development, use, and provision of AI technologies and other digital products and services, which could result in monetary penalties or other regulatory actions. For example, the EU AI Act came into force on August 1, 2024, and will generally become fully applicable after a two-year transitional period (although certain obligations"
+    ],
+    [
+     "-",
+     "will take effect at an earlier or later time)."
+    ],
+    [
+     "+",
+     "have already taken effect)."
+    ],
+    [
+     "=",
+     "The EU AI Act introduces various requirements for AI systems and models placed on the market"
+    ],
+    [
+     "-",
+     "or put into service"
+    ],
+    [
+     "=",
+     "in the EU, including specific"
+    ],
+    [
+     "-",
+     "transparency"
+    ],
+    [
+     "+",
+     "transparency, safety,"
+    ],
+    [
+     "=",
+     "and"
+    ],
+    [
+     "-",
+     "other"
+    ],
+    [
+     "+",
+     "copyright"
+    ],
+    [
+     "=",
+     "requirements for general purpose AI systems and the models on which those systems are based."
+    ],
+    [
+     "+",
+     "Various countries, including Brazil, India, Japan, South Korea, Singapore, and Vietnam, have also enacted or are considering enacting regulations focused on AI."
+    ],
+    [
+     "=",
+     "In the"
+    ],
+    [
+     "-",
+     "U.S., there"
+    ],
+    [
+     "+",
+     "US, an increasing amount of legislative and regulatory activity regarding AI"
+    ],
+    [
+     "=",
+     "is"
+    ],
+    [
+     "-",
+     "increasing uncertainty as to"
+    ],
+    [
+     "+",
+     "taking place at"
+    ],
+    [
+     "=",
+     "the"
+    ],
+    [
+     "-",
+     "federal government's approach"
+    ],
+    [
+     "+",
+     "state level. In 2025, state legislatures considered more than 1,000 AI-related bills, including on fundamental model research and development, synthetic media, algorithmic decision-making, and many others, and took a variety of approaches"
+    ],
+    [
+     "=",
+     "to AI"
+    ],
+    [
+     "-",
+     "regulation going forward, as"
+    ],
+    [
+     "+",
+     "regulation. For instance, in 2025, California and New York passed"
+    ],
+    [
+     "=",
+     "the"
+    ],
+    [
+     "-",
+     "continued applicability"
+    ],
+    [
+     "+",
+     "Transparency in Frontier Artificial Intelligence Act and the Responsible AI Safety and Education Act, respectively, each"
+    ],
+    [
+     "=",
+     "of"
+    ],
+    [
+     "+",
+     "which imposes safety and reporting obligations on developers of frontier models. At the same time,"
+    ],
+    [
+     "=",
+     "the White House's"
+    ],
+    [
+     "-",
+     "2023"
+    ],
+    [
+     "=",
+     "Executive"
+    ],
+    [
+     "-",
+     "Order on the Safe, Secure, and Trustworthy Development and Use of"
+    ],
+    [
+     "+",
+     "Order, Removing Barriers to American Leadership in"
+    ],
+    [
+     "=",
+     "Artificial Intelligence,"
+    ],
+    [
+     "-",
+     "which lays out a framework for the U.S. government, among other things, to monitor private sector development of certain foundation models, remains subject to regulatory development. Several states are considering enacting or have already enacted regulations concerning the use of"
+    ],
+    [
+     "+",
+     "prioritizes deregulation, while its"
+    ],
+    [
+     "=",
+     "AI"
+    ],
+    [
+     "-",
+     "technologies, including those focused on consumer protection, and depending on the scope of AI regulation at the federal level, some states may move to regulate AI model development and deployment. Further, at the federal and state level, there have been various proposals (and in some cases laws enacted) addressing \"deepfakes\" and other AI-generated synthetic media."
+    ],
+    [
+     "+",
+     "Action Plan emphasizes accelerating American innovation leadership."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "New text expands extensively on state-level legislation and international AI regulations.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri44",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 3,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "Elevated cyberattack risks from nation-states and geopolitical tensions",
+   "takeaway": "A new risk disclosure highlights heightened vulnerability to cyber attacks from state-sponsored actors, exacerbated by ongoing global conflicts.",
+   "evidence_quote": "In addition, we face the risk of cyber attacks and data exfiltration or compromise by nation-states and state-sponsored actors.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "and other critical infrastructure, which could affect our or other parties' systems. We expect to continue to experience such incidents or vulnerabilities in the future. Our efforts to prevent security incidents and address undesirable activity on our platform may require us to spend additional resources to prepare and defend against such threats, and could also increase the risk of retaliatory attack. In addition, we face the risk of cyber attacks and data exfiltration or compromise by nation-states and state-sponsored actors. These attacks may target us or our customers, particularly our public sector customers (including federal, state, and local governments). Geopolitical tensions or armed conflicts, such as the ongoing conflict in the Middle East and Ukraine, may increase these risks.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "New paragraph details state-sponsored attacks and geopolitical risks.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri7",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 3,
+   "impact": "CASH_FLOW_CAPEX",
+   "headline": "Risks from major third-party leasing and long-duration commercial agreements",
+   "takeaway": "Alphabet discloses new financial and operational exposure associated with third-party compute leasing and long-term contracts.",
+   "evidence_quote": "To meet the compute capacity demands of AI training and inference, as well as traditional cloud computing services, we are entering into significant leasing arrangements with third party operators, which may increase costs and operational complexity.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "To meet the compute capacity demands of AI training and inference, as well as traditional cloud computing services, we are entering into significant leasing arrangements with third party operators, which may increase costs and operational complexity. We also have a number of large, long-duration commercial agreements, which could increase our liabilities and obligations in the event of nonperformance by us, our counterparties, or vendors. In such nonperformance or an industry downturn, we may incur additional liabilities, have excess capacity that we cannot easily redeploy, and not receive payments from our counterparties or customers.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "New paragraph added regarding third-party leasing and long-duration commercial contracts.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri53",
+   "material": true,
+   "category": "ESCALATED",
+   "severity": 3,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "Child safety and content moderation risk language expanded",
+   "takeaway": "The company added specific references to child safety regulations and access restrictions, highlighting growing regulatory friction for platform content.",
+   "evidence_quote": "Additionally, new regulations apply to online child safety, including access and content restrictions as well as other limitations for minors, which may also conflict with rights of free expression and access to information.",
+   "evidence_side": "new",
+   "old_quote": "Additionally, legislators are increasingly focused on regulating online child safety, including content protections for minors under eighteen years of age.",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
+   "old": "\u2022Content moderation: Various laws covering content moderation and removal, and related disclosure obligations, such as the EU's Digital Services Act, Florida's Senate Bill 7072 and Texas' House Bill 20, and laws and proposed legislation in Singapore, Australia, and the United Kingdom that impose penalties for failure to remove certain types of content or require disclosure of information about the operation of our services and algorithms, which may make it harder for services like Google Search and YouTube to detect and deal with low-quality, deceptive, or harmful content, or on the other hand, may impinge on the rights of free expression, which, in turn, could impact how our platforms are viewed by users. Additionally, legislators are increasingly focused on regulating online child safety, including content protections for minors under eighteen years of age. These regulations could result in our having to modify our products and services and incur additional costs to operate and monitor minors' experiences on our products and services.",
+   "new": "\u2022Content moderation: Various laws covering content moderation and removal, and related disclosure obligations, such as the EU's Digital Services Act, Florida's Senate Bill 7072 and Texas' House Bill 20, and laws and proposed legislation in Singapore, Australia, and the United Kingdom (UK) that impose penalties for failure to remove certain types of content or require disclosure of information about the operation of our services and algorithms, which may make it harder for services like Google Search and YouTube to detect and limit low-quality, deceptive, or harmful content, or, on the other hand, may impinge on the rights of free expression and access to content. Additionally, new regulations apply to online child safety, including access and content restrictions as well as other limitations for minors, which may also conflict with rights of free expression and access to information. These regulations could result in our having to modify our products and services and monitor minors' experiences on our products and services.",
+   "diff_ops": [
+    [
+     "=",
+     "\u2022Content moderation: Various laws covering content moderation and removal, and related disclosure obligations, such as the EU's Digital Services Act, Florida's Senate Bill 7072 and Texas' House Bill 20, and laws and proposed legislation in Singapore, Australia, and the United Kingdom"
+    ],
+    [
+     "+",
+     "(UK)"
+    ],
+    [
+     "=",
+     "that impose penalties for failure to remove certain types of content or require disclosure of information about the operation of our services and algorithms, which may make it harder for services like Google Search and YouTube to detect and"
+    ],
+    [
+     "-",
+     "deal with"
+    ],
+    [
+     "+",
+     "limit"
+    ],
+    [
+     "=",
+     "low-quality, deceptive, or harmful content,"
+    ],
+    [
+     "-",
+     "or"
+    ],
+    [
+     "+",
+     "or,"
+    ],
+    [
+     "=",
+     "on the other hand, may impinge on the rights of free"
+    ],
+    [
+     "-",
+     "expression, which, in turn, could impact how our platforms are viewed by users."
+    ],
+    [
+     "+",
+     "expression and access to content."
+    ],
+    [
+     "=",
+     "Additionally,"
+    ],
+    [
+     "-",
+     "legislators are increasingly focused on regulating"
+    ],
+    [
+     "+",
+     "new regulations apply to"
+    ],
+    [
+     "=",
+     "online child safety, including"
+    ],
+    [
+     "+",
+     "access and"
+    ],
+    [
+     "=",
+     "content"
+    ],
+    [
+     "-",
+     "protections"
+    ],
+    [
+     "+",
+     "restrictions as well as other limitations"
+    ],
+    [
+     "=",
+     "for"
+    ],
+    [
+     "-",
+     "minors under eighteen years"
+    ],
+    [
+     "+",
+     "minors, which may also conflict with rights"
+    ],
+    [
+     "=",
+     "of"
+    ],
+    [
+     "-",
+     "age."
+    ],
+    [
+     "+",
+     "free expression and access to information."
+    ],
+    [
+     "=",
+     "These regulations could result in our having to modify our products and services and"
+    ],
+    [
+     "-",
+     "incur additional costs to operate and"
+    ],
+    [
+     "=",
+     "monitor minors' experiences on our products and services."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "New text updates child safety and content moderation risk disclosures.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri42",
+   "material": true,
+   "category": "ESCALATED",
+   "severity": 3,
+   "impact": "OPERATIONS_SUPPLY",
+   "headline": "Security risks updated to include AI-driven attacks",
+   "takeaway": "Alphabet expanded its cybersecurity risk disclosure to explicitly note that malicious actors increasingly use AI to execute attacks against its systems.",
+   "evidence_quote": "cyber attacks, phishing schemes, and other types of security attacks, which increasingly use AI, expose us to a risk of loss or improper use and disclosure of such information,",
+   "evidence_side": "new",
+   "old_quote": "cyber attacks, phishing schemes, and other types of security breaches expose us to a risk of loss or improper use and disclosure of such information,",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [
+    "signal"
+   ],
+   "old": "Our products and services involve the storage, handling, and transmission of proprietary and other sensitive information. Malicious software such as viruses, software bugs, theft, misuse, defects, vulnerabilities in our products and services, as well as cyber attacks, phishing schemes, and other types of security breaches expose us to a risk of loss or improper use and disclosure of such information, which could result in litigation and other potential liabilities, including regulatory fines and penalties, as well as reputational harm. Additionally, our products incorporate highly technical and complex technologies, and thus our technologies and software have contained, and are likely in the future to contain, undetected errors, bugs, and/or vulnerabilities. We continue to add new features involving AI to our offerings and internal systems, and features that rely on AI may be susceptible to unanticipated security threats as our and the market's understanding of AI-centric security risks and protection methods continue to develop. We have in the past discovered, and may in the future discover, some errors in our software code only after we have released the code. Systems and control failures, security breaches, failure to comply with our privacy policies, and/or inadvertent disclosure of user data could result in regulatory and legal exposure, seriously harm our reputation, brand, and business, and impair our ability to attract and retain users or customers. Such incidents have occurred in the past and may continue to occur due to the scale and nature of our products and services. While there is no guarantee that such incidents will not cause significant damage, we expect to continue to expend significant resources to maintain security protections that limit the effect of bugs, theft, misuse, and security vulnerabilities or breaches.",
+   "new": "Our products and services involve the storage, handling, and transmission of proprietary and other sensitive information. Malicious software such as viruses, software bugs, theft, misuse, defects, vulnerabilities in our products and services, as well as cyber attacks, phishing schemes, and other types of security attacks, which increasingly use AI, expose us to a risk of loss or improper use and disclosure of such information, which could result in litigation and other potential liabilities, including regulatory fines and penalties, as well as reputational harm. Additionally, our products incorporate highly technical and complex technologies, and thus our technologies and software have contained, and are likely in the future to contain, undetected errors, bugs, or vulnerabilities. We continue to add new features involving AI to our offerings and internal systems, and features that rely on AI may be susceptible to unanticipated security threats as our and the market's understanding of AI-centric security risks and protection methods continue to develop. We have in the past discovered, and may in the future discover, some errors in our software code only after we have released the code. Systems and control failures, security breaches, failure to comply with our privacy policies, and inadvertent disclosure of user data could result in regulatory and legal exposure, seriously harm our reputation, brand, and business, and impair our ability to attract and retain users or customers. Such incidents have occurred in the past and may continue to occur due to the scale and nature of our products and services. While there is no guarantee that such incidents will not cause significant damage, we expect to continue to expend significant resources to maintain security protections that limit the effect of bugs, theft, misuse, and security vulnerabilities or breaches.",
+   "diff_ops": [
+    [
+     "=",
+     "Our products and services involve the storage, handling, and transmission of proprietary and other sensitive information. Malicious software such as viruses, software bugs, theft, misuse, defects, vulnerabilities in our products and services, as well as cyber attacks, phishing schemes, and other types of security"
+    ],
+    [
+     "-",
+     "breaches"
+    ],
+    [
+     "+",
+     "attacks, which increasingly use AI,"
+    ],
+    [
+     "=",
+     "expose us to a risk of loss or improper use and disclosure of such information, which could result in litigation and other potential liabilities, including regulatory fines and penalties, as well as reputational harm. Additionally, our products incorporate highly technical and complex technologies, and thus our technologies and software have contained, and are likely in the future to contain, undetected errors, bugs,"
+    ],
+    [
+     "-",
+     "and/or"
+    ],
+    [
+     "+",
+     "or"
+    ],
+    [
+     "=",
+     "vulnerabilities. We continue to add new features involving AI to our offerings and internal systems, and features that rely on AI may be susceptible to unanticipated security threats as our and the market's understanding of AI-centric security risks and protection methods continue to develop. We have in the past discovered, and may in the future discover, some errors in our software code only after we have released the code. Systems and control failures, security breaches, failure to comply with our privacy policies,"
+    ],
+    [
+     "-",
+     "and/or"
+    ],
+    [
+     "+",
+     "and"
+    ],
+    [
+     "=",
+     "inadvertent disclosure of user data could result in regulatory and legal exposure, seriously harm our reputation, brand, and business, and impair our ability to attract and retain users or customers. Such incidents have occurred in the past and may continue to occur due to the scale and nature of our products and services. While there is no guarantee that such incidents will not cause significant damage, we expect to continue to expend significant resources to maintain security protections that limit the effect of bugs, theft, misuse, and security vulnerabilities or breaches."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Text modified to include cyber attacks that 'increasingly use AI'.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri92",
+   "material": true,
+   "category": "REMOVED_RISK",
+   "severity": 3,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "Removal of pending ad tech antitrust litigation details",
+   "takeaway": "Alphabet removed specific older text regarding pending ad tech trials, reflecting ongoing evolution in the status of its antitrust litigation disclosures.",
+   "evidence_quote": "Furthermore, in December 2020, several State Attorneys General, led by the Texas Attorney General, filed an antitrust lawsuit in the U.S. District Court for the Eastern District of Texas alleging that Google violated antitrust and other laws relating to its advertising technology.",
+   "evidence_side": "old",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "removed",
+   "flags": [],
+   "old": "Furthermore, in December 2020, several State Attorneys General, led by the Texas Attorney General, filed an antitrust lawsuit in the U.S. District Court for the Eastern District of Texas alleging that Google violated antitrust and other laws relating to its advertising technology. This case is set for trial in March 2025, and we could face significant civil penalties. In January 2023, the DOJ and several Attorneys General sued in the Eastern District of Virginia alleging similar antitrust violations relating to Google's advertising technology. Trial in the DOJ matter concluded in September 2024 with a decision expected in early 2025. If we are unsuccessful, we could face an order on remedies that could harm our business, reputation, financial condition, and operating results.",
+   "new": "",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Old text discussed pending antitrust trials, and new text removed it entirely.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri76",
+   "material": true,
+   "category": "ESCALATED",
+   "severity": 3,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "M&A risk language expanded to include counterparty fee penalties",
+   "takeaway": "Alphabet added potential transaction fee and penalty risks to its M&A regulatory approval risk factor, highlighting greater friction in deal execution.",
+   "evidence_quote": "result in the payment of fees or penalties to a counterparty,",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
+   "old": "\u2022failure to obtain required approvals on a timely basis, if at all, from governmental authorities; conditions placed upon approval that could, among other things, delay or prevent us from completing a transaction, or otherwise restrict our ability to realize the expected financial or strategic goals of a transaction; or investigations or litigation by governmental authorities related to our acquisitions and other strategic arrangements;",
+   "new": "\u2022failure to obtain required approvals on a timely basis, if at all, from governmental authorities, or conditions placed upon approval, either of which could, among other things, delay or prevent us from completing a transaction, result in the payment of fees or penalties to a counterparty, or otherwise restrict our ability to",
+   "diff_ops": [
+    [
+     "=",
+     "\u2022failure to obtain required approvals on a timely basis, if at all, from governmental"
+    ],
+    [
+     "-",
+     "authorities;"
+    ],
+    [
+     "+",
+     "authorities, or"
+    ],
+    [
+     "=",
+     "conditions placed upon"
+    ],
+    [
+     "-",
+     "approval that"
+    ],
+    [
+     "+",
+     "approval, either of which"
+    ],
+    [
+     "=",
+     "could, among other things, delay or prevent us from completing a transaction,"
+    ],
+    [
+     "+",
+     "result in the payment of fees or penalties to a counterparty,"
+    ],
+    [
+     "=",
+     "or otherwise restrict our ability to"
+    ],
+    [
+     "-",
+     "realize the expected financial or strategic goals of a transaction; or investigations or litigation by governmental authorities related to our acquisitions and other strategic arrangements;"
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "New text added the risk of payment of fees or penalties to a counterparty.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri9",
+   "material": true,
+   "category": "ESCALATED",
+   "severity": 3,
+   "impact": "CASH_FLOW_CAPEX",
+   "headline": "Google Cloud highlights surging infrastructure costs and new contingent liabilities",
+   "takeaway": "Alphabet escalated cloud segment risk by noting significant and increasing costs for custom TPUs and new contingent liabilities.",
+   "evidence_quote": "incurring significant and increasing costs and new liabilities, including contingent liabilities,",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
+   "old": "Within Google Cloud, we devote significant resources to develop and deploy our enterprise-ready cloud services, including Google Cloud Platform and Google Workspace, and we are advancing our AI platforms and models to support these tools and technologies. We are incurring costs to build and maintain infrastructure to support cloud computing services, invest in cybersecurity, and hire talent, particularly to support and scale our sales force. At the same time, our competitors are rapidly developing and deploying cloud-based services. Pricing, including platform switching costs, are challenging across the industry, and delivery models are competitive and constantly evolving, and we may therefore not achieve our business objectives. Further, our business with financial services, healthcare, and public sector customers may present additional risks, including regulatory compliance risks. For instance, we may be subject to government audits and cost reviews, and any failure to comply or any deficiencies found may expose us to legal, financial, and/or reputational risks. Evolving laws and regulations may require us to make new capital investments, build new products, and seek partners to deliver localized services in other countries, and we may not be able to meet sovereign operating requirements.",
+   "new": "Within Google Cloud, we devote significant resources to develop and deploy our enterprise-ready cloud services, including Google Cloud Platform and Google Workspace, and we are advancing our AI platforms and models to support these tools and technologies, including the development of our custom TPUs and how we deliver them to our customers. We are incurring significant and increasing costs and new liabilities, including contingent liabilities, to build and maintain infrastructure to support cloud computing services, invest in cybersecurity, and hire talent. Meanwhile, our competitors are rapidly developing and deploying cloud-based services and capacity. Pricing and delivery models, which are subject to increasing regulatory scrutiny and requirements, are competitive and constantly evolving, and we may therefore not achieve our business objectives. Further, our business with financial services, healthcare, and public sector customers may present additional risks, including regulatory compliance risks. For instance, we may be subject to government audits and cost reviews, and any failure to comply or any deficiencies found may expose us to legal, financial, and reputational risks. Evolving laws and regulations may require us to make new capital investments, build new products, and seek partners to deliver localized services in other countries, and we may not be able to meet sovereign operating requirements.",
+   "diff_ops": [
+    [
+     "=",
+     "Within Google Cloud, we devote significant resources to develop and deploy our enterprise-ready cloud services, including Google Cloud Platform and Google Workspace, and we are advancing our AI platforms and models to support these tools and"
+    ],
+    [
+     "-",
+     "technologies."
+    ],
+    [
+     "+",
+     "technologies, including the development of our custom TPUs and how we deliver them to our customers."
+    ],
+    [
+     "=",
+     "We are incurring"
+    ],
+    [
+     "+",
+     "significant and increasing"
+    ],
+    [
+     "=",
+     "costs"
+    ],
+    [
+     "+",
+     "and new liabilities, including contingent liabilities,"
+    ],
+    [
+     "=",
+     "to build and maintain infrastructure to support cloud computing services, invest in cybersecurity, and hire"
+    ],
+    [
+     "-",
+     "talent, particularly to support and scale our sales force. At the same time,"
+    ],
+    [
+     "+",
+     "talent. Meanwhile,"
+    ],
+    [
+     "=",
+     "our competitors are rapidly developing and deploying cloud-based"
+    ],
+    [
+     "-",
+     "services. Pricing, including platform switching costs, are challenging across the industry,"
+    ],
+    [
+     "+",
+     "services and capacity. Pricing"
+    ],
+    [
+     "=",
+     "and delivery"
+    ],
+    [
+     "-",
+     "models"
+    ],
+    [
+     "+",
+     "models, which are subject to increasing regulatory scrutiny and requirements,"
+    ],
+    [
+     "=",
+     "are competitive and constantly evolving, and we may therefore not achieve our business objectives. Further, our business with financial services, healthcare, and public sector customers may present additional risks, including regulatory compliance risks. For instance, we may be subject to government audits and cost reviews, and any failure to comply or any deficiencies found may expose us to legal, financial,"
+    ],
+    [
+     "-",
+     "and/or"
+    ],
+    [
+     "+",
+     "and"
+    ],
+    [
+     "=",
+     "reputational risks. Evolving laws and regulations may require us to make new capital investments, build new products, and seek partners to deliver localized services in other countries, and we may not be able to meet sovereign operating requirements."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "New text explicitly mentions custom TPUs, significant and increasing costs, and contingent liabilities.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri27",
+   "material": true,
+   "category": "ESCALATED",
+   "severity": 3,
+   "impact": "OPERATIONS_SUPPLY",
+   "headline": "Elevated supply chain risks for AI hardware and accelerators",
+   "takeaway": "The company tightened its supply chain risk language regarding AI accelerators and custom TPUs, highlighting potential increased costs and competitive constraints.",
+   "evidence_quote": "If we are unable to negotiate favorable contractual terms or our competitors claim the supply or capacity first, we may face increased costs and supply constraints, which could harm our business, financial condition, and operating results.",
+   "evidence_side": "new",
+   "old_quote": "If we are unable to negotiate favorable contractual terms or our competitors claim the supply or capacity first, we may face supply constraints.",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
+   "old": "We may enter into long-term contracts for materials and products that commit us to significant terms and conditions. We may face costs for materials and products that are not consumed due to market demand, technological change, changed consumer preferences, quality, product recalls, and warranty issues. For instance, because certain of our hardware supply contracts have volume-based pricing or minimum purchase requirements, if the volume of sales of our devices decreases or does not reach projected targets, we could face increased materials and manufacturing costs or other financial liabilities that could make our products more costly per unit to manufacture and harm our financial condition and operating results. Furthermore, certain of our competitors may negotiate more favorable contractual terms based on volume and other commitments that may provide them with competitive advantages and may affect our supply. For example, industry supply capacity for AI accelerators, including Graphics Processing Units, or GPUs, as well as our custom-built TPUs, is highly competitive and rapidly evolving. If we are unable to negotiate favorable contractual terms or our competitors claim the supply or capacity first, we may face supply constraints.",
+   "new": "We may enter into long-term contracts for materials and products that commit us to significant terms and conditions. We may face costs for materials and products that are not consumed due to market demand, technological change, excess or obsolete inventory, changed consumer preferences, quality, product recalls, and warranty issues. Certain of our competitors may negotiate more favorable contractual terms based on volume and other commitments that may provide them with competitive advantages and may affect our supply. For example, industry supply capacity for AI accelerators, including GPUs as well as our custom-built TPUs, is highly competitive and rapidly evolving. If we are unable to negotiate favorable contractual terms or our competitors claim the supply or capacity first, we may face increased costs and supply constraints, which could harm our business, financial condition, and operating results.",
+   "diff_ops": [
+    [
+     "=",
+     "We may enter into long-term contracts for materials and products that commit us to significant terms and conditions. We may face costs for materials and products that are not consumed due to market demand, technological change,"
+    ],
+    [
+     "+",
+     "excess or obsolete inventory,"
+    ],
+    [
+     "=",
+     "changed consumer preferences, quality, product recalls, and warranty issues."
+    ],
+    [
+     "-",
+     "For instance, because certain of our hardware supply contracts have volume-based pricing or minimum purchase requirements, if the volume of sales of our devices decreases or does not reach projected targets, we could face increased materials and manufacturing costs or other financial liabilities that could make our products more costly per unit to manufacture and harm our financial condition and operating results. Furthermore, certain"
+    ],
+    [
+     "+",
+     "Certain"
+    ],
+    [
+     "=",
+     "of our competitors may negotiate more favorable contractual terms based on volume and other commitments that may provide them with competitive advantages and may affect our supply. For example, industry supply capacity for AI accelerators, including"
+    ],
+    [
+     "-",
+     "Graphics Processing Units, or GPUs,"
+    ],
+    [
+     "+",
+     "GPUs"
+    ],
+    [
+     "=",
+     "as well as our custom-built TPUs, is highly competitive and rapidly evolving. If we are unable to negotiate favorable contractual terms or our competitors claim the supply or capacity first, we may face"
+    ],
+    [
+     "+",
+     "increased costs and"
+    ],
+    [
+     "=",
+     "supply"
+    ],
+    [
+     "-",
+     "constraints."
+    ],
+    [
+     "+",
+     "constraints, which could harm our business, financial condition, and operating results."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "New text adds excess inventory, increased costs, and financial condition impacts to supply chain risks.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri41",
+   "material": true,
+   "category": "ESCALATED",
+   "severity": 3,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "Expanded legal and regulatory risks around search content quality",
+   "takeaway": "Alphabet added warnings that it faces legal and regulatory challenges regarding search content moderation and compliance costs.",
+   "evidence_quote": "We face legal and regulatory challenges to our efforts to address low-quality content, and our ability to address it may be constrained or made more costly through added compliance requirements.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
+   "old": "Many websites violate or attempt to violate our guidelines, including by seeking to inappropriately rank higher in search results than our search engine's assessment of their relevance and utility would rank them. Such efforts have affected, and may continue to affect, the quality of content on our platforms and lead them to display false, misleading, or undesirable content. Although English-language web spam in our search results has been reduced, and web spam in most other languages is limited, we expect web spammers will continue to seek inappropriate ways to improve their rankings. Although we continue to invest in and deploy proprietary technology to detect and prevent web spam on our platforms, there is no guarantee that our technology will always be successful, and our users may have negative experiences on our platforms if our technology fails to work as intended, which may affect our users' decisions in continuing to use our platforms. We also face other challenges from low-quality and irrelevant content websites, including content farms, which are websites that generate large quantities of low-quality content to help them improve their search rankings. We are continually launching algorithmic changes designed to detect and prevent abuse from low-quality websites, but we may not always be successful. We also face other challenges on our platforms, including violations of our content guidelines involving incidents such as attempted election interference; activities that threaten the safety and/or well-being of our users, including minors, on- or off-line; and the spreading of misinformation or disinformation.",
+   "new": "Many websites violate or attempt to violate our guidelines, including by seeking to inappropriately rank higher in search results than our search engine's assessment of their relevance and utility would rank them. Such efforts have affected, and may continue to affect, the quality of content on our platforms and lead them to display false, misleading, or undesirable content. Although English-language web spam in our search results has been reduced, and web spam in most other languages is limited, we expect web spammers will continue to seek inappropriate ways to improve their rankings. Although we continue to invest in and deploy proprietary technology to detect and prevent web spam on our platforms and to evolve our policies to address emerging threats, there is no guarantee that our technology and policy enforcement will always be successful, and our users may have negative experiences that make them less likely to use our platforms. We face legal and regulatory challenges to our efforts to address low-quality content, and our ability to address it may be constrained or made more costly through added compliance requirements. We also face other challenges to the quality of our search results from low-quality and irrelevant content websites, including content farms, which are websites that generate large quantities of low-quality content in an effort to improve their search rankings. We are continually launching algorithmic changes designed to detect and prevent these efforts, but we may not always be successful. We also face other challenges on our platforms, including attempted election interference; fraud, content inappropriate for minors, misleading or deceptive information, and other types of potentially harmful content.",
+   "diff_ops": [
+    [
+     "=",
+     "Many websites violate or attempt to violate our guidelines, including by seeking to inappropriately rank higher in search results than our search engine's assessment of their relevance and utility would rank them. Such efforts have affected, and may continue to affect, the quality of content on our platforms and lead them to display false, misleading, or undesirable content. Although English-language web spam in our search results has been reduced, and web spam in most other languages is limited, we expect web spammers will continue to seek inappropriate ways to improve their rankings. Although we continue to invest in and deploy proprietary technology to detect and prevent web spam on our"
+    ],
+    [
+     "-",
+     "platforms,"
+    ],
+    [
+     "+",
+     "platforms and to evolve our policies to address emerging threats,"
+    ],
+    [
+     "=",
+     "there is no guarantee that our technology"
+    ],
+    [
+     "+",
+     "and policy enforcement"
+    ],
+    [
+     "=",
+     "will always be successful, and our users may have negative experiences"
+    ],
+    [
+     "-",
+     "on our platforms if our technology fails to work as intended, which may affect our users' decisions in continuing"
+    ],
+    [
+     "+",
+     "that make them less likely"
+    ],
+    [
+     "=",
+     "to use our platforms. We"
+    ],
+    [
+     "+",
+     "face legal and regulatory challenges to our efforts to address low-quality content, and our ability to address it may be constrained or made more costly through added compliance requirements. We"
+    ],
+    [
+     "=",
+     "also face other challenges"
+    ],
+    [
+     "+",
+     "to the quality of our search results"
+    ],
+    [
+     "=",
+     "from low-quality and irrelevant content websites, including content farms, which are websites that generate large quantities of low-quality content"
+    ],
+    [
+     "+",
+     "in an effort"
+    ],
+    [
+     "=",
+     "to"
+    ],
+    [
+     "-",
+     "help them"
+    ],
+    [
+     "=",
+     "improve their search rankings. We are continually launching algorithmic changes designed to detect and prevent"
+    ],
+    [
+     "-",
+     "abuse from low-quality websites,"
+    ],
+    [
+     "+",
+     "these efforts,"
+    ],
+    [
+     "=",
+     "but we may not always be successful. We also face other challenges on our platforms, including"
+    ],
+    [
+     "-",
+     "violations of our content guidelines involving incidents such as"
+    ],
+    [
+     "=",
+     "attempted election interference;"
+    ],
+    [
+     "-",
+     "activities that threaten the safety and/or well-being"
+    ],
+    [
+     "+",
+     "fraud, content inappropriate for minors, misleading or deceptive information, and other types"
+    ],
+    [
+     "=",
+     "of"
+    ],
+    [
+     "-",
+     "our users, including minors, on- or off-line; and the spreading of misinformation or disinformation."
+    ],
+    [
+     "+",
+     "potentially harmful content."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "New text notes legal and regulatory challenges and added compliance requirements for content moderation.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri33",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 3,
+   "impact": "BALANCE_SHEET",
+   "headline": "New disclosure regarding capital markets access and debt financing",
+   "takeaway": "Alphabet added a new risk disclosure highlighting potential difficulties in accessing capital markets or managing existing indebtedness.",
+   "evidence_quote": "We may from time to time access capital markets for debt or seek to enter into other forms of financing, such as leases. Any difficulty in accessing capital markets, entering into other forms of financing on favorable terms, or managing our existing indebtedness could increase our costs of financing and restrict our ability to invest in our business.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "We may from time to time access capital markets for debt or seek to enter into other forms of financing, such as leases. Any difficulty in accessing capital markets, entering into other forms of financing on favorable terms, or managing our existing indebtedness could increase our costs of financing and restrict our ability to invest in our business. Furthermore, the combination of our current and any future indebtedness, including obligations arising under",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "New paragraph added a risk disclosure regarding accessing capital markets and indebtedness.",
+   "category_ok": true
+  },
+  {
+   "change_id": "md11",
+   "material": true,
+   "category": "BUSINESS_UPDATE",
+   "severity": 3,
+   "impact": "BALANCE_SHEET",
+   "headline": "Company began issuing debt and providing credit support to counterparties",
+   "takeaway": "Alphabet disclosed new debt issuance, finance leases for data centers, and credit support/backstops for infrastructure counterparties in 2025.",
+   "evidence_quote": "In 2025, we raised capital through the issuance of debt and we expect to continue to assess the use of debt and other forms of financing in the future.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "mdna",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "In 2025, we raised capital through the issuance of debt and we expect to continue to assess the use of debt and other forms of financing in the future. We expect to continue to enter into finance leases, primarily for data centers. Additionally, in 2025, we provided credit support, such as through backstops and guarantees, to certain infrastructure related counterparties and may continue to provide additional credit support in the future.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "New text discloses debt issuance, finance leases, and credit support for counterparties.",
+   "category_ok": true
+  },
+  {
+   "change_id": "md79",
+   "material": true,
+   "category": "BUSINESS_UPDATE",
+   "severity": 3,
+   "impact": "BALANCE_SHEET",
+   "headline": "Disclosed $149.1 billion in material purchase commitments and obligations",
+   "takeaway": "Alphabet disclosed total purchase commitments and contractual obligations of $149.1 billion as of year-end 2025, heavily weighted toward short-term technical infrastructure and inventory orders.",
+   "evidence_quote": "As of December 31, 2025, the total for these commitments was $149.1 billion, of which $113.0 billion was short-term, mostly related to technical infrastructure and inventory orders.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "mdna",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "We have material purchase commitments and other contractual obligations primarily related to energy take-or-pay contracts, licenses (including content licenses), and technical infrastructure and inventory orders. As of December 31, 2025, the total for these commitments was $149.1 billion, of which $113.0 billion was short-term, mostly related to technical infrastructure and inventory orders. These amounts reflect commitments and obligations through open purchase orders as well as the non-cancelable portion or the minimum cancellation fee in certain agreements. For those agreements with variable terms, we do not estimate the non-cancelable obligation beyond any minimum quantities and/or pricing as of December 31, 2025. In certain instances, the amount of our contractual obligations may change based on the expected timing of order fulfillment from our suppliers. For additional information related to our content licenses, see Note 10 of the Notes to Consolidated Financial Statements included in Item 8 of this Annual Report on Form 10-K.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "New text details $149.1 billion in material purchase commitments and obligations.",
+   "category_ok": true
+  },
+  {
+   "change_id": "md53",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 3,
+   "impact": "MARGINS",
+   "headline": "New OECD tax guidance and global minimum tax risks disclosed",
+   "takeaway": "Alphabet added a risk disclosure highlighting that new OECD global minimum tax rules could increase its effective tax rate and cash tax payments.",
+   "evidence_quote": "As more countries enact these global minimum tax rules, our effective tax rate and cash tax payments could increase.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "mdna",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "In January 2026, the OECD introduced new guidance including a \"Side-by-Side Safe Harbor\" which, if elected, exempts U.S. domestic operations from being taxed by global minimum tax rules. However, it does not exempt foreign subsidiaries from local minimum tax requirements if implemented. As more countries enact these global minimum tax rules, our effective tax rate and cash tax payments could increase.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "The risk paragraph is completely new and the headline and takeaway accurately reflect the added disclosure.",
+   "category_ok": true
+  }
+ ],
+ "complete": true,
+ "tokens": {
+  "input": 27075,
+  "output": 7767,
+  "llm_calls": 11
+ },
+ "generated_at": "2026-12-01 22:04:12 UTC",
+ "trace": [
+  {
+   "agent": "Fetcher",
+   "action": "Resolve ticker to SEC CIK",
+   "status": "ok",
+   "started": 1796162636.0588443,
+   "ms": 22,
+   "detail": "Alphabet Inc. (CIK 0001652044)",
+   "meta": {},
+   "t_offset_ms": 0
+  },
+  {
+   "agent": "Fetcher",
+   "action": "Locate the two latest 10-K filings",
+   "status": "ok",
+   "started": 1796162636.08182,
+   "ms": 7,
+   "detail": "10-K filed 2026-02-05 vs 10-K filed 2025-02-05",
+   "meta": {},
+   "t_offset_ms": 23
+  },
+  {
+   "agent": "Fetcher",
+   "action": "Download filings from EDGAR (rate-limited, cached)",
+   "status": "ok",
+   "started": 1796162636.089306,
+   "ms": 24,
+   "detail": "2555 KB + 2469 KB",
+   "meta": {},
+   "t_offset_ms": 30
+  },
+  {
+   "agent": "Extractor",
+   "action": "Isolate Item 1A Risk Factors and Item 7 MD&A",
+   "status": "ok",
+   "started": 1796162636.1141725,
+   "ms": 4989,
+   "detail": "Risk Factors 152->155 paragraphs, MD&A 198->186 paragraphs",
+   "meta": {},
+   "t_offset_ms": 55
+  },
+  {
+   "agent": "Differ",
+   "action": "Align paragraphs, find edits incl. small high-signal ones",
+   "status": "ok",
+   "started": 1796162641.1038177,
+   "ms": 835,
+   "detail": "Risk Factors: +18 / -15 / ~64; MD&A: +41 / -53 / ~50; top 42 sent to Analyst (7 via high-signal triggers)",
+   "meta": {},
+   "t_offset_ms": 5045
+  },
+  {
+   "agent": "Analyst",
+   "action": "Classify 42 changes with Gemini (structured JSON)",
+   "status": "ok",
+   "started": 1796162641.9396696,
+   "ms": 7633,
+   "detail": "42 raw findings from 7 batches; models: gemini-3.5-flash-lite x7; 24,224 tokens",
+   "meta": {},
+   "t_offset_ms": 5880
+  },
+  {
+   "agent": "Analyst",
+   "action": "batch ri63..ri9: 6 findings",
+   "status": "ok",
+   "started": 1796162644.5196555,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 8460
+  },
+  {
+   "agent": "Analyst",
+   "action": "batch ri84..ri92: 6 findings",
+   "status": "ok",
+   "started": 1796162645.018344,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 8959
+  },
+  {
+   "agent": "Analyst",
+   "action": "batch ri50..ri59: 6 findings",
+   "status": "ok",
+   "started": 1796162645.3852549,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 9326
+  },
+  {
+   "agent": "Analyst",
+   "action": "batch ri62..ri27: 6 findings",
+   "status": "ok",
+   "started": 1796162647.1385753,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 11079
+  },
+  {
+   "agent": "Analyst",
+   "action": "batch md6..md1: 6 findings",
+   "status": "ok",
+   "started": 1796162647.6248586,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 11566
+  },
+  {
+   "agent": "Analyst",
+   "action": "batch ri41..ri93: 6 findings",
+   "status": "ok",
+   "started": 1796162647.798961,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 11740
+  },
+  {
+   "agent": "Analyst",
+   "action": "batch md11..md77: 6 findings",
+   "status": "ok",
+   "started": 1796162649.5637553,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 13504
+  },
+  {
+   "agent": "Verifier",
+   "action": "Ground every claim in verbatim filing text",
+   "status": "ok",
+   "started": 1796162649.5729408,
+   "ms": 12,
+   "detail": "kept 25 of 42; dropped 17 (immaterial (analyst): 14, quote too short: 1, quote not found verbatim (hallucination guard): 2)",
+   "meta": {},
+   "t_offset_ms": 13514
+  },
+  {
+   "agent": "Checker",
+   "action": "Second Gemini pass: does the evidence support each takeaway?",
+   "status": "ok",
+   "started": 1796162649.585493,
+   "ms": 2974,
+   "detail": "supported 25, partly 0, unsupported 0 (dropped)",
+   "meta": {},
+   "t_offset_ms": 13526
+  },
+  {
+   "agent": "Checker",
+   "action": "checked 8 takeaways via gemini-3.5-flash-lite",
+   "status": "ok",
+   "started": 1796162651.8655732,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 15806
+  },
+  {
+   "agent": "Checker",
+   "action": "checked 8 takeaways via gemini-3.5-flash-lite",
+   "status": "ok",
+   "started": 1796162651.879472,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 15820
+  },
+  {
+   "agent": "Checker",
+   "action": "checked 8 takeaways via gemini-3.5-flash-lite",
+   "status": "ok",
+   "started": 1796162652.0810256,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 16022
+  },
+  {
+   "agent": "Checker",
+   "action": "checked 1 takeaways via gemini-3.5-flash-lite",
+   "status": "ok",
+   "started": 1796162652.5533,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 16494
+  },
+  {
+   "agent": "Reporter",
+   "action": "Assemble report and cache it",
+   "status": "ok",
+   "started": 1796162652.5596924,
+   "ms": 0,
+   "detail": "25 findings",
+   "meta": {},
+   "t_offset_ms": 16500
+  }
+ ],
+ "elapsed_s": 16.5
+}

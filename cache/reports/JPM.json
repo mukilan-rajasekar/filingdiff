@@ -1,0 +1,2755 @@
+{
+ "ticker": "JPM",
+ "version": 2,
+ "company": "JPMORGAN CHASE & CO",
+ "cik": "0000019617",
+ "filings": {
+  "new": {
+   "form": "10-K",
+   "accession": "0001628280-26-008131",
+   "filing_date": "2026-02-13",
+   "report_date": "2025-12-31",
+   "primary_doc": "jpm-20251231.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+  },
+  "old": {
+   "form": "10-K",
+   "accession": "0000019617-25-000270",
+   "filing_date": "2025-02-14",
+   "report_date": "2024-12-31",
+   "primary_doc": "jpm-20241231.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/19617/000001961725000270/jpm-20241231.htm"
+  }
+ },
+ "sections_unavailable": [],
+ "diff_stats": {
+  "risk_factors": {
+   "old_paragraphs": 569,
+   "new_paragraphs": 527,
+   "unchanged": 144,
+   "modified": 218,
+   "added": 165,
+   "removed": 207,
+   "flagged_small_edits": 7,
+   "section_found": true,
+   "candidates_sent": 42
+  },
+  "mdna": {
+   "old_paragraphs": 1,
+   "new_paragraphs": 1,
+   "unchanged": 1,
+   "modified": 0,
+   "added": 0,
+   "removed": 0,
+   "flagged_small_edits": 0,
+   "section_found": true,
+   "candidates_sent": 0
+  }
+ },
+ "candidates": [
+  {
+   "id": "ri86",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 284.0,
+   "flags": [
+    "red_flag"
+   ],
+   "preview": "Federal Reserve rules require JPMorgan Chase & Co. (the \"Parent Company\") to maintain minimum levels of unsecured external long-term debt and other loss-absorbi"
+  },
+  {
+   "id": "ri166",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 284.0,
+   "flags": [
+    "red_flag"
+   ],
+   "preview": "Furthermore, the interconnectivity across credit markets increases the risk that the significant expansion of private credit could worsen losses among non-bank "
+  },
+  {
+   "id": "ri145",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 279.9,
+   "flags": [
+    "red_flag"
+   ],
+   "preview": "JPMorganChase routinely executes transactions with clients and counterparties such as corporations, financial institutions, asset managers, hedge funds, securit"
+  },
+  {
+   "id": "ri154",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 261.4,
+   "flags": [
+    "red_flag"
+   ],
+   "preview": "The financial or operational failure of a significant market participant, such as a major financial institution or a CCP, or concerns about the creditworthiness"
+  },
+  {
+   "id": "ri1",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 248.0,
+   "flags": [],
+   "preview": "\u2022Legal and Regulatory risks, including the impact of extensive supervision and regulation, as well as changes to or in the application, interpretation or enforc"
+  },
+  {
+   "id": "ri37",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 248.0,
+   "flags": [],
+   "preview": "A highly-regulated financial services firm such as JPMorganChase can be vulnerable to competition from firms that are less regulated or unregulated. In addition"
+  },
+  {
+   "id": "ri52",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 248.0,
+   "flags": [],
+   "preview": "JPMorganChase is named as a defendant or is otherwise involved in many civil and governmental legal proceedings, including class actions, derivative actions and"
+  },
+  {
+   "id": "ri123",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 248.0,
+   "flags": [],
+   "preview": "High unemployment levels could reduce personal and household income, which could degrade consumer credit performance if consumers struggle to service their debt"
+  },
+  {
+   "id": "ri350",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 248.0,
+   "flags": [],
+   "preview": "JPMorganChase expects its employees to conduct themselves ethically and in compliance with JPMorganChase's Code of Conduct, as well as with internal policies an"
+  },
+  {
+   "id": "ri83",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 236.8,
+   "flags": [
+    "red_flag"
+   ],
+   "preview": "JPMorganChase must periodically submit a detailed resolution plan to the Federal Reserve and the FDIC for its rapid and orderly resolution in bankruptcy, withou"
+  },
+  {
+   "id": "ri130",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 228.0,
+   "flags": [
+    "red_flag"
+   ],
+   "preview": "An economic downturn or sustained changes in consumer behavior that result in shifts in consumer and business spending could also have a negative impact on cert"
+  },
+  {
+   "id": "ri499",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 198.4,
+   "flags": [],
+   "preview": "Concerns regarding the effectiveness of JPMorganChase's measures to safeguard personal information, or the perception that those measures are inadequate, could "
+  },
+  {
+   "id": "ri588",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 198.4,
+   "flags": [],
+   "preview": "Regulators and other government agencies conduct examinations of JPMorganChase and its subsidiaries both on a routine basis and in targeted exams, and JPMorganC"
+  },
+  {
+   "id": "ri590",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 198.4,
+   "flags": [],
+   "preview": "Regulatory investigations, examinations or other initiatives by U.S. and non-U.S. governmental authorities may subject JPMorganChase to judgments, settlements, "
+  },
+  {
+   "id": "ri31",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 192.0,
+   "flags": [],
+   "preview": "Furthermore, regulators or governmental authorities could adopt new interpretations of applicable law or supervisory expectations, and in certain circumstances,"
+  },
+  {
+   "id": "ri54",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 192.0,
+   "flags": [],
+   "preview": "Governmental authorities conduct both routine and targeted examinations of JPMorganChase and its subsidiaries, and JPMorganChase's businesses and operations are"
+  },
+  {
+   "id": "ri76",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 192.0,
+   "flags": [],
+   "preview": "If the legal, regulatory or judicial framework in a particular jurisdiction is susceptible to producing outcomes that are inconsistent, unexpected or contrary t"
+  },
+  {
+   "id": "ri164",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 180.0,
+   "flags": [],
+   "preview": "JPMorganChase's consumer businesses could also be harmed by an excessive expansion of consumer credit by competitors. Heightened competition for certain types o"
+  },
+  {
+   "id": "ri409",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 176.0,
+   "flags": [],
+   "preview": "JPMorganChase is subject to heightened oversight and scrutiny from regulatory authorities in many jurisdictions. JPMorganChase has paid significant fines, provi"
+  },
+  {
+   "id": "ri478",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 176.0,
+   "flags": [],
+   "preview": "The dynamic nature of the cyber threat landscape, including the pace of innovation and increased threat of novel attack methods, necessitates ongoing investment"
+  },
+  {
+   "id": "ri490",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 176.0,
+   "flags": [],
+   "preview": "JPMorganChase's businesses and operations are subject to complex and evolving laws, rules and regulations, both within and outside the U.S., governing the priva"
+  },
+  {
+   "id": "ri180",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 175.3,
+   "flags": [
+    "red_flag"
+   ],
+   "preview": "The capital and liquidity thresholds to which JPMorgan Chase Bank, N.A. and the IHC are subject could result in the Parent Company seeking protection under bank"
+  },
+  {
+   "id": "ri495",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 167.2,
+   "flags": [],
+   "preview": "Not all of JPMorganChase's clients, customers, vendors, counterparties and other external parties may have appropriate controls in place to protect the confiden"
+  },
+  {
+   "id": "ri282",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 164.0,
+   "flags": [],
+   "preview": "JPMorganChase could face legal proceedings, including governmental investigations or enforcement actions, if personal information is mishandled, including if un"
+  },
+  {
+   "id": "ri335",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 164.0,
+   "flags": [],
+   "preview": "Furthermore, both financial institutions and their non-banking competitors face the risk of disruption to payments processing and other products and services fr"
+  },
+  {
+   "id": "ri348",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 164.0,
+   "flags": [],
+   "preview": "Both physical risks and transition risks associated with climate change could negatively impact JPMorganChase and its clients and customers. Physical risks incl"
+  },
+  {
+   "id": "ri538",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 153.6,
+   "flags": [],
+   "preview": "Notwithstanding these expectations, policies and practices, certain employees have engaged in improper or illegal conduct in the past. These instances of miscon"
+  },
+  {
+   "id": "ri53",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 152.8,
+   "flags": [
+    "red_flag"
+   ],
+   "preview": "Resolving an investigation by a governmental authority could subject JPMorganChase to significant penalties and other repercussions."
+  },
+  {
+   "id": "ri5",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 151.2,
+   "flags": [],
+   "preview": "\u2022Liquidity risks, including the risk that JPMorganChase's ability to operate could be impaired by constrained liquidity; the dependence of JPMorgan Chase & Co. "
+  },
+  {
+   "id": "ri147",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 149.6,
+   "flags": [],
+   "preview": "As part of its clearing services activities, JPMorganChase is exposed to the risk of nonperformance by its clients, which it seeks to mitigate by requiring clie"
+  },
+  {
+   "id": "ri56",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 144.6,
+   "flags": [
+    "signal"
+   ],
+   "preview": "In connection with resolving specific investigations or enforcement actions, certain governmental authorities have required JPMorganChase and other financial in"
+  },
+  {
+   "id": "ri137",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 143.5,
+   "flags": [],
+   "preview": "Higher interest rates could also negatively affect the payment performance on loans within JPMorganChase's consumer and wholesale loan portfolios that are linke"
+  },
+  {
+   "id": "ri148",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 141.6,
+   "flags": [
+    "red_flag"
+   ],
+   "preview": "\u2022become involved in disputes and litigation with CCPs, the client's bankruptcy estate and other creditors, or"
+  },
+  {
+   "id": "ri10",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 137.5,
+   "flags": [],
+   "preview": "\u2022Reputation risks, including the potential negative commercial impacts that can arise from JPMorganChase's decisions related to clients and business activities;"
+  },
+  {
+   "id": "ri67",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 137.5,
+   "flags": [],
+   "preview": "As a participant in the financial services industry, it is likely that JPMorganChase will continue to experience a high level of litigation and investigations b"
+  },
+  {
+   "id": "ri20",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 136.0,
+   "flags": [],
+   "preview": "JPMorganChase must comply with applicable law in all of the jurisdictions around the world where it does business. Like other financial services firms, JPMorgan"
+  },
+  {
+   "id": "ri194",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 136.0,
+   "flags": [],
+   "preview": "If the operational systems on which JPMorganChase's businesses depend, including those of acquired businesses and external parties, are unable to meet JPMorganC"
+  },
+  {
+   "id": "ri283",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 136.0,
+   "flags": [],
+   "preview": "The growing sophistication of technology poses a heightened risk of identity fraud, as malicious actors may exploit technology to create convincing false identi"
+  },
+  {
+   "id": "ri332",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 136.0,
+   "flags": [],
+   "preview": "JPMorganChase operates in a highly competitive environment in which it must constantly adapt to changes in financial regulation, technological advances and econ"
+  },
+  {
+   "id": "ri337",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 136.0,
+   "flags": [],
+   "preview": "The failure of any of JPMorganChase's businesses to meet the expectations of clients and customers, whether due to general market conditions, under-performance,"
+  },
+  {
+   "id": "ri346",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 136.0,
+   "flags": [],
+   "preview": "It is also possible that JPMorganChase could miscalibrate its workforce planning and employee training efforts either because of over-reliance on AI or the fail"
+  },
+  {
+   "id": "ri97",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 132.0,
+   "flags": [
+    "signal"
+   ],
+   "preview": "\u2022increase concerns about whether the U.S. government will be funded and will be able to service its outstanding debt"
+  }
+ ],
+ "not_sent": [
+  {
+   "id": "ri389",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 131.2,
+   "flags": [],
+   "preview": "The regulation and supervision of JPMorganChase significantly affects the way that it conducts its business and structures its operations, and JPMorganChase could be required to make changes to its bu"
+  },
+  {
+   "id": "ri401",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 131.2,
+   "flags": [],
+   "preview": "There can also be significant differences in the ways that similar regulatory initiatives affecting the financial services industry are implemented in the U.S. and in other countries and regions in wh"
+  },
+  {
+   "id": "ri536",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 131.2,
+   "flags": [],
+   "preview": "Climate risks can also arise from inconsistencies and conflicts in the manner in which climate policy and financial regulations are implemented in the many regions where JPMorganChase operates, includ"
+  },
+  {
+   "id": "ri77",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 131.0,
+   "flags": [
+    "signal"
+   ],
+   "preview": "JPMorganChase's business and operations could be negatively affected by governmental policies that discourage or penalize doing business with certain industries or that require specific business pract"
+  },
+  {
+   "id": "ri168",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 131.0,
+   "flags": [
+    "signal"
+   ],
+   "preview": "JPMorganChase's liquidity could be impacted by factors such as:"
+  },
+  {
+   "id": "ri259",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 131.0,
+   "flags": [
+    "signal"
+   ],
+   "preview": "The extent of a particular cyber attack, the methods used by threat actors, and the steps that JPMorganChase may need to take to investigate the attack may not be immediately clear, and it could take "
+  },
+  {
+   "id": "ri87",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 130.0,
+   "flags": [
+    "signal"
+   ],
+   "preview": "If the Parent Company were to approach, or enter into, a resolution, none of the Parent Company, the Federal Reserve or the FDIC is obligated to follow JPMorganChase's preferred resolution strategy, a"
+  },
+  {
+   "id": "ri213",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 130.0,
+   "flags": [
+    "signal"
+   ],
+   "preview": "\u2022weaknesses or shortcomings in operational systems that may not be detected in a timely manner"
+  },
+  {
+   "id": "ri170",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 129.4,
+   "flags": [
+    "signal"
+   ],
+   "preview": "\u2022actions taken by the Federal Reserve to reduce its balance sheet, which could reduce deposits held by JPMorganChase and other financial institutions"
+  },
+  {
+   "id": "ri108",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 129.0,
+   "flags": [
+    "signal"
+   ],
+   "preview": "Adverse economic and market events and conditions could negatively affect JPMorganChase's results of operations and investment and market-making positions."
+  },
+  {
+   "id": "ri124",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 129.0,
+   "flags": [
+    "signal"
+   ],
+   "preview": "Unfavorable market and economic conditions could adversely affect JPMorganChase's wholesale businesses."
+  },
+  {
+   "id": "ri550",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 129.0,
+   "flags": [],
+   "preview": "The consequences of any failure by one or more employees to conduct themselves in accordance with JPMorganChase's expectations, policies or practices could include litigation, or regulatory or other g"
+  },
+  {
+   "id": "ri78",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 128.0,
+   "flags": [
+    "signal"
+   ],
+   "preview": "JPMorganChase's businesses and results of operations could be adversely affected by actions or initiatives by governmental authorities or officials that:"
+  },
+  {
+   "id": "ri131",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 128.0,
+   "flags": [
+    "signal"
+   ],
+   "preview": "Changes in interest rates and credit spreads could adversely affect JPMorganChase's earnings or its liquidity and capital levels."
+  },
+  {
+   "id": "ri144",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 128.0,
+   "flags": [
+    "signal"
+   ],
+   "preview": "JPMorganChase could be negatively affected by adverse changes in the financial condition of clients, counterparties, CCPs and other market participants."
+  },
+  {
+   "id": "ri155",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 128.0,
+   "flags": [
+    "signal"
+   ],
+   "preview": "JPMorganChase could suffer losses if the value of collateral declines."
+  },
+  {
+   "id": "ri159",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 128.0,
+   "flags": [
+    "signal"
+   ],
+   "preview": "JPMorganChase could be exposed to greater credit and market risk if groupings of its clients or counterparties, or obligors on securities and other financial instruments:"
+  },
+  {
+   "id": "ri294",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 128.0,
+   "flags": [
+    "signal"
+   ],
+   "preview": "The occurrence of extraordinary events could also negatively impact the financial condition or creditworthiness of JPMorganChase's clients and customers, and could lead to an increase in the allowance"
+  },
+  {
+   "id": "ri320",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 128.0,
+   "flags": [
+    "signal"
+   ],
+   "preview": "\u2022the technologies that it adopts or in which it invests, and"
+  },
+  {
+   "id": "ri152",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 127.2,
+   "flags": [],
+   "preview": "Transactions with governmental entities can expose JPMorganChase to enhanced sovereign, credit, operational, legal and reputation risks. Governmental entities may claim that actions taken by governmen"
+  },
+  {
+   "id": "ri109",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 127.0,
+   "flags": [
+    "signal"
+   ],
+   "preview": "JPMorganChase's results of operations could be negatively affected by the occurrence or persistence of adverse changes in any of the following:"
+  },
+  {
+   "id": "ri216",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 127.0,
+   "flags": [
+    "signal"
+   ],
+   "preview": "\u2022third parties that may try to block the use of key technology solutions by claiming that the use infringes on their intellectual property rights."
+  },
+  {
+   "id": "ri79",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 126.0,
+   "flags": [
+    "signal"
+   ],
+   "preview": "\u2022mandate specific business practices for companies operating in the relevant jurisdiction."
+  },
+  {
+   "id": "ri115",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 126.0,
+   "flags": [
+    "signal"
+   ],
+   "preview": "In addition, JPMorganChase's investment portfolio and market-making businesses could suffer losses due to unanticipated market events and conditions, including:"
+  },
+  {
+   "id": "ri156",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 126.0,
+   "flags": [
+    "signal"
+   ],
+   "preview": "During periods of market stress or illiquidity, JPMorganChase's credit risk could increase when:"
+  },
+  {
+   "id": "ri118",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 125.0,
+   "flags": [
+    "signal"
+   ],
+   "preview": "\u2022events or conditions that cause previously uncorrelated market factors to become correlated (and vice versa)"
+  },
+  {
+   "id": "ri121",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 125.0,
+   "flags": [
+    "signal"
+   ],
+   "preview": "JPMorganChase's consumer businesses could be negatively affected by adverse economic conditions and adverse impacts of governmental policies."
+  },
+  {
+   "id": "ri81",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 124.0,
+   "flags": [
+    "signal"
+   ],
+   "preview": "\u2022prohibitions or restrictions on doing business within a particular jurisdiction, or with governmental entities in a jurisdiction"
+  },
+  {
+   "id": "ri157",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 123.0,
+   "flags": [
+    "signal"
+   ],
+   "preview": "\u2022collateral is liquidated at prices that are insufficient to recover the full amount owed to it, or"
+  },
+  {
+   "id": "ri302",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 123.0,
+   "flags": [
+    "signal"
+   ],
+   "preview": "Enhanced regulatory and other standards for the oversight of JPMorganChase's vendors and other service providers could result in higher costs and other potential exposures."
+  },
+  {
+   "id": "ri142",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 122.0,
+   "flags": [
+    "signal"
+   ],
+   "preview": "JPMorganChase's results could be materially affected by market fluctuations and significant changes in the valuation of financial instruments."
+  },
+  {
+   "id": "ri167",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 122.0,
+   "flags": [
+    "signal"
+   ],
+   "preview": "If JPMorganChase is unable to reduce positions effectively during a market dislocation, this could increase both the market and credit risks associated with those positions and the level of risk-weigh"
+  },
+  {
+   "id": "ri192",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 122.0,
+   "flags": [
+    "signal"
+   ],
+   "preview": "\u2022constraining the amount of dividends that can be paid on common stock, or"
+  },
+  {
+   "id": "ri312",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 122.0,
+   "flags": [
+    "signal"
+   ],
+   "preview": "\u2022sudden illiquidity in markets or declines in prices of certain loans and securities could make it more difficult to value certain financial instruments"
+  },
+  {
+   "id": "ri372",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 122.0,
+   "flags": [
+    "signal"
+   ],
+   "preview": "JPMorganChase's business and operations in certain countries could be adversely affected by local economic, political, regulatory and social factors."
+  },
+  {
+   "id": "ri55",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 120.9,
+   "flags": [],
+   "preview": "JPMorganChase has in the past incurred significant penalties and experienced collateral consequences and other repercussions in connection with resolving investigations and enforcement actions by gove"
+  },
+  {
+   "id": "ri126",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 119.0,
+   "flags": [],
+   "preview": "Furthermore, any significant and sustained deterioration in market conditions could reduce fee revenue due to lower transaction volumes, including when clients are unwilling or unable to refinance the"
+  },
+  {
+   "id": "ri431",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 117.1,
+   "flags": [],
+   "preview": "Heightened levels of unemployment or underemployment that result in reduced personal and household income could negatively affect consumer credit performance to the extent that consumers are less able"
+  },
+  {
+   "id": "ri60",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 110.4,
+   "flags": [],
+   "preview": "\u2022it will be subject to heightened regulatory scrutiny and pervasive investigations and enforcement actions by governmental authorities, as well as criticism or litigation from clients or customers who"
+  },
+  {
+   "id": "ri500",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 108.8,
+   "flags": [],
+   "preview": "In recent years, well-publicized incidents involving the inappropriate collection, use, sharing or storage of personal information have led to expanded governmental scrutiny of practices relating to t"
+  },
+  {
+   "id": "ri521",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 108.8,
+   "flags": [],
+   "preview": "New competitors in the financial services industry continue to emerge. For example, technological advances and the growth of e-commerce have made it possible for non-depository institutions to offer p"
+  },
+  {
+   "id": "ri522",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 108.8,
+   "flags": [],
+   "preview": "Ongoing or increased competition may put pressure on the pricing for JPMorganChase's products and services or may cause JPMorganChase to lose market share, particularly with respect to traditional ban"
+  },
+  {
+   "id": "ri571",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 108.8,
+   "flags": [],
+   "preview": "In addition, JPMorganChase has been and expects that it will continue to be criticized by activists, politicians and other members of the public concerning business practices or positions taken by JPM"
+  },
+  {
+   "id": "ri224",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 108.0,
+   "flags": [],
+   "preview": "JPMorganChase could be exposed to operational risk if it is unable to access and use external operational systems, including during failures or cyber attacks related to those systems or other third-pa"
+  },
+  {
+   "id": "ri579",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 107.5,
+   "flags": [],
+   "preview": "Aggressive actions by hostile governments or groups, including armed conflict or intensified cyber attacks, could expand in unpredictable ways by drawing in other countries or escalating into full-sca"
+  },
+  {
+   "id": "ri342",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 106.6,
+   "flags": [],
+   "preview": "\u2022intensified AI-enabled cyber threats, which may allow malicious actors to exploit vulnerabilities, reverse-engineer security patches, and conduct sophisticated social engineering attacks, potentially"
+  },
+  {
+   "id": "ri390",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 103.4,
+   "flags": [],
+   "preview": "Additionally, JPMorganChase's ability to execute certain business initiatives could become more challenging due to increased regulation in the financial services industry, such as limitations on late "
+  },
+  {
+   "id": "ri178",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 100.8,
+   "flags": [],
+   "preview": "The ability of JPMorgan Chase Bank, N.A. and the IHC to make payments to the Parent Company is limited. JPMorgan Chase Bank, N.A. is subject to regulatory restrictions and requirements relating to the"
+  },
+  {
+   "id": "ri498",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 100.6,
+   "flags": [],
+   "preview": "The increasing sophistication of artificial intelligence technologies poses a greater risk of identity fraud, as malicious actors may exploit artificial intelligence to create convincing false identit"
+  },
+  {
+   "id": "ri143",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 99.9,
+   "flags": [],
+   "preview": "The value of securities, derivatives and other financial instruments that JPMorganChase owns or in which it makes markets could be materially affected by market fluctuations. Market volatility, illiqu"
+  },
+  {
+   "id": "ri246",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 96.9,
+   "flags": [],
+   "preview": "JPMorganChase could become increasingly vulnerable to cyber attacks if it does not, in a timely manner, identify and address emerging threats, known vulnerabilities or shortcomings in its cybersecurit"
+  },
+  {
+   "id": "ri343",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 93.5,
+   "flags": [],
+   "preview": "\u2022regulatory and compliance challenges arising from rapidly evolving applicable law, including differences, inconsistencies and conflicts in international standards, which could increase costs, lead to"
+  },
+  {
+   "id": "ri253",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 91.8,
+   "flags": [],
+   "preview": "Any of the above cybersecurity risks to which JPMorganChase may be exposed could also affect JPMorganChase's vendors or other third parties with which it does business or is interconnected, including "
+  },
+  {
+   "id": "ri146",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 90.1,
+   "flags": [],
+   "preview": "If a CCP through which JPMorganChase executes contracts suffers a financial or operational failure or otherwise defaults, JPMorganChase would be required to replace the relevant contracts, which would"
+  },
+  {
+   "id": "ri402",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 88.6,
+   "flags": [],
+   "preview": "In addition, certain national and multi-national bodies and governmental agencies outside the U.S. have adopted laws, rules or regulations that may conflict with or prohibit JPMorganChase from complyi"
+  },
+  {
+   "id": "ri418",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 86.4,
+   "flags": [],
+   "preview": "JPMorganChase is required under Federal Reserve and FDIC rules to prepare and submit periodically to those agencies a detailed plan for rapid and orderly resolution in bankruptcy, without extraordinar"
+  },
+  {
+   "id": "ri457",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 86.4,
+   "flags": [],
+   "preview": "JPMorganChase is subject to various regulatory capital requirements, including leverage- and risk-based capital requirements. In addition, as a Global Systemically Important Bank (\"GSIB\"), JPMorganCha"
+  },
+  {
+   "id": "ri458",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 86.4,
+   "flags": [],
+   "preview": "In 2023, U.S. banking regulators released a proposal to implement the final Basel III reforms which would have significantly revised the risk-based capital requirements for banks with assets of $100 b"
+  },
+  {
+   "id": "ri468",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 86.4,
+   "flags": [],
+   "preview": "JPMorganChase experiences numerous cyber attacks on its computer systems, software, networks and other technology assets on a daily basis from various actors, including groups acting on behalf of host"
+  },
+  {
+   "id": "ri510",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 86.4,
+   "flags": [],
+   "preview": "Many of JPMorganChase's risk management strategies and techniques consider historical market behavior and to some degree are based on management's subjective judgment or assumptions. For example, many"
+  },
+  {
+   "id": "ri415",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 85.7,
+   "flags": [],
+   "preview": "There can be no assurance that JPMorganChase will always be successful in its efforts to fully understand and to conduct its business in compliance with the laws, rules and regulations of all of the j"
+  },
+  {
+   "id": "ri426",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 85.7,
+   "flags": [],
+   "preview": "Any of these potential outcomes could cause JPMorganChase to suffer losses on its market-making positions or in its investment portfolio, reduce its liquidity and capital levels, increase the allowanc"
+  },
+  {
+   "id": "ri432",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 85.3,
+   "flags": [],
+   "preview": "Adverse economic conditions could also lead to an increase in delinquencies, additions to the allowance for credit losses and higher net charge-offs, which can reduce JPMorganChase's earnings. These c"
+  },
+  {
+   "id": "ri340",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 85.1,
+   "flags": [],
+   "preview": "\u2022AI system failures, inappropriate use of AI systems, lack of transparency in AI systems, or inaccurate or biased output from AI systems resulting from rapid deployment, insufficient testing, erroneou"
+  },
+  {
+   "id": "ri589",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 82.6,
+   "flags": [],
+   "preview": "In addition, if another financial institution violates a law or regulation relating to a particular business activity or practice, this will often give rise to an investigation by regulators and other"
+  },
+  {
+   "id": "ri462",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 82.1,
+   "flags": [],
+   "preview": "\u2022JPMorganChase's ability to continue to maintain and upgrade its systems on a regular and timely basis in line with technological advancements and evolving security requirements, maintain security and"
+  },
+  {
+   "id": "ri7",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 80.0,
+   "flags": [],
+   "preview": "\u2022Operational risks, including risks associated with JPMorganChase's dependence on its operational systems and its employees, as well as the systems and employees of acquired businesses and external pa"
+  },
+  {
+   "id": "ri183",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 79.9,
+   "flags": [],
+   "preview": "JPMorganChase has experienced credit ratings downgrades in the past, and there is no assurance that JPMorganChase's credit ratings will not be downgraded in the future. Furthermore, any such downgrade"
+  },
+  {
+   "id": "ri310",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 79.0,
+   "flags": [],
+   "preview": "JPMorganChase uses various models and other analytical and judgment-based estimations to measure, monitor and implement controls related to its market, credit, capital, liquidity, operational and othe"
+  },
+  {
+   "id": "ri419",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 77.1,
+   "flags": [],
+   "preview": "Federal Reserve rules require that JPMorgan Chase & Co. (the \"Parent Company\") maintain minimum levels of unsecured external long-term debt and other loss-absorbing capacity with specific terms (\"elig"
+  },
+  {
+   "id": "ri38",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 76.5,
+   "flags": [],
+   "preview": "Regulatory initiatives outside the U.S. have required and could in the future require JPMorganChase to significantly modify its operations or legal entity structure in the places in which those initia"
+  },
+  {
+   "id": "ri64",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 75.8,
+   "flags": [],
+   "preview": "When resolving an investigation or enforcement action by a governmental authority, the subject financial institution typically must satisfy new or enhanced regulatory requirements or restrictions. If "
+  },
+  {
+   "id": "ri520",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 73.4,
+   "flags": [],
+   "preview": "JPMorganChase cannot provide assurance that the significant competition in the financial services industry will not materially and adversely affect its future results of operations. For example, aggre"
+  },
+  {
+   "id": "ri57",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 71.4,
+   "flags": [],
+   "preview": "Furthermore, government officials globally have increasingly brought criminal actions against financial institutions and required those institutions to plead guilty to criminal offenses in connection "
+  },
+  {
+   "id": "ri388",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 70.7,
+   "flags": [],
+   "preview": "JPMorganChase is a financial services firm with operations worldwide. JPMorganChase must comply with the laws, rules and regulations that apply to its operations in all of the jurisdictions around the"
+  },
+  {
+   "id": "ri429",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 70.5,
+   "flags": [],
+   "preview": "\u2022the economic effects of an outbreak or escalation of war, hostilities, terrorism or other geopolitical instabilities, cyber attacks, climate change, natural disasters, severe weather conditions, heal"
+  },
+  {
+   "id": "ri336",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 66.2,
+   "flags": [],
+   "preview": "Actions by competitors could put pressure on the pricing for JPMorganChase's products and services or could cause it to lose market share, particularly with respect to investment products and traditio"
+  },
+  {
+   "id": "ri517",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 65.3,
+   "flags": [],
+   "preview": "JPMorganChase operates in a highly competitive environment in which it must evolve and adapt to changes in financial regulation, technological advances, increased public scrutiny and changes in econom"
+  },
+  {
+   "id": "ri290",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 65.0,
+   "flags": [],
+   "preview": "There can be no assurance that JPMorganChase's Firmwide resiliency framework will mitigate all potential resiliency risks to JPMorganChase, its clients and customers, and the third parties, including "
+  },
+  {
+   "id": "ri225",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 64.6,
+   "flags": [],
+   "preview": "JPMorganChase's interconnectivity with clients, customers and other external parties continues to expand, which increases the risk of failure or cyber attacks with respect to the systems of those part"
+  }
+ ],
+ "analyst_stats": {
+  "batches": 7,
+  "failed_batches": 0,
+  "models": {
+   "gemini-3.1-flash-lite": 7
+  },
+  "retried_missing": 0,
+  "unreviewed": 0,
+  "unreviewed_ids": [],
+  "input_tokens": 12815,
+  "output_tokens": 6635,
+  "llm_calls": 7
+ },
+ "verifier_stats": {
+  "checked": 42,
+  "kept": 26,
+  "dropped": 16,
+  "dropped_by_reason": {
+   "immaterial (analyst)": 14,
+   "quote not found verbatim (hallucination guard)": 2
+  },
+  "side_corrected": 0,
+  "dropped_items": [
+   {
+    "change_id": "ri5",
+    "headline": "Simplification of liquidity risk disclosure",
+    "category": "SOFTENED",
+    "reason": "quote not found verbatim (hallucination guard)",
+    "quote": "Liquidity risks, including the risk that JPMorganChase's ability to operate could be impaired by constrained liquidity"
+   },
+   {
+    "change_id": "ri10",
+    "headline": "Narrowed scope of reputation risk disclosures",
+    "category": "SOFTENED",
+    "reason": "quote not found verbatim (hallucination guard)",
+    "quote": "Reputation risks, including the potential negative commercial impacts that can arise from JPMorganChase's decisions related to clients and business activities; and the failure to effectively manage conflicts of interest or to satisfy fiduciary obligations, or other factors that could damage JPMorgan"
+   }
+  ]
+ },
+ "checker_stats": {
+  "checked": 26,
+  "supported": 25,
+  "partial": 0,
+  "unsupported": 1,
+  "unchecked": 0,
+  "category_flags": 1,
+  "input_tokens": 7290,
+  "output_tokens": 1596,
+  "llm_calls": 4,
+  "dropped_items": [
+   {
+    "change_id": "ri145",
+    "headline": "Broader scope for potential losses in custodial and counterparty relationships",
+    "category": "ESCALATED",
+    "reason": "takeaway not supported (Checker): The new text actually removes specific examples of custodial failure causes, narrowing rather than broadening the language.",
+    "quote": "JPMorganChase could also face losses or liability if a financial institution providing custodial services for client assets becomes insolvent."
+   }
+  ]
+ },
+ "findings": [
+  {
+   "change_id": "ri86",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 5,
+   "impact": "BALANCE_SHEET",
+   "headline": "New disclosure regarding loss-absorbing capacity requirements for resolution",
+   "takeaway": "JPMorgan explicitly clarifies that in a resolution scenario, unsecured creditors and equity holders will absorb losses to recapitalize operating subsidiaries.",
+   "evidence_quote": "If the Parent Company were to enter into a resolution, holders of eligible LTD, other unsecured creditors and holders of equity securities of the Parent Company will absorb the losses of the Parent Company and its subsidiaries.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [
+    "red_flag"
+   ],
+   "old": "",
+   "new": "Federal Reserve rules require JPMorgan Chase & Co. (the \"Parent Company\") to maintain minimum levels of unsecured external long-term debt and other loss-absorbing capacity with specific terms (\"eligible LTD\") to recapitalize JPMorganChase's operating subsidiaries if the Parent Company were to enter into a resolution either in a bankruptcy proceeding under Chapter 11 of the U.S. Bankruptcy Code, or in a receivership administered by the FDIC under Title II of the Dodd-Frank Act (\"Title II\"). If the Parent Company were to enter into a resolution, holders of eligible LTD, other unsecured creditors and holders of equity securities of the Parent Company will absorb the losses of the Parent Company and its subsidiaries.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "The text explicitly describes the loss-absorbing role of creditors and equity holders in a resolution scenario.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri180",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 5,
+   "impact": "BALANCE_SHEET",
+   "headline": "New risk disclosure regarding potential bankruptcy or resolution proceedings",
+   "takeaway": "The firm added a specific risk factor noting that capital and liquidity thresholds could force the parent company into bankruptcy or resolution proceedings sooner than previously expected.",
+   "evidence_quote": "The capital and liquidity thresholds to which JPMorgan Chase Bank, N.A. and the IHC are subject could result in the Parent Company seeking protection under bankruptcy laws or otherwise entering into resolution proceedings sooner than if such limitations did not exist.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [
+    "red_flag"
+   ],
+   "old": "",
+   "new": "The capital and liquidity thresholds to which JPMorgan Chase Bank, N.A. and the IHC are subject could result in the Parent Company seeking protection under bankruptcy laws or otherwise entering into resolution proceedings sooner than if such limitations did not exist.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "The text confirms that capital and liquidity thresholds could accelerate entry into resolution proceedings.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri52",
+   "material": true,
+   "category": "ESCALATED",
+   "severity": 4,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "Increased disclosure regarding legal and regulatory exposure",
+   "takeaway": "The bank explicitly acknowledges that legal exposure is unpredictable and may exceed established reserves, signaling heightened litigation risk.",
+   "evidence_quote": "In addition, the extent of JPMorganChase's exposure to legal matters is unpredictable and could, in some cases, exceed the amount of reserves that JPMorganChase has established for those matters.",
+   "evidence_side": "new",
+   "old_quote": "As a participant in the financial services industry, it is likely that JPMorganChase will continue to experience a high level of litigation and regulatory and government investigations related to its businesses and operations.",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
+   "old": "JPMorganChase is named as a defendant or is otherwise involved in many legal proceedings, including class actions, derivative actions and other litigation or disputes with third parties, as well as criminal proceedings. Actions currently pending against JPMorganChase may result in judgments, settlements, fines, penalties or other sanctions adverse to JPMorganChase. Any of these matters could materially and adversely affect JPMorganChase's business, financial condition or results of operations, or cause serious reputational harm. As a participant in the financial services industry, it is likely that JPMorganChase will continue to experience a high level of litigation and regulatory and government investigations related to its businesses and operations.",
+   "new": "JPMorganChase is named as a defendant or is otherwise involved in many civil and governmental legal proceedings, including class actions, derivative actions and other litigation or disputes with third parties, as well as investigations and enforcement actions by U.S. and non-U.S. governmental authorities, including criminal proceedings. Actions currently pending against JPMorganChase could result in judgments, settlements or penalties adverse to JPMorganChase, and any such resolution of legal proceedings could materially and adversely affect JPMorganChase's business, financial condition or results of operations, or cause serious reputational harm. In addition, the extent of JPMorganChase's exposure to legal matters is unpredictable and could, in some cases, exceed the amount of reserves that JPMorganChase has established for those matters.",
+   "diff_ops": [
+    [
+     "=",
+     "JPMorganChase is named as a defendant or is otherwise involved in many"
+    ],
+    [
+     "+",
+     "civil and governmental"
+    ],
+    [
+     "=",
+     "legal proceedings, including class actions, derivative actions and other litigation or disputes with third parties, as well as"
+    ],
+    [
+     "+",
+     "investigations and enforcement actions by U.S. and non-U.S. governmental authorities, including"
+    ],
+    [
+     "=",
+     "criminal proceedings. Actions currently pending against JPMorganChase"
+    ],
+    [
+     "-",
+     "may"
+    ],
+    [
+     "+",
+     "could"
+    ],
+    [
+     "=",
+     "result in judgments,"
+    ],
+    [
+     "-",
+     "settlements, fines,"
+    ],
+    [
+     "+",
+     "settlements or"
+    ],
+    [
+     "=",
+     "penalties"
+    ],
+    [
+     "-",
+     "or other sanctions"
+    ],
+    [
+     "=",
+     "adverse to"
+    ],
+    [
+     "-",
+     "JPMorganChase. Any"
+    ],
+    [
+     "+",
+     "JPMorganChase, and any such resolution"
+    ],
+    [
+     "=",
+     "of"
+    ],
+    [
+     "-",
+     "these matters"
+    ],
+    [
+     "+",
+     "legal proceedings"
+    ],
+    [
+     "=",
+     "could materially and adversely affect JPMorganChase's business, financial condition or results of operations, or cause serious reputational harm."
+    ],
+    [
+     "-",
+     "As a participant"
+    ],
+    [
+     "+",
+     "In addition, the extent of JPMorganChase's exposure to legal matters is unpredictable and could,"
+    ],
+    [
+     "=",
+     "in"
+    ],
+    [
+     "+",
+     "some cases, exceed"
+    ],
+    [
+     "=",
+     "the"
+    ],
+    [
+     "-",
+     "financial services industry, it is likely"
+    ],
+    [
+     "+",
+     "amount of reserves"
+    ],
+    [
+     "=",
+     "that JPMorganChase"
+    ],
+    [
+     "-",
+     "will continue to experience a high level of litigation and regulatory and government investigations related to its businesses and operations."
+    ],
+    [
+     "+",
+     "has established for those matters."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "The new text explicitly adds that legal exposure is unpredictable and may exceed established reserves.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri83",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 4,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "New disclosure regarding resolution planning requirements",
+   "takeaway": "The bank added a disclosure regarding the ongoing regulatory burden and potential for changing requirements for its 'living will' resolution plan.",
+   "evidence_quote": "The regulatory requirements concerning resolution plans and the evaluation of JPMorganChase's resolution plan by the banking regulators could change over time.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [
+    "red_flag"
+   ],
+   "old": "",
+   "new": "JPMorganChase must periodically submit a detailed resolution plan to the Federal Reserve and the FDIC for its rapid and orderly resolution in bankruptcy, without extraordinary government support, in the event of material financial distress or failure. The regulatory requirements concerning resolution plans and the evaluation of JPMorganChase's resolution plan by the banking regulators could change over time.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "The text confirms the requirement to submit resolution plans and acknowledges that requirements may change.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri130",
+   "material": true,
+   "category": "ESCALATED",
+   "severity": 4,
+   "impact": "BALANCE_SHEET",
+   "headline": "Heightened risk disclosure regarding commercial real estate exposure",
+   "takeaway": "The bank expanded its CRE risk disclosure to include potential regulatory and reputational consequences arising from the management of foreclosed properties.",
+   "evidence_quote": "An increase in foreclosures could also result in higher operational risk associated with JPMorganChase owning and managing real property, and any inadequacy in governance or control over the foreclosed properties could result in regulatory scrutiny and reputational harm.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [
+    "red_flag"
+   ],
+   "old": "An economic downturn or sustained changes in consumer behavior that results in shifts in consumer and business spending could also have a negative impact on certain of JPMorganChase's wholesale clients, and thereby diminish JPMorganChase's earnings from its wholesale operations. For example, the businesses of certain of JPMorganChase's wholesale clients are dependent on consistent streams of rental income from commercial real estate properties, including offices, which are owned or being built by those clients. Sustained adverse economic conditions or hybrid work models could result in reductions in the rental cash flows that owners or developers receive from their tenants which, in turn, could depress the values of the properties, impair the ability of borrowers to service or refinance their commercial real estate loans and lead to an increase in foreclosures. These consequences could result in JPMorganChase experiencing increases in the allowance for credit losses, higher delinquencies, defaults and charge-offs within its commercial real estate loan portfolio and incurring higher costs for servicing a larger volume of delinquent loans in that portfolio. An increase in foreclosures could result in higher operational risk associated with JPMorganChase owning and managing real property,",
+   "new": "An economic downturn or sustained changes in consumer behavior that result in shifts in consumer and business spending could also have a negative impact on certain of JPMorganChase's wholesale clients, and thereby diminish JPMorganChase's earnings from its wholesale operations. For example, clients that rely on rental income from commercial real estate properties could be negatively affected by sustained adverse economic conditions or circumstances (such as hybrid work models) that reduce tenancies. These types of developments could depress property values, impair the ability of clients to service or refinance their loans and lead to an increase in foreclosures. These consequences could result in JPMorganChase experiencing an increase in the allowance for credit losses, higher delinquencies, defaults and charge-offs within its commercial real estate loan portfolio and incurring higher costs for servicing a larger volume of delinquent loans in that portfolio. An increase in foreclosures could also result in higher operational risk associated with JPMorganChase owning and managing real property, and any inadequacy in governance or control over the foreclosed properties could result in regulatory scrutiny and reputational harm.",
+   "diff_ops": [
+    [
+     "=",
+     "An economic downturn or sustained changes in consumer behavior that"
+    ],
+    [
+     "-",
+     "results"
+    ],
+    [
+     "+",
+     "result"
+    ],
+    [
+     "=",
+     "in shifts in consumer and business spending could also have a negative impact on certain of JPMorganChase's wholesale clients, and thereby diminish JPMorganChase's earnings from its wholesale operations. For example,"
+    ],
+    [
+     "-",
+     "the businesses of certain of JPMorganChase's wholesale"
+    ],
+    [
+     "=",
+     "clients"
+    ],
+    [
+     "-",
+     "are dependent"
+    ],
+    [
+     "+",
+     "that rely"
+    ],
+    [
+     "=",
+     "on"
+    ],
+    [
+     "-",
+     "consistent streams of"
+    ],
+    [
+     "=",
+     "rental income from commercial real estate"
+    ],
+    [
+     "-",
+     "properties, including offices, which are owned or being built"
+    ],
+    [
+     "+",
+     "properties could be negatively affected"
+    ],
+    [
+     "=",
+     "by"
+    ],
+    [
+     "-",
+     "those clients. Sustained"
+    ],
+    [
+     "+",
+     "sustained"
+    ],
+    [
+     "=",
+     "adverse economic conditions or"
+    ],
+    [
+     "+",
+     "circumstances (such as"
+    ],
+    [
+     "=",
+     "hybrid work"
+    ],
+    [
+     "-",
+     "models could result in reductions in the rental cash flows"
+    ],
+    [
+     "+",
+     "models)"
+    ],
+    [
+     "=",
+     "that"
+    ],
+    [
+     "-",
+     "owners or developers receive from their tenants which, in turn,"
+    ],
+    [
+     "+",
+     "reduce tenancies. These types of developments"
+    ],
+    [
+     "=",
+     "could depress"
+    ],
+    [
+     "-",
+     "the values of the properties,"
+    ],
+    [
+     "+",
+     "property values,"
+    ],
+    [
+     "=",
+     "impair the ability of"
+    ],
+    [
+     "-",
+     "borrowers"
+    ],
+    [
+     "+",
+     "clients"
+    ],
+    [
+     "=",
+     "to service or refinance their"
+    ],
+    [
+     "-",
+     "commercial real estate"
+    ],
+    [
+     "=",
+     "loans and lead to an increase in foreclosures. These consequences could result in JPMorganChase experiencing"
+    ],
+    [
+     "-",
+     "increases"
+    ],
+    [
+     "+",
+     "an increase"
+    ],
+    [
+     "=",
+     "in the allowance for credit losses, higher delinquencies, defaults and charge-offs within its commercial real estate loan portfolio and incurring higher costs for servicing a larger volume of delinquent loans in that portfolio. An increase in foreclosures could"
+    ],
+    [
+     "+",
+     "also"
+    ],
+    [
+     "=",
+     "result in higher operational risk associated with JPMorganChase owning and managing real property,"
+    ],
+    [
+     "+",
+     "and any inadequacy in governance or control over the foreclosed properties could result in regulatory scrutiny and reputational harm."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "The text adds potential regulatory and reputational harm from managing foreclosed properties to the existing risk.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri166",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 3,
+   "impact": "COMPETITION",
+   "headline": "Private credit market expansion identified as a systemic risk",
+   "takeaway": "The firm is highlighting the potential for contagion from the private credit sector to impact its wholesale market-making businesses.",
+   "evidence_quote": "Furthermore, the interconnectivity across credit markets increases the risk that the significant expansion of private credit could worsen losses among non-bank lenders and their borrowers, particularly if stress or defaults spread to broader funding and credit markets.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [
+    "red_flag"
+   ],
+   "old": "",
+   "new": "Furthermore, the interconnectivity across credit markets increases the risk that the significant expansion of private credit could worsen losses among non-bank lenders and their borrowers, particularly if stress or defaults spread to broader funding and credit markets. Such developments could impair asset valuations, reduce market-wide liquidity, disrupt borrowers' ability to refinance, and increase default rates, especially if non-bank lenders have weaker underwriting standards, loans are less liquid, or transparency is limited. These outcomes could adversely affect JPMorganChase's results of operations and lead to losses on market-making positions in its wholesale businesses.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "The text identifies private credit expansion as a risk factor for the firm's wholesale business.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri154",
+   "material": true,
+   "category": "ESCALATED",
+   "severity": 3,
+   "impact": "OPERATIONS_SUPPLY",
+   "headline": "Expanded risk assessment for systemic market participant failure",
+   "takeaway": "The firm now explicitly includes 'operational sustainability' as a risk factor for market participants and broadens the scope of potential cascading disruption.",
+   "evidence_quote": "or concerns about the creditworthiness or operational sustainability of one or more market participants, could cause substantial and cascading disruption within the financial markets,",
+   "evidence_side": "new",
+   "old_quote": "or concerns about the creditworthiness of such a market participant or its ability to fulfill its obligations, can cause substantial and cascading disruption within the financial markets,",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [
+    "red_flag"
+   ],
+   "old": "The financial or operational failure of a significant market participant, such as a major financial institution or a CCP, or concerns about the creditworthiness of such a market participant or its ability to fulfill its obligations, can cause substantial and cascading disruption within the financial markets, including in circumstances where coordinated action by multiple other market participants is required to address the failure or disruption. JPMorganChase's businesses could be significantly disrupted by such an event, particularly if it leads to other market participants incurring significant losses, experiencing liquidity issues or defaulting, and JPMorganChase is likely to have significant interrelationships with, and credit exposure to, such a significant market participant.",
+   "new": "The financial or operational failure of a significant market participant, such as a major financial institution or a CCP, or concerns about the creditworthiness or operational sustainability of one or more market participants, could cause substantial and cascading disruption within the financial markets, including in circumstances where coordinated action by multiple other market participants is required to address the problem. JPMorganChase's businesses could be significantly disrupted by such an event, especially if it has significant interrelationships with, and credit exposure to, the faltering market participant, or if the event causes other market participants to default, incur significant losses or experience liquidity issues.",
+   "diff_ops": [
+    [
+     "=",
+     "The financial or operational failure of a significant market participant, such as a major financial institution or a CCP, or concerns about the creditworthiness"
+    ],
+    [
+     "+",
+     "or operational sustainability"
+    ],
+    [
+     "=",
+     "of"
+    ],
+    [
+     "-",
+     "such a"
+    ],
+    [
+     "+",
+     "one or more"
+    ],
+    [
+     "=",
+     "market"
+    ],
+    [
+     "-",
+     "participant or its ability to fulfill its obligations, can"
+    ],
+    [
+     "+",
+     "participants, could"
+    ],
+    [
+     "=",
+     "cause substantial and cascading disruption within the financial markets, including in circumstances where coordinated action by multiple other market participants is required to address the"
+    ],
+    [
+     "-",
+     "failure or disruption."
+    ],
+    [
+     "+",
+     "problem."
+    ],
+    [
+     "=",
+     "JPMorganChase's businesses could be significantly disrupted by such an event,"
+    ],
+    [
+     "-",
+     "particularly"
+    ],
+    [
+     "+",
+     "especially"
+    ],
+    [
+     "=",
+     "if it"
+    ],
+    [
+     "-",
+     "leads to other market participants incurring significant losses, experiencing liquidity issues or defaulting, and JPMorganChase is likely to have"
+    ],
+    [
+     "+",
+     "has"
+    ],
+    [
+     "=",
+     "significant interrelationships with, and credit exposure to,"
+    ],
+    [
+     "-",
+     "such a"
+    ],
+    [
+     "+",
+     "the faltering market participant, or if the event causes other market participants to default, incur"
+    ],
+    [
+     "=",
+     "significant"
+    ],
+    [
+     "-",
+     "market participant."
+    ],
+    [
+     "+",
+     "losses or experience liquidity issues."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "The text adds 'operational sustainability' as a specific concern regarding market participants.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri37",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 3,
+   "impact": "COMPETITION",
+   "headline": "Increased focus on competitive disadvantage from regulatory divergence",
+   "takeaway": "The firm highlights the risk of competitive disadvantage and potential conflict of law issues arising from stricter regulatory requirements compared to global standards.",
+   "evidence_quote": "For example, a national financial services regulator may impose requirements that are stricter than a global standard, which could create competitive disadvantages for those firms, such as JPMorganChase, that are subject to the enhanced regulations.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "A highly-regulated financial services firm such as JPMorganChase can be vulnerable to competition from firms that are less regulated or unregulated. In addition, differences in regulatory implementation between the U.S. and other countries could adversely affect JPMorganChase's businesses. For example, a national financial services regulator may impose requirements that are stricter than a global standard, which could create competitive disadvantages for those firms, such as JPMorganChase, that are subject to the enhanced regulations. Furthermore, certain authorities outside the U.S. have adopted applicable law that could conflict with or prohibit JPMorganChase from complying with applicable law in other jurisdictions, which could create conflict of law issues and could increase risks associated with non-compliance.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "The text describes new risks regarding regulatory divergence and conflict of law issues.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri123",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 3,
+   "impact": "REVENUE",
+   "headline": "New risk disclosure regarding consumer credit and macroeconomic sensitivity",
+   "takeaway": "The bank added a comprehensive section detailing how inflation, interest rates, and consumer debt levels could specifically impair its consumer business earnings.",
+   "evidence_quote": "In addition, JPMorganChase's earnings from its consumer businesses could be adversely affected if customer demand for the products and services offered by its consumer businesses is diminished by sustained low growth, low or negative interest rates, inflationary pressures, or recessionary conditions.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "High unemployment levels could reduce personal and household income, which could degrade consumer credit performance if consumers struggle to service their debts. Adverse economic conditions could also lead to an increase in delinquencies, an increase in the allowance for credit losses or higher net charge-offs, which could reduce JPMorganChase's earnings. These consequences could be significantly worse if high levels of consumer debt, such as outstanding student loans, impair the ability of customers to pay their other consumer loan obligations, or in certain geographies where declining industrial or manufacturing activity has resulted in or could result in higher levels of unemployment. In addition, JPMorganChase's earnings from its consumer businesses could be adversely affected if customer demand for the products and services offered by its consumer businesses is diminished by sustained low growth, low or negative interest rates, inflationary pressures, or recessionary conditions. Furthermore, governmental policies and actions, including those relating to pricing of products, taxation, medical insurance, education, immigration, and housing, or those that impact employment status, could reduce consumer disposable income and decrease JPMorganChase's earnings from its consumer businesses.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "The text details new risks related to consumer credit sensitivity and macroeconomic factors.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri350",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 3,
+   "impact": "OPERATIONS_SUPPLY",
+   "headline": "Formalized risk disclosure regarding employee misconduct",
+   "takeaway": "The bank added a specific risk factor addressing potential employee misconduct and its implications for regulatory sanctions and reputational damage, including risks from acquisitions.",
+   "evidence_quote": "These instances of misconduct have resulted and could in the future result in litigation and resolutions of investigations or enforcement actions by governmental authorities involving consent orders, deferred prosecution agreements, non-prosecution agreements and other civil or criminal sanctions and penalties.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "JPMorganChase expects its employees to conduct themselves ethically and in compliance with JPMorganChase's Code of Conduct, as well as with internal policies and applicable laws and regulations. Notwithstanding these expectations, employees of JPMorganChase have in the past engaged and could in the future engage in improper or illegal conduct. These instances of misconduct have resulted and could in the future result in litigation and resolutions of investigations or enforcement actions by governmental authorities involving consent orders, deferred prosecution agreements, non-prosecution agreements and other civil or criminal sanctions and penalties. In addition, employee misconduct could lead to higher operational and compliance costs, harm JPMorganChase's reputation and result in collateral consequences for its business and operations. The foregoing risks could be heightened with respect to newly-acquired businesses if JPMorganChase fails to successfully integrate employees of those businesses or any of those employees engage in misconduct.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "The text introduces a new risk factor specifically addressing employee misconduct and acquisition integration.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri31",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 3,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "New risk disclosure regarding executive branch actions and regulatory interpretations",
+   "takeaway": "The company added a specific risk factor regarding potential negative impacts from executive orders and the requirement to demonstrate compliance with new regulatory interpretations.",
+   "evidence_quote": "In addition, the business or operations of financial services firms such as JPMorganChase may be negatively affected by executive orders or other executive branch actions that seek to regulate those businesses or operations.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "Furthermore, regulators or governmental authorities could adopt new interpretations of applicable law or supervisory expectations, and in certain circumstances, JPMorganChase could be required to demonstrate that prior conduct complies with these new interpretations. This situation could increase the risks associated with non-compliance and result in the imposition of penalties or enforcement actions. In addition, the business or operations of financial services firms such as JPMorganChase may be negatively affected by executive orders or other executive branch actions that seek to regulate those businesses or operations.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "The text adds new risk disclosures regarding executive branch actions and regulatory interpretations.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri76",
+   "material": true,
+   "category": "ESCALATED",
+   "severity": 3,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "Increased risk disclosure regarding unpredictable legal and regulatory frameworks",
+   "takeaway": "The company removed specific references to Russian litigation but added a broader, more cautionary statement that it may not always be successful in navigating unpredictable legal and regulatory environments.",
+   "evidence_quote": "there can be no assurance that JPMorganChase will always be successful in doing so.",
+   "evidence_side": "new",
+   "old_quote": "implementing and administering related internal policies and procedures.",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
+   "old": "If the application of the laws, rules, regulations and judicial precedents in any jurisdiction is susceptible to producing outcomes that are inconsistent, unexpected or contrary to established legal principles, this can create a more difficult environment in which JPMorganChase conducts its business and could negatively affect JPMorganChase's operations and reduce its earnings with respect to that jurisdiction. For example, JPMorganChase has faced actual and threatened litigation in Russia with respect to payments that JPMorganChase cannot make under, and is contractually excused from paying as a result of, relevant economic sanctions laws. That litigation has also resulted in the seizure of assets. In addition, conducting business in jurisdictions with less predictable legal and regulatory frameworks could require JPMorganChase to devote significant additional resources to understanding local laws, rules and regulations, as well as structuring its operations to comply with local laws, rules and regulations and implementing and administering related internal policies and procedures.",
+   "new": "If the legal, regulatory or judicial framework in a particular jurisdiction is susceptible to producing outcomes that are inconsistent, unexpected or contrary to established legal principles, this could create a more difficult business environment for JPMorganChase and could negatively affect its operations and reduce its earnings with respect to that jurisdiction. In addition, conducting business in a jurisdiction with a less predictable legal, regulatory or judicial framework could require JPMorganChase to devote significant additional resources to understanding, and operating its businesses in compliance with, applicable law and judicial precedents in that jurisdiction, and there can be no assurance that JPMorganChase will always be successful in doing so.",
+   "diff_ops": [
+    [
+     "=",
+     "If the"
+    ],
+    [
+     "-",
+     "application of the laws, rules, regulations and"
+    ],
+    [
+     "+",
+     "legal, regulatory or"
+    ],
+    [
+     "=",
+     "judicial"
+    ],
+    [
+     "-",
+     "precedents"
+    ],
+    [
+     "+",
+     "framework"
+    ],
+    [
+     "=",
+     "in"
+    ],
+    [
+     "-",
+     "any"
+    ],
+    [
+     "+",
+     "a particular"
+    ],
+    [
+     "=",
+     "jurisdiction is susceptible to producing outcomes that are inconsistent, unexpected or contrary to established legal principles, this"
+    ],
+    [
+     "-",
+     "can"
+    ],
+    [
+     "+",
+     "could"
+    ],
+    [
+     "=",
+     "create a more difficult"
+    ],
+    [
+     "+",
+     "business"
+    ],
+    [
+     "=",
+     "environment"
+    ],
+    [
+     "-",
+     "in which"
+    ],
+    [
+     "+",
+     "for"
+    ],
+    [
+     "=",
+     "JPMorganChase"
+    ],
+    [
+     "-",
+     "conducts its business"
+    ],
+    [
+     "=",
+     "and could negatively affect"
+    ],
+    [
+     "-",
+     "JPMorganChase's"
+    ],
+    [
+     "+",
+     "its"
+    ],
+    [
+     "=",
+     "operations and reduce its earnings with respect to that jurisdiction."
+    ],
+    [
+     "-",
+     "For example, JPMorganChase has faced actual and threatened litigation in Russia with respect to payments that JPMorganChase cannot make under, and is contractually excused from paying as a result of, relevant economic sanctions laws. That litigation has also resulted in the seizure of assets."
+    ],
+    [
+     "=",
+     "In addition, conducting business in"
+    ],
+    [
+     "-",
+     "jurisdictions"
+    ],
+    [
+     "+",
+     "a jurisdiction"
+    ],
+    [
+     "=",
+     "with"
+    ],
+    [
+     "+",
+     "a"
+    ],
+    [
+     "=",
+     "less predictable"
+    ],
+    [
+     "-",
+     "legal and"
+    ],
+    [
+     "+",
+     "legal,"
+    ],
+    [
+     "=",
+     "regulatory"
+    ],
+    [
+     "-",
+     "frameworks"
+    ],
+    [
+     "+",
+     "or judicial framework"
+    ],
+    [
+     "=",
+     "could require JPMorganChase to devote significant additional resources to"
+    ],
+    [
+     "-",
+     "understanding local laws, rules"
+    ],
+    [
+     "+",
+     "understanding,"
+    ],
+    [
+     "=",
+     "and"
+    ],
+    [
+     "-",
+     "regulations, as well as structuring"
+    ],
+    [
+     "+",
+     "operating"
+    ],
+    [
+     "=",
+     "its"
+    ],
+    [
+     "-",
+     "operations to comply with local laws, rules"
+    ],
+    [
+     "+",
+     "businesses in compliance with, applicable law"
+    ],
+    [
+     "=",
+     "and"
+    ],
+    [
+     "-",
+     "regulations"
+    ],
+    [
+     "+",
+     "judicial precedents in that jurisdiction,"
+    ],
+    [
+     "=",
+     "and"
+    ],
+    [
+     "-",
+     "implementing and administering related internal policies and procedures."
+    ],
+    [
+     "+",
+     "there can be no assurance that JPMorganChase will always be successful in doing so."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "The text removes specific Russian litigation examples and adds a broader cautionary statement.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri282",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 3,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "Expanded risk disclosure regarding data privacy and third-party vendor liability",
+   "takeaway": "The firm consolidated and expanded its risk language regarding data privacy, explicitly highlighting potential operational cessation and revenue loss from reputational damage related to third-party vendor failures.",
+   "evidence_quote": "JPMorganChase could face legal proceedings, including governmental investigations or enforcement actions, if personal information is mishandled, including if unauthorized parties receive, intercept, or compromise it, if JPMorganChase fails or is perceived to have failed to comply with applicable law,",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "JPMorganChase could face legal proceedings, including governmental investigations or enforcement actions, if personal information is mishandled, including if unauthorized parties receive, intercept, or compromise it, if JPMorganChase fails or is perceived to have failed to comply with applicable law, or if JPMorganChase or its third-party vendors fail to protect personal information appropriately. These actions could require JPMorganChase to modify or cease operations or could result in other penalties. Furthermore, concerns regarding the effectiveness of JPMorganChase's measures to safeguard personal information, or the perception that those measures are inadequate, could cause JPMorganChase to lose clients, customers or employees, and thereby reduce JPMorganChase's revenues. Any of these factors could cause reputational harm and otherwise adversely affect JPMorganChase's businesses.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "The text introduces new risk language regarding data privacy and third-party vendor liability.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri335",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 3,
+   "impact": "COMPETITION",
+   "headline": "New technology and AI disruption risks",
+   "takeaway": "JPMorgan identifies risks from non-bank competitors and generative AI, signaling potential pressure on margins and market share.",
+   "evidence_quote": "If JPMorganChase does not keep pace with rapidly changing technological advances, including the adoption of generative AI, it risks losing clients and market share to competitors,",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "Furthermore, both financial institutions and their non-banking competitors face the risk of disruption to payments processing and other products and services from the use of new technologies that may not require intermediation, such as tokenized securities or other products that leverage distributed ledger technology. New technologies have required and could require JPMorganChase to increase expenditures to modify its products to attract and retain clients and customers or to match products and services offered by its competitors, including technology companies. If JPMorganChase does not keep pace with rapidly changing technological advances, including the adoption of generative AI, it risks losing clients and market share to competitors, which could negatively impact revenues, operating costs and its competitive position. Competition could be intensified as the feasibility, capability and scalability of new technologies improves. In addition, new technologies (including generative AI) could be used by customers or bad actors in unexpected or disruptive ways, or could be breached or infiltrated by third parties, which could increase JPMorganChase's compliance expenses and reduce its income related to the offering of products and services through those technologies.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "The text adds new risks concerning technological disruption, including generative AI.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri348",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 3,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "Climate change physical and transition risks",
+   "takeaway": "The firm has formalized climate-related risks, highlighting potential impacts on asset values, client creditworthiness, and operational costs.",
+   "evidence_quote": "Both physical risks and transition risks associated with climate change could negatively impact JPMorganChase and its clients and customers.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "Both physical risks and transition risks associated with climate change could negatively impact JPMorganChase and its clients and customers. Physical risks include the increased frequency or severity of acute weather events and shifting climate patterns, which may lead to lower asset values, increased insurance costs, and business and supply chain disruptions. Transition risks, including evolving regulatory requirements, carbon taxes and the adoption of new technologies to support lower-carbon operations, may increase compliance and operational costs, contribute to commodity price volatility and impact the profitability of clients and customers that are adapting to a low-carbon economy. Any of these impacts could have a negative effect on the financial condition of JPMorganChase, the financial condition or creditworthiness of JPMorganChase's clients and customers, JPMorganChase's exposure to affected companies and markets, or the effectiveness of JPMorganChase's existing business strategy.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "The text introduces a new section detailing climate-related physical and transition risks.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri53",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 3,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "Heightened focus on governmental investigation penalties",
+   "takeaway": "A new, concise risk factor highlights the potential for significant penalties resulting from governmental investigations.",
+   "evidence_quote": "Resolving an investigation by a governmental authority could subject JPMorganChase to significant penalties and other repercussions.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [
+    "red_flag"
+   ],
+   "old": "",
+   "new": "Resolving an investigation by a governmental authority could subject JPMorganChase to significant penalties and other repercussions.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "The text is new and explicitly discusses risks from governmental investigation penalties.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri148",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 3,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "New litigation risk regarding CCPs and bankruptcy estates",
+   "takeaway": "The firm added a specific risk factor regarding potential litigation with Central Counterparties (CCPs) and bankruptcy estates, highlighting potential legal exposure in clearing operations.",
+   "evidence_quote": "\u2022become involved in disputes and litigation with CCPs, the client's bankruptcy estate and other creditors, or",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [
+    "red_flag"
+   ],
+   "old": "",
+   "new": "\u2022become involved in disputes and litigation with CCPs, the client's bankruptcy estate and other creditors, or",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "The text is new and identifies specific litigation risks related to CCPs and bankruptcy estates.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri67",
+   "material": true,
+   "category": "ESCALATED",
+   "severity": 3,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "Increased acknowledgment of persistent litigation environment",
+   "takeaway": "The firm added an explicit acknowledgment that it is 'likely' to continue experiencing a high level of litigation and investigations, signaling a shift toward viewing this as a permanent operational state.",
+   "evidence_quote": "As a participant in the financial services industry, it is likely that JPMorganChase will continue to experience a high level of litigation and investigations by governmental authorities related to its businesses and operations.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
+   "old": "JPMorganChase could become subject to a significant regulatory investigation and be unable to disclose specific information concerning that investigation to the public if such a disclosure would violate JPMorganChase's obligations under applicable rules and regulations to maintain the confidentiality of confidential supervisory information, even if the resolution of that investigation could have a material adverse effect on JPMorganChase's business, operations, results or financial condition.",
+   "new": "As a participant in the financial services industry, it is likely that JPMorganChase will continue to experience a high level of litigation and investigations by governmental authorities related to its businesses and operations. In addition, JPMorganChase could become subject to a significant investigation by governmental authorities and be unable to disclose specific information concerning that investigation to the public if such a disclosure would violate JPMorganChase's obligations under applicable law to maintain confidentiality, even if the resolution of that investigation could have a material adverse effect on JPMorganChase's business, operations, results or financial condition.",
+   "diff_ops": [
+    [
+     "+",
+     "As a participant in the financial services industry, it is likely that JPMorganChase will continue to experience a high level of litigation and investigations by governmental authorities related to its businesses and operations. In addition,"
+    ],
+    [
+     "=",
+     "JPMorganChase could become subject to a significant"
+    ],
+    [
+     "-",
+     "regulatory"
+    ],
+    [
+     "=",
+     "investigation"
+    ],
+    [
+     "+",
+     "by governmental authorities"
+    ],
+    [
+     "=",
+     "and be unable to disclose specific information concerning that investigation to the public if such a disclosure would violate JPMorganChase's obligations under applicable"
+    ],
+    [
+     "-",
+     "rules and regulations"
+    ],
+    [
+     "+",
+     "law"
+    ],
+    [
+     "=",
+     "to maintain"
+    ],
+    [
+     "-",
+     "the confidentiality of confidential supervisory information,"
+    ],
+    [
+     "+",
+     "confidentiality,"
+    ],
+    [
+     "=",
+     "even if the resolution of that investigation could have a material adverse effect on JPMorganChase's business, operations, results or financial condition."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "The addition of the 'it is likely' phrase supports the analyst's interpretation of an escalated risk.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri194",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 3,
+   "impact": "OPERATIONS_SUPPLY",
+   "headline": "Operational system failure risk disclosure added",
+   "takeaway": "The firm added a specific risk factor regarding the potential failure of operational systems, including those of third parties and acquired businesses, to meet regulatory or performance standards.",
+   "evidence_quote": "If the operational systems on which JPMorganChase's businesses depend, including those of acquired businesses and external parties, are unable to meet JPMorganChase's operational requirements or bank regulatory standards, or if they fail or have other significant shortcomings, JPMorganChase could be materially and adversely affected.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "If the operational systems on which JPMorganChase's businesses depend, including those of acquired businesses and external parties, are unable to meet JPMorganChase's operational requirements or bank regulatory standards, or if they fail or have other significant shortcomings, JPMorganChase could be materially and adversely affected. JPMorganChase's businesses rely on its operational systems to process, record, monitor and report large amounts of information continuously, accurately, securely, and in a timely manner. These operational systems include financial, accounting, transaction execution, reporting and settlement, data processing and other systems, as well as supporting devices. The effective functioning of these operational systems depends on a variety of factors, including JPMorganChase's ability to:",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "The text is new and details risks regarding operational system failures and regulatory standards.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri283",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 3,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "Heightened identity fraud and data privacy risk disclosure",
+   "takeaway": "The firm explicitly highlights risks from sophisticated identity fraud and tightening global data privacy regulations, which may increase compliance costs.",
+   "evidence_quote": "The growing sophistication of technology poses a heightened risk of identity fraud, as malicious actors may exploit technology to create convincing false identities or manipulate verification processes.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "The growing sophistication of technology poses a heightened risk of identity fraud, as malicious actors may exploit technology to create convincing false identities or manipulate verification processes. Failure to manage these risks or to implement effective countermeasures could lead to unauthorized transactions, financial losses, increased regulatory scrutiny and reputational harm. In addition, greater government scrutiny of practices related to the handling of personal information has in some cases resulted in, and could in the future lead to, the adoption of applicable law in the U.S. and elsewhere that is stricter and could result in JPMorganChase incurring higher compliance costs or constraining its ability to offer certain products and services to customers.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "The text is new and addresses identity fraud and data privacy regulatory risks.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri337",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 3,
+   "impact": "REVENUE",
+   "headline": "Risk of client attrition and competitive capital requirements",
+   "takeaway": "The firm added language regarding the potential for revenue loss due to client dissatisfaction and the need for increased capital investment to remain competitive.",
+   "evidence_quote": "The failure of any of JPMorganChase's businesses to meet the expectations of clients and customers, whether due to general market conditions, under-performance, a decision not to offer a particular product or service, changes in client and customer expectations or other factors, could affect JPMorganChase's ability to attract or retain clients and customers.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "The failure of any of JPMorganChase's businesses to meet the expectations of clients and customers, whether due to general market conditions, under-performance, a decision not to offer a particular product or service, changes in client and customer expectations or other factors, could affect JPMorganChase's ability to attract or retain clients and customers. Any of these impacts could, in turn, reduce JPMorganChase's revenues. Increased competition also could require JPMorganChase to make additional capital investments in its businesses, or to extend more of its capital on behalf of its clients to remain competitive. Furthermore, regulatory uncertainty regarding new technologies, including inconsistent regulatory approaches within and across jurisdictions, could require JPMorganChase to modify or restrict its product and service offerings, incur higher operational or compliance costs or forgo business opportunities.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "The text is new and covers client attrition, competitive capital requirements, and regulatory uncertainty.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri346",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 3,
+   "impact": "OPERATIONS_SUPPLY",
+   "headline": "Workforce planning risks related to AI adoption",
+   "takeaway": "The firm identifies new risks associated with AI, specifically the potential for miscalibrated workforce planning, over-reliance on AI, or failure to adopt AI effectively.",
+   "evidence_quote": "It is also possible that JPMorganChase could miscalibrate its workforce planning and employee training efforts either because of over-reliance on AI or the failure to appropriately adopt AI.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "It is also possible that JPMorganChase could miscalibrate its workforce planning and employee training efforts either because of over-reliance on AI or the failure to appropriately adopt AI. Over-reliance on AI could cause JPMorganChase to experience shortages in qualified staff due to reduced hiring or retention of employees, or could hinder the development or enhancement of important skills among its employees, including critical thinking, problem-solving, judgment, creativity and adaptability. On the other hand, any efficiencies or competitive advantages that AI may offer could be squandered if JPMorganChase fails to adopt AI in a timely and judicious manner and to make related adjustments to its workforce.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "The text is new and specifically addresses AI-related workforce planning risks.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri164",
+   "material": true,
+   "category": "SOFTENED",
+   "severity": 2,
+   "impact": "COMPETITION",
+   "headline": "Softened language regarding competitive risks in consumer lending",
+   "takeaway": "The company removed the explicit mention of recessionary risks and broader economic impacts from consumer debt defaults, narrowing the focus to credit loss allowances.",
+   "evidence_quote": "result in an increase in the allowance for credit losses and higher charge-offs.",
+   "evidence_side": "new",
+   "old_quote": "result in higher charge-offs and other credit-related losses. More broadly, widespread defaults on consumer debt could lead to recessionary conditions in the U.S. economy, and JPMorganChase's consumer businesses may earn lower revenues in such an environment.",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
+   "old": "JPMorganChase's consumer businesses can also be harmed by an excessive expansion of consumer credit by bank or non-bank competitors. Heightened competition for certain types of consumer loans could prompt industry-wide reactions such as significant reductions in the pricing or margins of those loans or the making of loans to less-creditworthy borrowers. If large numbers of consumers subsequently default on their loans, whether due to weak credit profiles, an economic downturn or other factors, this could impair their ability to repay obligations owed to JPMorganChase and result in higher charge-offs and other credit-related losses. More broadly, widespread defaults on consumer debt could lead to recessionary conditions in the U.S. economy, and JPMorganChase's consumer businesses may earn lower revenues in such an environment.",
+   "new": "JPMorganChase's consumer businesses could also be harmed by an excessive expansion of consumer credit by competitors. Heightened competition for certain types of consumer loans could lead to significant price reductions for those loans or providing loans to less-creditworthy borrowers. If large numbers of consumers subsequently default on their loans, this could impair their ability to repay obligations owed to JPMorganChase and result in an increase in the allowance for credit losses and higher charge-offs.",
+   "diff_ops": [
+    [
+     "=",
+     "JPMorganChase's consumer businesses"
+    ],
+    [
+     "-",
+     "can"
+    ],
+    [
+     "+",
+     "could"
+    ],
+    [
+     "=",
+     "also be harmed by an excessive expansion of consumer credit by"
+    ],
+    [
+     "-",
+     "bank or non-bank"
+    ],
+    [
+     "=",
+     "competitors. Heightened competition for certain types of consumer loans could"
+    ],
+    [
+     "-",
+     "prompt industry-wide reactions such as"
+    ],
+    [
+     "+",
+     "lead to"
+    ],
+    [
+     "=",
+     "significant"
+    ],
+    [
+     "+",
+     "price"
+    ],
+    [
+     "=",
+     "reductions"
+    ],
+    [
+     "-",
+     "in the pricing or margins of"
+    ],
+    [
+     "+",
+     "for"
+    ],
+    [
+     "=",
+     "those loans or"
+    ],
+    [
+     "-",
+     "the making of"
+    ],
+    [
+     "+",
+     "providing"
+    ],
+    [
+     "=",
+     "loans to less-creditworthy borrowers. If large numbers of consumers subsequently default on their loans,"
+    ],
+    [
+     "-",
+     "whether due to weak credit profiles, an economic downturn or other factors,"
+    ],
+    [
+     "=",
+     "this could impair their ability to repay obligations owed to JPMorganChase and result in"
+    ],
+    [
+     "-",
+     "higher charge-offs and other credit-related losses. More broadly, widespread defaults on consumer debt could lead to recessionary conditions"
+    ],
+    [
+     "+",
+     "an increase"
+    ],
+    [
+     "=",
+     "in the"
+    ],
+    [
+     "-",
+     "U.S. economy,"
+    ],
+    [
+     "+",
+     "allowance for credit losses"
+    ],
+    [
+     "=",
+     "and"
+    ],
+    [
+     "-",
+     "JPMorganChase's consumer businesses may earn lower revenues in such an environment."
+    ],
+    [
+     "+",
+     "higher charge-offs."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "The removal of the recessionary impact discussion supports the 'softened' classification.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri538",
+   "material": true,
+   "category": "REMOVED_RISK",
+   "severity": 2,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "Removal of specific employee misconduct disclosure",
+   "takeaway": "The firm removed a paragraph explicitly acknowledging past employee misconduct and the risk of future unlawful actions.",
+   "evidence_quote": "Notwithstanding these expectations, policies and practices, certain employees have engaged in improper or illegal conduct in the past.",
+   "evidence_side": "old",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "removed",
+   "flags": [],
+   "old": "Notwithstanding these expectations, policies and practices, certain employees have engaged in improper or illegal conduct in the past. These instances of misconduct have resulted in litigation, and resolutions of governmental investigations or enforcement actions involving consent orders, deferred prosecution agreements, non-prosecution agreements and other civil or criminal sanctions. There is no assurance that further inappropriate or unlawful actions by employees have not occurred or will not occur, lead to a violation of the terms of these resolutions (and associated consequences), or that any such actions will always be detected, deterred or prevented.",
+   "new": "",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "The exact paragraph discussing employee misconduct was removed in the new excerpt.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri147",
+   "material": true,
+   "category": "SOFTENED",
+   "severity": 2,
+   "impact": "OPERATIONS_SUPPLY",
+   "headline": "Vague disclosure regarding client insolvency risks",
+   "takeaway": "The firm removed specific details regarding potential litigation and loss scenarios related to client bankruptcy, replacing them with a colon that leaves the consequences undefined.",
+   "evidence_quote": "If such a client becomes bankrupt or insolvent, JPMorganChase could:",
+   "evidence_side": "new",
+   "old_quote": "If a client for which JPMorganChase provides these services becomes bankrupt or insolvent, JPMorganChase may incur losses, become involved in disputes and litigation",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
+   "old": "As part of its clearing services activities, JPMorganChase is exposed to the risk of nonperformance by its clients, which it seeks to mitigate by requiring clients to provide adequate collateral. JPMorganChase is also exposed to intra-day credit risk of its clients in connection with providing cash management, clearing, custodial and other transaction services to those clients. If a client for which JPMorganChase provides these services becomes bankrupt or insolvent, JPMorganChase may incur losses, become involved in disputes and litigation with one or more CCPs, the client's bankruptcy estate and other creditors, or be subject to regulatory investigations. All of the foregoing events can increase JPMorganChase's operational and litigation costs, and JPMorganChase may suffer losses to the extent that any collateral that it has received is insufficient to cover those losses.",
+   "new": "As part of its clearing services activities, JPMorganChase is exposed to the risk of nonperformance by its clients, which it seeks to mitigate by requiring clients to provide adequate collateral. JPMorganChase is also exposed to intra-day credit risk of its clients in connection with providing cash management, clearing, custodial and other transaction services. If such a client becomes bankrupt or insolvent, JPMorganChase could:",
+   "diff_ops": [
+    [
+     "=",
+     "As part of its clearing services activities, JPMorganChase is exposed to the risk of nonperformance by its clients, which it seeks to mitigate by requiring clients to provide adequate collateral. JPMorganChase is also exposed to intra-day credit risk of its clients in connection with providing cash management, clearing, custodial and other transaction"
+    ],
+    [
+     "-",
+     "services to those clients."
+    ],
+    [
+     "+",
+     "services."
+    ],
+    [
+     "=",
+     "If"
+    ],
+    [
+     "+",
+     "such"
+    ],
+    [
+     "=",
+     "a client"
+    ],
+    [
+     "-",
+     "for which JPMorganChase provides these services"
+    ],
+    [
+     "=",
+     "becomes bankrupt or insolvent, JPMorganChase"
+    ],
+    [
+     "-",
+     "may incur losses, become involved in disputes and litigation with one or more CCPs, the client's bankruptcy estate and other creditors, or be subject to regulatory investigations. All of the foregoing events can increase JPMorganChase's operational and litigation costs, and JPMorganChase may suffer losses to the extent that any collateral that it has received is insufficient to cover those losses."
+    ],
+    [
+     "+",
+     "could:"
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Specific litigation and loss details were removed and replaced with an open-ended colon.",
+   "category_ok": true
+  }
+ ],
+ "complete": true,
+ "tokens": {
+  "input": 20105,
+  "output": 8231,
+  "llm_calls": 11
+ },
+ "generated_at": "2026-12-01 22:03:18 UTC",
+ "trace": [
+  {
+   "agent": "Fetcher",
+   "action": "Resolve ticker to SEC CIK",
+   "status": "ok",
+   "started": 1796162435.2345235,
+   "ms": 46,
+   "detail": "JPMORGAN CHASE & CO (CIK 0000019617)",
+   "meta": {},
+   "t_offset_ms": 0
+  },
+  {
+   "agent": "Fetcher",
+   "action": "Locate the two latest 10-K filings",
+   "status": "ok",
+   "started": 1796162435.2816634,
+   "ms": 350,
+   "detail": "10-K filed 2026-02-13 vs 10-K filed 2025-02-14",
+   "meta": {},
+   "t_offset_ms": 47
+  },
+  {
+   "agent": "Fetcher",
+   "action": "Download filings from EDGAR (rate-limited, cached)",
+   "status": "ok",
+   "started": 1796162435.6321127,
+   "ms": 189,
+   "detail": "12624 KB + 12548 KB",
+   "meta": {},
+   "t_offset_ms": 397
+  },
+  {
+   "agent": "Extractor",
+   "action": "Isolate Item 1A Risk Factors and Item 7 MD&A",
+   "status": "ok",
+   "started": 1796162435.8217244,
+   "ms": 23459,
+   "detail": "Risk Factors 569->527 paragraphs, MD&A 1->1 paragraphs",
+   "meta": {},
+   "t_offset_ms": 587
+  },
+  {
+   "agent": "Differ",
+   "action": "Align paragraphs, find edits incl. small high-signal ones",
+   "status": "ok",
+   "started": 1796162459.2810683,
+   "ms": 1437,
+   "detail": "Risk Factors: +165 / -207 / ~218; MD&A: +0 / -0 / ~0; top 42 sent to Analyst (11 via high-signal triggers)",
+   "meta": {},
+   "t_offset_ms": 24046
+  },
+  {
+   "agent": "Analyst",
+   "action": "Classify 42 changes with Gemini (structured JSON)",
+   "status": "ok",
+   "started": 1796162460.7190342,
+   "ms": 9574,
+   "detail": "42 raw findings from 7 batches; models: gemini-3.1-flash-lite x7; 19,450 tokens",
+   "meta": {},
+   "t_offset_ms": 25484
+  },
+  {
+   "agent": "Analyst",
+   "action": "batch ri52..ri499: 6 findings",
+   "status": "ok",
+   "started": 1796162464.3026114,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 29068
+  },
+  {
+   "agent": "Analyst",
+   "action": "batch ri409..ri282: 6 findings",
+   "status": "ok",
+   "started": 1796162466.8959749,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 31661
+  },
+  {
+   "agent": "Analyst",
+   "action": "batch ri588..ri164: 6 findings",
+   "status": "ok",
+   "started": 1796162467.3527365,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 32118
+  },
+  {
+   "agent": "Analyst",
+   "action": "batch ri86..ri37: 6 findings",
+   "status": "ok",
+   "started": 1796162467.5702727,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 32336
+  },
+  {
+   "agent": "Analyst",
+   "action": "batch ri335..ri147: 6 findings",
+   "status": "ok",
+   "started": 1796162469.4699469,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 34235
+  },
+  {
+   "agent": "Analyst",
+   "action": "batch ri56..ri20: 6 findings",
+   "status": "ok",
+   "started": 1796162469.975926,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 34741
+  },
+  {
+   "agent": "Analyst",
+   "action": "batch ri194..ri97: 6 findings",
+   "status": "ok",
+   "started": 1796162470.28279,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 35048
+  },
+  {
+   "agent": "Verifier",
+   "action": "Ground every claim in verbatim filing text",
+   "status": "ok",
+   "started": 1796162470.2933857,
+   "ms": 9,
+   "detail": "kept 26 of 42; dropped 16 (immaterial (analyst): 14, quote not found verbatim (hallucination guard): 2)",
+   "meta": {},
+   "t_offset_ms": 35059
+  },
+  {
+   "agent": "Checker",
+   "action": "Second Gemini pass: does the evidence support each takeaway?",
+   "status": "ok",
+   "started": 1796162470.3032627,
+   "ms": 127879,
+   "detail": "supported 25, partly 0, unsupported 1 (dropped)",
+   "meta": {},
+   "t_offset_ms": 35069
+  },
+  {
+   "agent": "Checker",
+   "action": "checked 8 takeaways via gemini-3.1-flash-lite",
+   "status": "ok",
+   "started": 1796162473.4899817,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 38255
+  },
+  {
+   "agent": "Checker",
+   "action": "checked 8 takeaways via gemini-3.1-flash-lite",
+   "status": "ok",
+   "started": 1796162474.784017,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 39549
+  },
+  {
+   "agent": "Checker",
+   "action": "checked 8 takeaways via gemini-3.1-flash-lite",
+   "status": "ok",
+   "started": 1796162476.9951842,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 41761
+  },
+  {
+   "agent": "Checker",
+   "action": "gemini-3.1-flash-lite unavailable (504), falling back to next model",
+   "status": "ok",
+   "started": 1796162532.8222663,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 97588
+  },
+  {
+   "agent": "Checker",
+   "action": "gemini-3.6-flash returned 429, retrying in 1.5s",
+   "status": "ok",
+   "started": 1796162532.9002228,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 97666
+  },
+  {
+   "agent": "Checker",
+   "action": "gemini-3.6-flash returned 429, retrying in 3.0s",
+   "status": "ok",
+   "started": 1796162534.6528835,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 99418
+  },
+  {
+   "agent": "Checker",
+   "action": "gemini-3.6-flash unavailable (504), falling back to next model",
+   "status": "ok",
+   "started": 1796162597.0196817,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 161785
+  },
+  {
+   "agent": "Checker",
+   "action": "checked 2 takeaways via gemini-3.5-flash-lite",
+   "status": "ok",
+   "started": 1796162598.1772673,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 162943
+  },
+  {
+   "agent": "Reporter",
+   "action": "Assemble report and cache it",
+   "status": "ok",
+   "started": 1796162598.182378,
+   "ms": 0,
+   "detail": "25 findings",
+   "meta": {},
+   "t_offset_ms": 162948
+  }
+ ],
+ "elapsed_s": 162.9
+}

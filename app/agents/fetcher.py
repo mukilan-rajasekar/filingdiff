@@ -77,21 +77,36 @@ def resolve_ticker(ticker: str) -> tuple[str, str]:
     raise ValueError(f"Unknown ticker '{ticker}' (not in SEC company_tickers.json)")
 
 
-def latest_annual_filings(cik: str, n: int = 2) -> list[Filing]:
-    sub = json.loads(_cached(f"submissions_{cik}.json", f"https://data.sec.gov/submissions/CIK{cik}.json", 86400))
-    rec = sub["filings"]["recent"]
+ANNUAL_FORMS = ("10-K", "10-K405")  # original annual reports only: 10-K/A amendments and 20-F are excluded
+
+
+def _annual_from(rec: dict, cik: str) -> list[Filing]:
     out: list[Filing] = []
-    for i, form in enumerate(rec["form"]):
-        if form in ("10-K", "10-K405", "20-F") and rec["primaryDocument"][i]:
+    for i, form in enumerate(rec.get("form", [])):
+        if form in ANNUAL_FORMS and rec["primaryDocument"][i]:
             acc = rec["accessionNumber"][i]
             url = (f"https://www.sec.gov/Archives/edgar/data/{int(cik)}/"
                    f"{acc.replace('-', '')}/{rec['primaryDocument'][i]}")
             out.append(Filing(form, acc, rec["filingDate"][i], rec["reportDate"][i], rec["primaryDocument"][i], url))
-            if len(out) == n:
-                break
-    if len(out) < n:
-        raise ValueError("Fewer than two annual reports found on EDGAR for this company")
     return out
+
+
+def latest_annual_filings(cik: str, n: int = 2) -> list[Filing]:
+    sub = json.loads(_cached(f"submissions_{cik}.json", f"https://data.sec.gov/submissions/CIK{cik}.json", 86400))
+    out = _annual_from(sub["filings"]["recent"], cik)
+    # Frequent filers (banks issuing many prospectuses) push older 10-Ks out of the "recent" list;
+    # EDGAR pages them into extra submission files.
+    for page in sub["filings"].get("files", []):
+        if len(out) >= n:
+            break
+        name = page["name"]
+        rec = json.loads(_cached(name, f"https://data.sec.gov/submissions/{name}", 86400))
+        out += _annual_from(rec, cik)
+    out.sort(key=lambda f: f.filing_date, reverse=True)
+    if len(out) < n:
+        raise ValueError("Fewer than two original 10-K annual reports found on EDGAR for this company "
+                         "(foreign filers using Form 20-F are not supported yet)")
+    return out[:n]
 
 
 def download(f: Filing) -> Filing:

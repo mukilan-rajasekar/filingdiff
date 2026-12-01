@@ -1,27 +1,49 @@
-"""Orchestrator: runs the six agents in sequence, records an agent trace, publishes partial results
-and caches the final report per (ticker, filing pair)."""
+"""Orchestrator: runs the seven stages in sequence (five deterministic tools, two Gemini agents),
+records an agent trace, and caches complete reports per ticker together with the filing pair they
+cover. Incomplete runs (failed or unreviewed batches) are returned but never cached."""
 from __future__ import annotations
 
 import json
+import os
+import re
 import threading
 import time
 import uuid
 from dataclasses import asdict
 
 from . import config
-from .agents import analyst, differ, extractor, fetcher, verifier
+from .agents import analyst, checker, differ, extractor, fetcher, verifier
 from .trace import Trace
 
 JOBS: dict[str, dict] = {}
 _jobs_lock = threading.Lock()
 
 
+TICKER_RE = re.compile(r"[A-Z][A-Z0-9]{0,5}([.\-][A-Z0-9]{1,2})?")
+
+
+def valid_ticker(ticker: str) -> str:
+    t = (ticker or "").upper().strip()
+    if not TICKER_RE.fullmatch(t):
+        raise ValueError("Invalid ticker")
+    return t
+
+
 def _report_path(ticker: str):
-    return config.REPORT_DIR / f"{ticker.upper()}.json"
+    return config.REPORT_DIR / f"{valid_ticker(ticker)}.json"
+
+
+def _write_atomic(path, text: str) -> None:
+    tmp = path.with_suffix(f".{uuid.uuid4().hex[:6]}.tmp")
+    tmp.write_text(text, encoding="utf-8")
+    os.replace(tmp, path)
 
 
 def cached_report(ticker: str) -> dict | None:
-    p = _report_path(ticker)
+    try:
+        p = _report_path(ticker)
+    except ValueError:
+        return None
     if p.exists():
         return json.loads(p.read_text(encoding="utf-8"))
     return None
@@ -41,8 +63,9 @@ def list_cached() -> list[dict]:
 
 def run(ticker: str, job: dict) -> dict:
     tr: Trace = job["trace"]
-    ticker = ticker.upper().strip()
-    report: dict = {"ticker": ticker}
+    ticker = valid_ticker(ticker)
+    deadline = time.time() + config.RUN_DEADLINE_S
+    report: dict = {"ticker": ticker, "version": 2}
     job["partial"] = report
 
     with tr.step("Fetcher", "Resolve ticker to SEC CIK") as ev:
@@ -67,24 +90,35 @@ def run(ticker: str, job: dict) -> dict:
         sections = {"new": new_s, "old": old_s}
         ev.detail = (f"Risk Factors {len(old_s['risk_factors'])}->{len(new_s['risk_factors'])} paragraphs, "
                      f"MD&A {len(old_s['mdna'])}->{len(new_s['mdna'])} paragraphs")
-        if not new_s["risk_factors"] or not old_s["risk_factors"]:
+        missing = [name for key, name in (("risk_factors", "Risk Factors"), ("mdna", "MD&A"))
+                   if not new_s[key] or not old_s[key]]
+        if missing:
             ev.status = "warn"
-            ev.detail += " (Risk Factors section not found in one filing)"
+            ev.detail += " (SECTION_UNAVAILABLE: " + ", ".join(missing) + " not found in one filing; not compared)"
+        report["sections_unavailable"] = missing
 
-    all_changes: list[differ.Change] = []
     diff_stats = {}
-    with tr.step("Differ", "Align paragraphs year over year (fuzzy similarity matrix)") as ev:
-        for sec, cap in (("risk_factors", config.MAX_CANDIDATES_RISK), ("mdna", config.MAX_CANDIDATES_MDA)):
+    by_section: dict[str, list[differ.Change]] = {}
+    with tr.step("Differ", "Align paragraphs, find edits incl. small high-signal ones") as ev:
+        for sec in ("risk_factors", "mdna"):
             ch, st = differ.diff_section(sections["old"][sec], sections["new"][sec], sec)
-            diff_stats[sec] = st | {"candidates_sent": min(cap, len(ch))}
-            all_changes.extend(ch[:cap])
+            by_section[sec], diff_stats[sec] = ch, st
+        caps = {"risk_factors": config.MAX_CANDIDATES_RISK, "mdna": config.MAX_CANDIDATES_MDA}
+        all_changes = differ.select_candidates(by_section, caps)
+        sent = {c.id for c in all_changes}
+        for sec in by_section:
+            diff_stats[sec]["candidates_sent"] = sum(1 for c in by_section[sec] if c.id in sent)
         rf, md = diff_stats["risk_factors"], diff_stats["mdna"]
+        flagged = sum(1 for c in all_changes if c.flags)
         ev.detail = (f"Risk Factors: +{rf['added']} / -{rf['removed']} / ~{rf['modified']}; "
                      f"MD&A: +{md['added']} / -{md['removed']} / ~{md['modified']}; "
-                     f"top {len(all_changes)} sent to Analyst")
+                     f"top {len(all_changes)} sent to Analyst ({flagged} via high-signal triggers)")
     report["diff_stats"] = diff_stats
-    report["candidates"] = [{"id": c.id, "section": c.section, "kind": c.kind, "score": c.score,
+    report["candidates"] = [{"id": c.id, "section": c.section, "kind": c.kind, "score": c.score, "flags": c.flags,
                              "preview": (c.new or c.old)[:160]} for c in all_changes]
+    report["not_sent"] = [{"id": c.id, "section": c.section, "kind": c.kind, "score": c.score, "flags": c.flags,
+                           "preview": (c.new or c.old)[:200]}
+                          for sec in by_section for c in by_section[sec] if c.id not in sent][:80]
 
     with tr.step("Analyst", f"Classify {len(all_changes)} changes with Gemini (structured JSON)") as ev:
         log_lines: list[str] = []
@@ -94,12 +128,13 @@ def run(ticker: str, job: dict) -> dict:
             bad = any(w in msg for w in ("unavailable", "retry", "failed", "malformed"))
             tr.add("Analyst", msg, status="warn" if bad else "ok", ms=0)
 
-        raw, an_stats = analyst.analyze(company, all_changes, log)
+        raw, an_stats = analyst.analyze(company, all_changes, log, deadline=deadline)
         ev.detail = (f"{len(raw)} raw findings from {an_stats['batches']} batches; models: "
-                     + ", ".join(f"{m} x{n}" for m, n in an_stats["models"].items()))
-        if an_stats["failed_batches"]:
+                     + ", ".join(f"{m} x{n}" for m, n in an_stats["models"].items())
+                     + f"; {an_stats['input_tokens'] + an_stats['output_tokens']:,} tokens")
+        if an_stats["unreviewed"]:
             ev.status = "warn"
-            ev.detail += f"; {an_stats['failed_batches']} batch(es) failed, partial results kept"
+            ev.detail += f"; {an_stats['unreviewed']} candidate(s) unreviewed, shown in coverage"
     report["analyst_stats"] = an_stats
 
     with tr.step("Verifier", "Ground every claim in verbatim filing text") as ev:
@@ -108,15 +143,32 @@ def run(ticker: str, job: dict) -> dict:
         if v_stats["dropped_by_reason"]:
             ev.detail += " (" + ", ".join(f"{k}: {v}" for k, v in v_stats["dropped_by_reason"].items()) + ")"
     report["verifier_stats"] = v_stats
+
+    changes_by_id = {c.id: c for c in all_changes}
+    with tr.step("Checker", "Second Gemini pass: does the evidence support each takeaway?") as ev:
+        def clog(msg: str) -> None:
+            tr.add("Checker", msg, status="warn" if "failed" in msg else "ok", ms=0)
+        kept, c_stats = checker.check(company, kept, changes_by_id, clog)
+        ev.detail = (f"supported {c_stats['supported']}, partly {c_stats['partial']}, "
+                     f"unsupported {c_stats['unsupported']} (dropped)")
+        if c_stats["unchecked"]:
+            ev.status = "warn"
+            ev.detail += f", not checked {c_stats['unchecked']}"
+    report["checker_stats"] = c_stats
     report["findings"] = kept
+    report["complete"] = not an_stats["unreviewed"] and not c_stats["unchecked"]
+    report["tokens"] = {"input": an_stats["input_tokens"] + c_stats["input_tokens"],
+                        "output": an_stats["output_tokens"] + c_stats["output_tokens"],
+                        "llm_calls": an_stats["llm_calls"] + c_stats["llm_calls"]}
 
     with tr.step("Reporter", "Assemble report and cache it") as ev:
         report["generated_at"] = time.strftime("%Y-%m-%d %H:%M:%S UTC", time.gmtime())
         report["trace"] = tr.to_list()
         report["elapsed_s"] = round(time.time() - tr.t0, 1)
-        ev.detail = f"{len(kept)} verified findings"
+        ev.detail = f"{len(kept)} findings" + ("" if report["complete"] else " (incomplete run: not cached)")
     report["trace"] = tr.to_list()
-    _report_path(ticker).write_text(json.dumps(report, indent=1), encoding="utf-8")
+    if report["complete"]:
+        _write_atomic(_report_path(ticker), json.dumps(report, indent=1))
     return report
 
 

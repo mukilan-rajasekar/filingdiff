@@ -1,0 +1,2509 @@
+{
+ "ticker": "PFE",
+ "version": 2,
+ "company": "PFIZER INC",
+ "cik": "0000078003",
+ "filings": {
+  "new": {
+   "form": "10-K",
+   "accession": "0000078003-26-000026",
+   "filing_date": "2026-02-26",
+   "report_date": "2025-12-31",
+   "primary_doc": "pfe-20251231.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000026/pfe-20251231.htm"
+  },
+  "old": {
+   "form": "10-K",
+   "accession": "0000078003-25-000054",
+   "filing_date": "2025-02-27",
+   "report_date": "2024-12-31",
+   "primary_doc": "pfe-20241231.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800325000054/pfe-20241231.htm"
+  }
+ },
+ "sections_unavailable": [
+  "MD&A"
+ ],
+ "diff_stats": {
+  "risk_factors": {
+   "old_paragraphs": 87,
+   "new_paragraphs": 93,
+   "unchanged": 46,
+   "modified": 37,
+   "added": 10,
+   "removed": 4,
+   "flagged_small_edits": 0,
+   "section_found": true,
+   "candidates_sent": 42
+  },
+  "mdna": {
+   "old_paragraphs": 0,
+   "new_paragraphs": 0,
+   "unchanged": 0,
+   "modified": 0,
+   "added": 0,
+   "removed": 0,
+   "flagged_small_edits": 0,
+   "section_found": false,
+   "candidates_sent": 0
+  }
+ },
+ "candidates": [
+  {
+   "id": "ri24",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 312.0,
+   "flags": [
+    "numeric_guidance"
+   ],
+   "preview": "The U.S. healthcare industry is highly regulated and subject to frequent and substantial changes. Major U.S. healthcare reform occurred with the passage of the "
+  },
+  {
+   "id": "ri13",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 256.0,
+   "flags": [
+    "numeric_guidance"
+   ],
+   "preview": "We continue to monitor the global trade environment and potential trade conflicts, sanctions and impediments that could impact our business. If trade restrictio"
+  },
+  {
+   "id": "ri22",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 248.0,
+   "flags": [],
+   "preview": "We encounter similar regulatory and legislative issues in most other countries in which we operate. In certain markets, such as in EU member states, the U.K., J"
+  },
+  {
+   "id": "ri47",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 248.0,
+   "flags": [],
+   "preview": "Our future results could be adversely affected by changes in laws, regulations or policies, or their interpretation, including, among others, new or changes in "
+  },
+  {
+   "id": "ri37",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 220.0,
+   "flags": [],
+   "preview": "AI, including machine learning and generative AI, is increasingly being used in the biopharmaceutical and global healthcare industries. We have begun deploying "
+  },
+  {
+   "id": "ri48",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 198.4,
+   "flags": [],
+   "preview": "We encounter similar regulatory and legislative issues in most other countries in which we operate. In certain markets, such as in EU member states, the U.K., J"
+  },
+  {
+   "id": "ri18",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 192.0,
+   "flags": [],
+   "preview": "In the U.S., pharmaceutical product pricing is subject to government and public scrutiny and calls for reform, and, as a result, many of our products are subjec"
+  },
+  {
+   "id": "ri19",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 192.0,
+   "flags": [],
+   "preview": "Additionally, the drug pricing provisions of the IRA are being implemented over the next several years. The IRA directs HHS to set the prices of certain high-ex"
+  },
+  {
+   "id": "ri41",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 179.4,
+   "flags": [
+    "numeric_guidance"
+   ],
+   "preview": "We face risks and uncertainties related to our COVID-19 products, including Comirnaty and Paxlovid or any potential future COVID-19 vaccines, treatments or comb"
+  },
+  {
+   "id": "ri20",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 164.0,
+   "flags": [],
+   "preview": "Medicare Part B or Medicare Part D were selected on January 27, 2026, for the Maximum Fair Price to be set and effective on January 1, 2028. Xeljanz was include"
+  },
+  {
+   "id": "ri23",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 164.0,
+   "flags": [],
+   "preview": "In addition, the European Regulation on Health Technology Assessment (EU HTA-R) took effect in January 2025, introducing a single EU-level submission file for j"
+  },
+  {
+   "id": "ri15",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 157.8,
+   "flags": [],
+   "preview": "Regulatory agencies periodically inspect our manufacturing facilities, as well as third-party facilities that we rely on, to evaluate compliance with cGMP or ot"
+  },
+  {
+   "id": "ri17",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 145.5,
+   "flags": [],
+   "preview": "Our future results could be adversely affected by new or changes in U.S. and international governmental regulations that mandate price controls, use internation"
+  },
+  {
+   "id": "ri9",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 136.0,
+   "flags": [],
+   "preview": "We recorded revenues of more than $1 billion for each of 12 products that collectively accounted for 65% of Total revenues in 2025. For example, Eliquis account"
+  },
+  {
+   "id": "ri32",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 131.0,
+   "flags": [
+    "signal"
+   ],
+   "preview": "We and certain of our subsidiaries are also subject to numerous contingencies arising in the ordinary course of business relating to legal claims and proceeding"
+  },
+  {
+   "id": "ri51",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 108.8,
+   "flags": [],
+   "preview": "AI is increasingly being used in the biopharmaceutical and global healthcare industries. As with many developing technologies, AI presents risks and challenges."
+  },
+  {
+   "id": "ri38",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 100.4,
+   "flags": [],
+   "preview": "We have established financial and strategic goals, which we plan to achieve, in part, by not only advancing our own product pipelines and maximizing the value o"
+  },
+  {
+   "id": "ri50",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 89.8,
+   "flags": [],
+   "preview": "In connection with the resolution of a U.S. government investigation concerning independent copay assistance organizations that provide financial assistance to "
+  },
+  {
+   "id": "ri2",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 86.4,
+   "flags": [],
+   "preview": "Private payors, such as health plans, and other managed care entities, such as PBMs, continue to take action to manage the utilization and costs of drugs in the"
+  },
+  {
+   "id": "ri43",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 81.0,
+   "flags": [],
+   "preview": "Certain governmental authorities, non-governmental organizations, customers, investors, employees, and other stakeholders have differing views on matters percei"
+  },
+  {
+   "id": "ri3",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 77.0,
+   "flags": [],
+   "preview": "Some payers are directing beneficiaries to third-party patient assistance programs, rather than covering certain treatments. In other instances, insurers disall"
+  },
+  {
+   "id": "ri7",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 64.8,
+   "flags": [],
+   "preview": "Several manufacturers, including Pfizer, have signed voluntary agreements with the Trump Administration designed to ensure U.S. patients pay lower prices for th"
+  },
+  {
+   "id": "ri49",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 64.0,
+   "flags": [],
+   "preview": "The terms of our EUA for Comirnaty require that we conduct post-observational studies to evaluate the association between the Pfizer-BioNTech COVID-19 Vaccine ("
+  },
+  {
+   "id": "ri42",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 62.1,
+   "flags": [],
+   "preview": "Pfizer is subject to transitional and physical risks related to climate change. Transitional risks include, for example, a disorderly global transition away fro"
+  },
+  {
+   "id": "ri34",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 52.0,
+   "flags": [],
+   "preview": "Third parties may claim that our products infringe one or more patents owned or controlled by them. Claims of intellectual property infringement can be costly a"
+  },
+  {
+   "id": "ri30",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 50.0,
+   "flags": [],
+   "preview": "As a condition to granting marketing authorization or approval of a product, the FDA may require, or the sponsor may voluntarily agree to undertake, post-market"
+  },
+  {
+   "id": "ri29",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 48.0,
+   "flags": [],
+   "preview": "We may not be able to receive or maintain favorable recommendations by technical or advisory committees, such as the ACIP or an FDA Advisory Committee, which ma"
+  },
+  {
+   "id": "ri36",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 43.2,
+   "flags": [],
+   "preview": "Significant disruptions of IT systems or breaches of information security could adversely affect our business. We extensively rely upon sophisticated IT systems"
+  },
+  {
+   "id": "ri8",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 41.9,
+   "flags": [],
+   "preview": "In addition, competition from manufacturers of generic drugs, including from generic versions of competitors' branded products that lose their market exclusivit"
+  },
+  {
+   "id": "ri27",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 38.0,
+   "flags": [],
+   "preview": "\u2022We may experience increasing inconsistencies and unexpected changes in the evaluations and determinations made by the FDA during the process of applying for ma"
+  },
+  {
+   "id": "ri25",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 37.8,
+   "flags": [],
+   "preview": "We expect additional drug cost containment efforts at both the federal and state levels, as evidenced by the MFN Initiatives and the December 2025 issue by HHS "
+  },
+  {
+   "id": "ri5",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 36.5,
+   "flags": [],
+   "preview": "Competitive product launches have and may erode future sales of our products, including our existing products and those currently under development, or result i"
+  },
+  {
+   "id": "ri26",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 35.1,
+   "flags": [],
+   "preview": "\u2022Regulatory decisions or feedback could impact the future development of our product candidates, including our vaccine candidates such as our next generation pn"
+  },
+  {
+   "id": "ri33",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 35.0,
+   "flags": [],
+   "preview": "Further, legal or regulatory action by various stakeholders or governments could potentially result in us not seeking intellectual property protection for or ag"
+  },
+  {
+   "id": "ri16",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 26.0,
+   "flags": [],
+   "preview": "Our reputation, in-line and pipeline portfolios render our medicines and vaccines prime targets for counterfeiters. Counterfeits pose a significant risk to pati"
+  },
+  {
+   "id": "ri11",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 25.0,
+   "flags": [],
+   "preview": "Additionally, our product candidates can fail at any stage of the R&D process, and may not receive regulatory approval even after many years of R&D. We may fail"
+  },
+  {
+   "id": "ri28",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 18.9,
+   "flags": [],
+   "preview": "Regulatory approvals of our products depend on a myriad of factors, including regulatory determinations as to the product's safety and efficacy. In the context "
+  },
+  {
+   "id": "ri4",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 18.0,
+   "flags": [],
+   "preview": "Third-party payors also use additional measures such as new-to-market blocks, exclusion lists, carve-outs or indication-based pricing and value-based pricing/co"
+  },
+  {
+   "id": "ri6",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 13.0,
+   "flags": [],
+   "preview": "Some of our competitors may have competitive, technical or other advantages over us for the development of technologies and processes or greater experience in p"
+  },
+  {
+   "id": "ri44",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 13.0,
+   "flags": [],
+   "preview": "Our pension and postretirement plans are subject to volatility from changes in the fair value of equity investments and other investment risk in the assets fund"
+  },
+  {
+   "id": "ri1",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 8.0,
+   "flags": [],
+   "preview": "This section describes the material risks to our business, which should be considered carefully in addition to the other information in this report and our othe"
+  },
+  {
+   "id": "ri12",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 8.0,
+   "flags": [],
+   "preview": "We operate on a global scale and could be affected by currency and interest rate fluctuations; global trade tensions; capital and exchange controls; local and g"
+  }
+ ],
+ "not_sent": [
+  {
+   "id": "ri46",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 8.0,
+   "flags": [],
+   "preview": "Our consolidated balance sheet contains significant amounts of intangible assets, including IPR&D and goodwill. For IPR&D assets, the risk of failure is significant, and there can be no certainty that"
+  },
+  {
+   "id": "ri10",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 7.0,
+   "flags": [],
+   "preview": "The discovery and development of new products, as well as the development of additional uses for existing products, are necessary for the continued strength of our business. Our product lines must be "
+  },
+  {
+   "id": "ri40",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 7.0,
+   "flags": [],
+   "preview": "Where we invest in or otherwise obtain debt or equity securities of third parties in connection with business development transactions, we may be unable to direct or influence the management, operatio"
+  },
+  {
+   "id": "ri45",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 6.8,
+   "flags": [],
+   "preview": "Growth in costs and expenses, changes in product and geographic mix and the impact of acquisitions, divestitures, restructurings, internal reorganizations, product withdrawals, recalls and other unusu"
+  },
+  {
+   "id": "ri14",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 6.0,
+   "flags": [],
+   "preview": "We operate in many countries and transact in many different currencies. Changes in the value of those currencies relative to the U.S. dollar, or high inflation or deflation in those countries, can imp"
+  },
+  {
+   "id": "ri39",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 6.0,
+   "flags": [],
+   "preview": "The success of our business development transactions depends on our ability to realize the anticipated benefits of these transactions and is subject to numerous risks and uncertainties, many of which "
+  },
+  {
+   "id": "ri35",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 5.4,
+   "flags": [],
+   "preview": "INFORMATION TECHNOLOGY AND CYBERSECURITY"
+  },
+  {
+   "id": "ri21",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 5.0,
+   "flags": [],
+   "preview": "Payors may give preference to generic drugs and biosimilars more aggressively to generate savings and attempt to stimulate additional price competition. In addition, we expect that consolidation and i"
+  },
+  {
+   "id": "ri31",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 4.0,
+   "flags": [],
+   "preview": "We are and may be involved in various legal proceedings, including patent litigation, product liability and other product-related litigation, including personal injury, consumer fraud, off-label promo"
+  }
+ ],
+ "analyst_stats": {
+  "batches": 7,
+  "failed_batches": 0,
+  "models": {
+   "gemini-3.5-flash-lite": 7
+  },
+  "retried_missing": 0,
+  "unreviewed": 0,
+  "unreviewed_ids": [],
+  "input_tokens": 29490,
+  "output_tokens": 6511,
+  "llm_calls": 7
+ },
+ "verifier_stats": {
+  "checked": 42,
+  "kept": 25,
+  "dropped": 17,
+  "dropped_by_reason": {
+   "immaterial (analyst)": 14,
+   "quote not found verbatim (hallucination guard)": 3
+  },
+  "side_corrected": 0,
+  "dropped_items": [
+   {
+    "change_id": "ri20",
+    "headline": "Xeljanz Selected for Medicare Maximum Fair Price Under IRA",
+    "category": "NEW_RISK",
+    "reason": "quote not found verbatim (hallucination guard)",
+    "quote": "Medicare Part B or Medicare Part D were selected on January 27, 2026, for the Maximum Fair Price to be set and effective on January 1, 2028. Xeljanz was included in the list of the 15 drugs selected."
+   },
+   {
+    "change_id": "ri27",
+    "headline": "New risk added regarding FDA review inconsistencies and personnel changes",
+    "category": "NEW_RISK",
+    "reason": "quote not found verbatim (hallucination guard)",
+    "quote": "We may experience increasing inconsistencies and unexpected changes in the evaluations and determinations made by the FDA during the process of applying for marketing approvals of our products due to reductions in workforce, personnel movements, and policy changes."
+   },
+   {
+    "change_id": "ri26",
+    "headline": "Regulatory feedback risk on next-gen pneumococcal vaccine",
+    "category": "NEW_RISK",
+    "reason": "quote not found verbatim (hallucination guard)",
+    "quote": "Regulatory decisions or feedback could impact the future development of our product candidates, including our vaccine candidates such as our next generation pneumococcal conjugate vaccine candidate."
+   }
+  ]
+ },
+ "checker_stats": {
+  "checked": 25,
+  "supported": 25,
+  "partial": 0,
+  "unsupported": 0,
+  "unchecked": 0,
+  "category_flags": 0,
+  "input_tokens": 13826,
+  "output_tokens": 1557,
+  "llm_calls": 4,
+  "dropped_items": []
+ },
+ "findings": [
+  {
+   "change_id": "ri24",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 4,
+   "impact": "REVENUE",
+   "headline": "OBBBA legislation and CDC vaccine recommendations pose new U.S. risks",
+   "takeaway": "Pfizer added disclosures regarding the passage of the OBBBA budget reconciliation bill, expected to reduce federal healthcare spending and increase the uninsured population, alongside risks from the CDC reducing routine childhood immunizations.",
+   "evidence_quote": "Major U.S. healthcare reform occurred with the passage of the OBBBA on July 4, 2025, a budget reconciliation bill that includes significant funding cuts to Medicaid, the Health Insurance Marketplaces, and the Medicare Physician Fee Schedule.",
+   "evidence_side": "new",
+   "old_quote": "Any significant additional efforts at the U.S. federal or state levels to reform the healthcare system by changing the way healthcare is provided or funded could have a material impact on us.",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [
+    "numeric_guidance"
+   ],
+   "old": "The U.S. healthcare industry is highly regulated and subject to frequent and substantial changes. Any significant additional efforts at the U.S. federal or state levels to reform the healthcare system by changing the way healthcare is provided or funded could have a material impact on us. For additional information on U.S. healthcare regulation, see the Item 1. Business--Government Regulation and Price Constraints section. Other U.S. federal or state legislative or regulatory action and/or policy efforts could adversely affect our business, including, among others, general budget control actions, changes in patent laws, the importation of prescription drugs to the U.S. at prices that are regulated by foreign governments, revisions to reimbursement of biopharmaceuticals under government programs that could reference international prices or require new discounts, limitations on interactions with healthcare professionals and other industry stakeholders, restrictions on pharmaceutical advertising, or the use of comparative effectiveness methodologies that could be implemented in a manner that focuses primarily on cost differences and minimizes the therapeutic differences among pharmaceutical products and restricts access to innovative medicines. In addition, we may face increased risks to, among other things, our business, revenue, earnings, reputation or financial guidance, as a result of potential changes to vaccine or other healthcare policy in the U.S.",
+   "new": "The U.S. healthcare industry is highly regulated and subject to frequent and substantial changes. Major U.S. healthcare reform occurred with the passage of the OBBBA on July 4, 2025, a budget reconciliation bill that includes significant funding cuts to Medicaid, the Health Insurance Marketplaces, and the Medicare Physician Fee Schedule. The Congressional Budget Office (CBO) estimates the OBBBA will reduce federal healthcare spending and lead to a 10 million increase in the U.S. uninsured population, all of which could lead to increased pricing controls and lower demand for our products. Any additional efforts at the U.S. federal or state levels to reform the healthcare system by changing the way healthcare is provided or funded could have a material impact on us. For additional information on U.S. healthcare regulation, see the Item 1. Business--Government Regulation and Price Constraints section. Other U.S. federal or state legislative or regulatory action and/or policy efforts could adversely affect our business, including, among others, general budget control actions, changes in patent laws, the importation of prescription drugs to the U.S. at prices that are regulated by foreign governments, revisions to reimbursement of biopharmaceuticals under government programs that could reference international prices or require new discounts, including through a CMMI demonstration, the FDA's recently adopted policy of disclosing Complete Response Letters for unapproved drug candidates and the attendant risk of disclosure of trade secrets or confidential commercial information, limitations on interactions with healthcare professionals and other industry stakeholders, restrictions on pharmaceutical advertising, or the use of comparative effectiveness methodologies that could be implemented in a manner that focuses primarily on cost differences and minimizes the therapeutic differences among pharmaceutical products and restricts access to innovative medicines. In addition, we may face increased risks to, among other things, our business, revenue, earnings, reputation or financial guidance, as a result of recent or potential changes to vaccine or other healthcare policy in the U.S. Further, the evolving vaccine landscape is becoming more challenging and increases risks to Pfizer. Among other things, risks include changing regulatory requirements, including for potential development or approval of our vaccine candidates, government investigations, changes in legislation, policy, liability landscape or other administrative actions, changes, delays or failure to receive recommendations, reimbursement, regulatory approvals and coverage for our vaccines, restrictions on pharmaceutical advertising and changes to government agencies and advisory boards. For example, in January 2026, the CDC unilaterally reduced the number of immunizations routinely recommended for all children in the U.S.",
+   "diff_ops": [
+    [
+     "=",
+     "The U.S. healthcare industry is highly regulated and subject to frequent and substantial changes."
+    ],
+    [
+     "+",
+     "Major U.S. healthcare reform occurred with the passage of the OBBBA on July 4, 2025, a budget reconciliation bill that includes significant funding cuts to Medicaid, the Health Insurance Marketplaces, and the Medicare Physician Fee Schedule. The Congressional Budget Office (CBO) estimates the OBBBA will reduce federal healthcare spending and lead to a 10 million increase in the U.S. uninsured population, all of which could lead to increased pricing controls and lower demand for our products."
+    ],
+    [
+     "=",
+     "Any"
+    ],
+    [
+     "-",
+     "significant"
+    ],
+    [
+     "=",
+     "additional efforts at the U.S. federal or state levels to reform the healthcare system by changing the way healthcare is provided or funded could have a material impact on us. For additional information on U.S. healthcare regulation, see the Item 1. Business--Government Regulation and Price Constraints section. Other U.S. federal or state legislative or regulatory action and/or policy efforts could adversely affect our business, including, among others, general budget control actions, changes in patent laws, the importation of prescription drugs to the U.S. at prices that are regulated by foreign governments, revisions to reimbursement of biopharmaceuticals under government programs that could reference international prices or require new discounts,"
+    ],
+    [
+     "+",
+     "including through a CMMI demonstration, the FDA's recently adopted policy of disclosing Complete Response Letters for unapproved drug candidates and the attendant risk of disclosure of trade secrets or confidential commercial information,"
+    ],
+    [
+     "=",
+     "limitations on interactions with healthcare professionals and other industry stakeholders, restrictions on pharmaceutical advertising, or the use of comparative effectiveness methodologies that could be implemented in a manner that focuses primarily on cost differences and minimizes the therapeutic differences among pharmaceutical products and restricts access to innovative medicines. In addition, we may face increased risks to, among other things, our business, revenue, earnings, reputation or financial guidance, as a result of"
+    ],
+    [
+     "+",
+     "recent or"
+    ],
+    [
+     "=",
+     "potential changes to vaccine or other healthcare policy in the U.S."
+    ],
+    [
+     "+",
+     "Further, the evolving vaccine landscape is becoming more challenging and increases risks to Pfizer. Among other things, risks include changing regulatory requirements, including for potential development or approval of our vaccine candidates, government investigations, changes in legislation, policy, liability landscape or other administrative actions, changes, delays or failure to receive recommendations, reimbursement, regulatory approvals and coverage for our vaccines, restrictions on pharmaceutical advertising and changes to government agencies and advisory boards. For example, in January 2026, the CDC unilaterally reduced the number of immunizations routinely recommended for all children in the U.S."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Excerpts show new OBBBA and CDC immunization disclosures matching headline and takeaway.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri18",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 4,
+   "impact": "REVENUE",
+   "headline": "Pfizer Discloses Risks from Trump Administration MFN Drug Pricing Agreement",
+   "takeaway": "Pfizer disclosed new risks regarding the Most Favored Nation drug pricing agreement with the Trump Administration and participation in TrumpRx.gov, which could adversely affect revenues.",
+   "evidence_quote": "For example, in May and July 2025, the Trump Administration issued the MFN Initiatives and, in September 2025, we announced an agreement with the Trump Administration in which we voluntarily agreed to implement measures designed to make certain drug prices for U.S. patients more comparable to those in other developed countries",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "In the U.S., pharmaceutical product pricing is subject to government and public scrutiny and calls for reform, and, as a result, many of our products are subject to increasing pricing pressures. We expect to see continued focus by the U.S. government on regulating pricing and access to medicine. For example, in May and July 2025, the Trump Administration issued the MFN Initiatives and, in September 2025, we announced an agreement with the Trump Administration in which we voluntarily agreed to implement measures designed to make certain drug prices for U.S. patients more comparable to those in other developed countries (the MFN Agreement). We are also participating in the TrumpRx.gov platform, which allows U.S. patients to purchase certain medicines at significant discounts to current retail prices. These discounts may adversely affect revenue generated from participating drugs. Further, we face risks and uncertainties associated with the MFN Agreement, including the possibility of, among other things, unfavorable impacts to pricing and access. The MFN Agreement and broader U.S. policy efforts to implement measures designed to make certain drug prices for U.S. patients more comparable to those in other developed countries is subject to risks and uncertainties and could, among other things, negatively impact our pricing strategies, product demand or access, or competitive positioning across global markets, and may adversely affect revenues in certain markets.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "New paragraph details Trump Administration MFN Agreement and TrumpRx.gov participation.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri19",
+   "material": true,
+   "category": "ESCALATED",
+   "severity": 4,
+   "impact": "REVENUE",
+   "headline": "IRA Price Controls Expand to Include Additional Pfizer Drugs",
+   "takeaway": "Pfizer updated its IRA risk factor to reflect the inclusion of Ibrance and Xtandi in the January 2025 selection of 15 drugs for Maximum Fair Price price-setting.",
+   "evidence_quote": "In January 2025, CMS announced the selection of another 15 drugs from Medicare Part D for the Maximum Fair Price, with prices to be set and effective on January 1, 2027. Ibrance and Xtandi were included in the list of 15 drugs selected.",
+   "evidence_side": "new",
+   "old_quote": "On January 17, 2025, CMS announced the selection of another 15 drugs from Medicare Part D for the maximum fair price, with prices to be set and effective on January 1, 2027. Ibrance and Xtandi were included in the list of 15 drugs selected.",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
+   "old": "In the U.S., pharmaceutical product pricing is subject to government and public scrutiny and calls for reform, and many of our products are subject to increasing pricing pressures as a result. We expect to see continued focus by the U.S. government on regulating pricing and access to medicine. For example, the drug pricing provisions of the IRA are being implemented over the next several years. The IRA directs HHS to set the prices of certain high-expenditure, single-source drugs and biologics covered under Medicare. The IRA also imposes rebates under Medicare Part B and Medicare Part D which require manufacturers to pay rebates if price increases outpace inflation relative to a benchmark period, and replaces the Medicare Part D coverage gap discount program with a new discounting program. The drug pricing provisions of the IRA began to be implemented in 2022 and implementation efforts will continue in coming years. In August 2023, CMS published the first ten medicines subject to the MDPNP, which included Eliquis. In August 2024, the government released the new Medicare price for Eliquis, which will become effective January 1, 2026. On January 17, 2025, CMS announced the selection of another 15 drugs from Medicare Part D for the maximum fair price, with prices to be set and effective on January 1, 2027. Ibrance and Xtandi were included in the list of 15 drugs selected. Another 15 drugs from Medicare Part B or Medicare Part D will be selected by February 1, 2026, for the maximum price to be set and in effect by January 1, 2028. It is possible that more of our products could be selected in future years, which could, among other things, lead to lower revenues prior to expiry of intellectual property protections. Health plans may also require rebates in addition to the maximum fair price for preferred placement on a Medicare plan formulary. The MDPNP is currently subject to legal challenges and therefore, the outcome remains uncertain. We continue to evaluate the impact of the IRA on our business, operations and financial condition and results as the full effect of the IRA on our business and the pharmaceutical industry remains uncertain. For additional information, see the Item 1. Business-Government Regulation and Price Constraints section.",
+   "new": "Additionally, the drug pricing provisions of the IRA are being implemented over the next several years. The IRA directs HHS to set the prices of certain high-expenditure, single-source drugs and biologics covered under Medicare. The IRA also imposes rebates under Medicare Part B and Medicare Part D which require manufacturers to pay rebates if price increases outpace inflation relative to a benchmark period, and replaces the Medicare Part D coverage gap discount program with a new discounting program. The drug pricing provisions of the IRA began to be implemented in 2022 and implementation efforts will continue in the coming years. In August 2023, CMS published the first ten medicines subject to the MDPNP, which included Eliquis. In August 2024, the government released the new Medicare price for Eliquis, which became effective January 1, 2026. In January 2025, CMS announced the selection of another 15 drugs from Medicare Part D for the Maximum Fair Price, with prices to be set and effective on January 1, 2027. Ibrance and Xtandi were included in the list of 15 drugs selected. Another 15 drugs from",
+   "diff_ops": [
+    [
+     "-",
+     "In the U.S., pharmaceutical product pricing is subject to government and public scrutiny and calls for reform, and many of our products are subject to increasing pricing pressures as a result. We expect to see continued focus by the U.S. government on regulating pricing and access to medicine. For example,"
+    ],
+    [
+     "+",
+     "Additionally,"
+    ],
+    [
+     "=",
+     "the drug pricing provisions of the IRA are being implemented over the next several years. The IRA directs HHS to set the prices of certain high-expenditure, single-source drugs and biologics covered under Medicare. The IRA also imposes rebates under Medicare Part B and Medicare Part D which require manufacturers to pay rebates if price increases outpace inflation relative to a benchmark period, and replaces the Medicare Part D coverage gap discount program with a new discounting program. The drug pricing provisions of the IRA began to be implemented in 2022 and implementation efforts will continue in"
+    ],
+    [
+     "+",
+     "the"
+    ],
+    [
+     "=",
+     "coming years. In August 2023, CMS published the first ten medicines subject to the MDPNP, which included Eliquis. In August 2024, the government released the new Medicare price for Eliquis, which"
+    ],
+    [
+     "-",
+     "will become"
+    ],
+    [
+     "+",
+     "became"
+    ],
+    [
+     "=",
+     "effective January 1, 2026."
+    ],
+    [
+     "-",
+     "On"
+    ],
+    [
+     "+",
+     "In"
+    ],
+    [
+     "=",
+     "January"
+    ],
+    [
+     "-",
+     "17,"
+    ],
+    [
+     "=",
+     "2025, CMS announced the selection of another 15 drugs from Medicare Part D for the"
+    ],
+    [
+     "-",
+     "maximum fair price,"
+    ],
+    [
+     "+",
+     "Maximum Fair Price,"
+    ],
+    [
+     "=",
+     "with prices to be set and effective on January 1, 2027. Ibrance and Xtandi were included in the list of 15 drugs selected. Another 15 drugs from"
+    ],
+    [
+     "-",
+     "Medicare Part B or Medicare Part D will be selected by February 1, 2026, for the maximum price to be set and in effect by January 1, 2028. It is possible that more of our products could be selected in future years, which could, among other things, lead to lower revenues prior to expiry of intellectual property protections. Health plans may also require rebates in addition to the maximum fair price for preferred placement on a Medicare plan formulary. The MDPNP is currently subject to legal challenges and therefore, the outcome remains uncertain. We continue to evaluate the impact of the IRA on our business, operations and financial condition and results as the full effect of the IRA on our business and the pharmaceutical industry remains uncertain. For additional information, see the Item 1. Business-Government Regulation and Price Constraints section."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Text explicitly added Ibrance and Xtandi to the list of 15 drugs selected.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri17",
+   "material": true,
+   "category": "ESCALATED",
+   "severity": 4,
+   "impact": "REVENUE",
+   "headline": "Pfizer adds reference pricing and CMMI pilot risks",
+   "takeaway": "The company expanded its regulatory price control risk disclosure to explicitly incorporate international reference pricing, MFN, and CMMI payment pilots.",
+   "evidence_quote": "Our future results could be adversely affected by new or changes in U.S. and international governmental regulations that mandate price controls, use international reference pricing, including MFN, increase required rebates, establish mandatory CMMI pilots",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
+   "old": "Our future results could be adversely affected by changes in U.S. and international governmental regulations that mandate price controls, create coverage criteria, or limit patient access to our products. In addition to the expansion of price controls in the U.S. in the IRA, the adoption of more restrictive coverage policies and price controls in new and existing jurisdictions, or the failure to obtain or maintain coverage and pricing could also adversely impact revenue. We expect pricing pressures and other cost containment measures for drugs and vaccines will continue.",
+   "new": "Our future results could be adversely affected by new or changes in U.S. and international governmental regulations that mandate price controls, use international reference pricing, including MFN, increase required rebates, establish mandatory CMMI pilots (which are models designed to test certain payment and delivery systems to determine whether they result in cost savings), create coverage criteria, or limit patient access to our products. For instance, government cuts to Affordable Care Act (ACA) subsidies and state Medicaid funding could have a material impact on the pricing and demand for our products. In addition to the expansion of price controls in the U.S. in the IRA, or through a CMMI demonstration program affecting Medicare or Medicaid, the adoption of more restrictive coverage policies and price controls in new and existing jurisdictions, or the failure to obtain or maintain coverage and pricing could also adversely impact revenue. We expect pricing pressures and other cost containment measures for drugs and vaccines will continue.",
+   "diff_ops": [
+    [
+     "=",
+     "Our future results could be adversely affected by"
+    ],
+    [
+     "+",
+     "new or"
+    ],
+    [
+     "=",
+     "changes in U.S. and international governmental regulations that mandate price controls,"
+    ],
+    [
+     "+",
+     "use international reference pricing, including MFN, increase required rebates, establish mandatory CMMI pilots (which are models designed to test certain payment and delivery systems to determine whether they result in cost savings),"
+    ],
+    [
+     "=",
+     "create coverage criteria, or limit patient access to"
+    ],
+    [
+     "+",
+     "our products. For instance, government cuts to Affordable Care Act (ACA) subsidies and state Medicaid funding could have a material impact on the pricing and demand for"
+    ],
+    [
+     "=",
+     "our products. In addition to the expansion of price controls in the U.S. in the IRA,"
+    ],
+    [
+     "+",
+     "or through a CMMI demonstration program affecting Medicare or Medicaid,"
+    ],
+    [
+     "=",
+     "the adoption of more restrictive coverage policies and price controls in new and existing jurisdictions, or the failure to obtain or maintain coverage and pricing could also adversely impact revenue. We expect pricing pressures and other cost containment measures for drugs and vaccines will continue."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Excerpts confirm addition of international reference pricing, MFN, and CMMI pilots.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri7",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 4,
+   "impact": "REVENUE",
+   "headline": "New risk added on voluntary pricing agreements with the administration",
+   "takeaway": "Pfizer disclosed a new risk concerning voluntary agreements to ensure lower drug prices and their potential impact on competitiveness.",
+   "evidence_quote": "Several manufacturers, including Pfizer, have signed voluntary agreements with the Trump Administration designed to ensure U.S. patients pay lower prices for their prescription medicines.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "Several manufacturers, including Pfizer, have signed voluntary agreements with the Trump Administration designed to ensure U.S. patients pay lower prices for their prescription medicines. This may impact the competitive environment, including pricing dynamics for any of our current or potential future products, as well as contracting with payers.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "New paragraph details voluntary agreements with the administration for lower prices.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri29",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 4,
+   "impact": "REVENUE",
+   "headline": "New risk from CDC immunization schedule changes and insurance coverage",
+   "takeaway": "Pfizer added risks regarding unexpected administrative decisions, noting the CDC's January 2026 reduction in routinely recommended childhood immunizations.",
+   "evidence_quote": "In addition, administrative decisions relating to our products or product candidates may not follow the expected process. For example, as discussed above, in January 2026 the CDC unilaterally reduced the number of immunizations routinely recommended for all children in the U.S.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
+   "old": "We may not be able to receive or maintain favorable recommendations by technical or advisory committees, such as the ACIP or an FDA Advisory Committee, which may impact the availability or commercial potential of our products and product candidates. Further, claims and concerns that may arise regarding the safety and/or efficacy of in-line products and product candidates can negatively impact current or future product sales, as applicable, and potentially lead to regulator-directed risk evaluations and assessments, asset impairments, and/or consumer fraud, product liability and other litigation and claims, as well as product recalls or withdrawals, including our voluntary withdrawal of all lots of Oxbrtya in all markets where it is approved, and any regulatory or other impact on Oxbryta or other sickle cell disease assets. Regulatory requirements may also result in a more challenging, expensive and lengthy regulatory approval process than anticipated due to requests for, among other things, additional or more extensive clinical trials prior to granting approval, or increased post-approval requirements. For these and other reasons discussed in this Risk Factors section, we may not obtain the approvals we expect within the timeframe we anticipate, or at all.",
+   "new": "We may not be able to receive or maintain favorable recommendations by technical or advisory committees, such as the ACIP or an FDA Advisory Committee, which may impact the availability or commercial potential, or insurance coverage of our products and product candidates. In addition, administrative decisions relating to our products or product candidates may not follow the expected process. For example, as discussed above, in January 2026 the CDC unilaterally reduced the number of immunizations routinely recommended for all children in the U.S. Further, claims and concerns that may arise regarding the safety and/or efficacy of in-line products and product candidates can negatively impact current or future product sales, as applicable, and potentially lead to regulator-directed risk evaluations and assessments, asset impairments, and/or consumer fraud, product liability and other litigation and claims, as well as product recalls or withdrawals, including our voluntary withdrawal of all lots of Oxbryta in all markets where it is approved, and any regulatory or other impact on Oxbryta or other sickle cell disease assets. Regulatory requirements may also result in a more challenging, expensive and lengthy regulatory approval process than anticipated due to requests for, among other things, additional or more extensive clinical trials prior to granting approval, or increased post-approval requirements. For these and other reasons discussed in this Risk Factors section, we may not obtain the approvals we expect within the timeframe we anticipate, or at all.",
+   "diff_ops": [
+    [
+     "=",
+     "We may not be able to receive or maintain favorable recommendations by technical or advisory committees, such as the ACIP or an FDA Advisory Committee, which may impact the availability or commercial"
+    ],
+    [
+     "-",
+     "potential"
+    ],
+    [
+     "+",
+     "potential, or insurance coverage"
+    ],
+    [
+     "=",
+     "of our products and product candidates."
+    ],
+    [
+     "+",
+     "In addition, administrative decisions relating to our products or product candidates may not follow the expected process. For example, as discussed above, in January 2026 the CDC unilaterally reduced the number of immunizations routinely recommended for all children in the U.S."
+    ],
+    [
+     "=",
+     "Further, claims and concerns that may arise regarding the safety and/or efficacy of in-line products and product candidates can negatively impact current or future product sales, as applicable, and potentially lead to regulator-directed risk evaluations and assessments, asset impairments, and/or consumer fraud, product liability and other litigation and claims, as well as product recalls or withdrawals, including our voluntary withdrawal of all lots of"
+    ],
+    [
+     "-",
+     "Oxbrtya"
+    ],
+    [
+     "+",
+     "Oxbryta"
+    ],
+    [
+     "=",
+     "in all markets where it is approved, and any regulatory or other impact on Oxbryta or other sickle cell disease assets. Regulatory requirements may also result in a more challenging, expensive and lengthy regulatory approval process than anticipated due to requests for, among other things, additional or more extensive clinical trials prior to granting approval, or increased post-approval requirements. For these and other reasons discussed in this Risk Factors section, we may not obtain the approvals we expect within the timeframe we anticipate, or at all."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Excerpts confirm added risks about CDC childhood immunization recommendations.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri8",
+   "material": true,
+   "category": "ESCALATED",
+   "severity": 4,
+   "impact": "REVENUE",
+   "headline": "Significant acceleration of revenue reduction from patent expirations expected",
+   "takeaway": "Pfizer escalated its warning regarding patent expiries, stating that the rate of revenue reduction is expected to significantly accelerate over the next few years.",
+   "evidence_quote": "We anticipate a significant reduction of revenue from patent-based or regulatory exclusivity expiries in 2026 through 2030 as several of our in-line products experience these expirations, with the rate of the reduction of revenues from patent-based or regulatory exclusivity expiries expected to significantly accelerate over the next few years.",
+   "evidence_side": "new",
+   "old_quote": "We anticipate a more significant impact of reduced revenues from patent-based or regulatory exclusivity expiries in 2026 through 2030 as several of our in-line products experience these expirations.",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
+   "old": "In addition, competition from manufacturers of generic drugs, including from generic versions of competitors' branded products that lose their market exclusivity, is a major challenge for our branded products. Certain of our products have experienced significant generic competition over the last few years. We anticipate a more significant impact of reduced revenues from patent-based or regulatory exclusivity expiries in 2026 through 2030 as several of our in-line products experience these expirations. See the Item 1. Business-Patents and Other Intellectual Property Rights section. In China, we expect to continue to face intense competition by certain generic manufacturers, which has resulted, and may result in the future, in price cuts and volume loss of some of our products.",
+   "new": "In addition, competition from manufacturers of generic drugs, including from generic versions of competitors' branded products that lose their market exclusivity, is a major challenge for our branded products. Certain of our products have experienced significant generic competition over the last few years. We anticipate a significant reduction of revenue from patent-based or regulatory exclusivity expiries in 2026 through 2030 as several of our in-line products experience these expirations, with the rate of the reduction of revenues from patent-based or regulatory exclusivity expiries expected to significantly accelerate over the next few years. See the Item 1. Business-Patents and Other Intellectual Property Rights section. In China, we expect to continue to face intense competition by certain generic manufacturers, which has resulted, and may result in the future, in price cuts and volume loss of some of our products.",
+   "diff_ops": [
+    [
+     "=",
+     "In addition, competition from manufacturers of generic drugs, including from generic versions of competitors' branded products that lose their market exclusivity, is a major challenge for our branded products. Certain of our products have experienced significant generic competition over the last few years. We anticipate a"
+    ],
+    [
+     "-",
+     "more"
+    ],
+    [
+     "=",
+     "significant"
+    ],
+    [
+     "-",
+     "impact"
+    ],
+    [
+     "+",
+     "reduction"
+    ],
+    [
+     "=",
+     "of"
+    ],
+    [
+     "-",
+     "reduced revenues"
+    ],
+    [
+     "+",
+     "revenue"
+    ],
+    [
+     "=",
+     "from patent-based or regulatory exclusivity expiries in 2026 through 2030 as several of our in-line products experience these"
+    ],
+    [
+     "-",
+     "expirations."
+    ],
+    [
+     "+",
+     "expirations, with the rate of the reduction of revenues from patent-based or regulatory exclusivity expiries expected to significantly accelerate over the next few years."
+    ],
+    [
+     "=",
+     "See the Item 1. Business-Patents and Other Intellectual Property Rights section. In China, we expect to continue to face intense competition by certain generic manufacturers, which has resulted, and may result in the future, in price cuts and volume loss of some of our products."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Added phrasing on the acceleration of revenue reductions from patent expiries.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri25",
+   "material": true,
+   "category": "ESCALATED",
+   "severity": 4,
+   "impact": "REVENUE",
+   "headline": "Pfizer highlights mandatory CMMI pilots and MFN initiatives",
+   "takeaway": "Pfizer added specific references to MFN initiatives and HHS proposed rules for mandatory CMMI pilots that could force price concessions.",
+   "evidence_quote": "We expect additional drug cost containment efforts at both the federal and state levels, as evidenced by the MFN Initiatives and the December 2025 issue by HHS of proposed rules for mandatory CMMI pilots which could require additional price concessions.",
+   "evidence_side": "new",
+   "old_quote": "We expect additional drug cost containment efforts at both the federal and state levels.",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
+   "old": "We expect additional drug cost containment efforts at both the federal and state levels. Further, commercial payors often follow Medicare coverage policy and payment limitations when setting their own payment rates. Any reduction in cost or other containment measures may similarly be adopted by commercial plans. Coverage policies and reimbursement rates for commercial plans may change at any time. Even if favorable coverage and reimbursement status is attained for one or more products, less favorable coverage policies and reimbursement rates may be implemented in the future.",
+   "new": "We expect additional drug cost containment efforts at both the federal and state levels, as evidenced by the MFN Initiatives and the December 2025 issue by HHS of proposed rules for mandatory CMMI pilots which could require additional price concessions. Further, commercial payors often follow Medicare coverage policy and payment limitations when setting their own payment rates. Any reduction in cost or other containment measures may similarly be adopted by commercial plans. Coverage policies and reimbursement rates for commercial plans may change at any time. Even if favorable coverage and reimbursement status is attained for one or more products, less favorable coverage policies and reimbursement rates may be implemented in the future.",
+   "diff_ops": [
+    [
+     "=",
+     "We expect additional drug cost containment efforts at both the federal and state"
+    ],
+    [
+     "-",
+     "levels."
+    ],
+    [
+     "+",
+     "levels, as evidenced by the MFN Initiatives and the December 2025 issue by HHS of proposed rules for mandatory CMMI pilots which could require additional price concessions."
+    ],
+    [
+     "=",
+     "Further, commercial payors often follow Medicare coverage policy and payment limitations when setting their own payment rates. Any reduction in cost or other containment measures may similarly be adopted by commercial plans. Coverage policies and reimbursement rates for commercial plans may change at any time. Even if favorable coverage and reimbursement status is attained for one or more products, less favorable coverage policies and reimbursement rates may be implemented in the future."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Added references to MFN initiatives and HHS proposed rules for mandatory CMMI pilots.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri4",
+   "material": true,
+   "category": "ESCALATED",
+   "severity": 4,
+   "impact": "REVENUE",
+   "headline": "Increased pricing pressure risks from PBMs and market dynamics",
+   "takeaway": "Pfizer highlighted greater pricing pressures from insurers, PBMs, and additional market factors alongside IRA pressures.",
+   "evidence_quote": "we may face greater pricing pressure from third-party payors, including insurers and PBMs, as they continue to drive more of their patients to use lower cost alternatives or seek even larger rebates to control costs or offset losses from the IRA and other market pressures.",
+   "evidence_side": "new",
+   "old_quote": "we may face greater pricing pressure from private third-party payors as they continue to drive more of their patients to use lower cost alternatives or seek even larger rebates to control costs or offset losses from the IRA.",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
+   "old": "Third-party payors also use additional measures such as new-to-market blocks, exclusion lists, indication-based pricing and value-based pricing/contracting to improve their cost containment efforts and cost efficiency. Such payors are also increasingly imposing utilization management tools requiring prior authorization for a branded product or requiring the patient to first fail on one or more other products before permitting access to a particular branded medicine. As the U.S. private third-party payor market consolidates further, and as the IRA prices become publicly available, we may face greater pricing pressure from private third-party payors as they continue to drive more of their patients to use lower cost alternatives or seek even larger rebates to control costs or offset losses from the IRA. For additional information on the IRA, see the Item 1. Business--Pricing Pressures and Managed Care Organizations and --Government Regulation and Price Constraints and Item 1A. Risk Factors--Pricing and Reimbursement sections.",
+   "new": "Third-party payors also use additional measures such as new-to-market blocks, exclusion lists, carve-outs or indication-based pricing and value-based pricing/contracting to improve their cost containment efforts and cost efficiency. Such payors are also increasingly imposing utilization management tools requiring prior authorization for a branded product or requiring the patient to first fail on one or more other products before permitting access to a particular branded medicine. As the U.S. third-party payor market consolidates further, and as the IRA prices become publicly available, we may face greater pricing pressure from third-party payors, including insurers and PBMs, as they continue to drive more of their patients to use lower cost alternatives or seek even larger rebates to control costs or offset losses from the IRA and other market pressures. For additional information on the IRA see the Item 1. Business--Pricing Pressures and Managed Care Organizations and --Government Regulation and Price Constraints and Item 1A. Risk Factors--Pricing and Reimbursement sections.",
+   "diff_ops": [
+    [
+     "=",
+     "Third-party payors also use additional measures such as new-to-market blocks, exclusion lists,"
+    ],
+    [
+     "+",
+     "carve-outs or"
+    ],
+    [
+     "=",
+     "indication-based pricing and value-based pricing/contracting to improve their cost containment efforts and cost efficiency. Such payors are also increasingly imposing utilization management tools requiring prior authorization for a branded product or requiring the patient to first fail on one or more other products before permitting access to a particular branded medicine. As the U.S."
+    ],
+    [
+     "-",
+     "private"
+    ],
+    [
+     "=",
+     "third-party payor market consolidates further, and as the IRA prices become publicly available, we may face greater pricing pressure from"
+    ],
+    [
+     "-",
+     "private"
+    ],
+    [
+     "=",
+     "third-party"
+    ],
+    [
+     "-",
+     "payors"
+    ],
+    [
+     "+",
+     "payors, including insurers and PBMs,"
+    ],
+    [
+     "=",
+     "as they continue to drive more of their patients to use lower cost alternatives or seek even larger rebates to control costs or offset losses from the"
+    ],
+    [
+     "-",
+     "IRA."
+    ],
+    [
+     "+",
+     "IRA and other market pressures."
+    ],
+    [
+     "=",
+     "For additional information on the"
+    ],
+    [
+     "-",
+     "IRA,"
+    ],
+    [
+     "+",
+     "IRA"
+    ],
+    [
+     "=",
+     "see the Item 1. Business--Pricing Pressures and Managed Care Organizations and --Government Regulation and Price Constraints and Item 1A. Risk Factors--Pricing and Reimbursement sections."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "The text explicitly adds 'carve-outs' and mentions 'other market pressures' regarding pricing and PBMs.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri13",
+   "material": true,
+   "category": "BUSINESS_UPDATE",
+   "severity": 3,
+   "impact": "CASH_FLOW_CAPEX",
+   "headline": "Voluntary trade agreement with U.S. administration provides tariff grace period",
+   "takeaway": "Pfizer disclosed entering a September 2025 voluntary agreement with the administration to receive a three-year Section 232 tariff grace period tied to U.S. manufacturing investments.",
+   "evidence_quote": "As discussed above, in September 2025, Pfizer entered into a voluntary agreement with the Trump Administration and will receive a three-year grace period during which time Pfizer products will not face Section 232 tariffs, provided we further invest in manufacturing in the U.S.",
+   "evidence_side": "new",
+   "old_quote": "In addition, issued or future executive orders or other new or changes in laws, regulations or policy regarding tariffs, could have a material adverse effect on our business, earnings and financial guidance.",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [
+    "numeric_guidance"
+   ],
+   "old": "We continue to monitor the global trade environment and potential trade conflicts, sanctions and impediments that could impact our business. If trade restrictions or tariffs reduce global economic activity, potential impacts could include declining sales; increased costs; volatility in foreign exchange rates; a decline in the value of our financial assets and pension plan investments; required increases of our pension funding obligations; increased government cost control efforts; delays or failures in the performance of customers, suppliers and other third parties on whom we may depend for the performance of our business; and the risk that our allowance for doubtful accounts may not be adequate. In addition, issued or future executive orders or other new or changes in laws, regulations or policy regarding tariffs, could have a material adverse effect on our business, earnings and financial guidance. The actual impact of the new tariffs on our business is subject to a number of factors including, but not limited to, restrictions on trade, the effective date and duration of such tariffs, countries included in the scope of tariffs, changes to amounts of tariffs, and potential retaliatory tariffs imposed by other countries.",
+   "new": "We continue to monitor the global trade environment and potential trade conflicts, sanctions and impediments that could impact our business. If trade restrictions or tariffs reduce global economic activity, potential impacts could include declining sales; increased costs; volatility in foreign exchange rates; a decline in the value of our financial assets and pension plan investments; required increases of our pension funding obligations; increased government cost control efforts; delays or failures in the performance of customers, suppliers and other third parties on whom we may depend for the performance of our business; and the risk that our allowance for doubtful accounts may not be adequate. In addition, issued or future executive orders, or other new or changes in laws, regulations or policy regarding tariffs or other trade or foreign policy, could have a material adverse effect on our business, earnings, cash flow, liquidity and financial guidance. As discussed above, in September 2025, Pfizer entered into a voluntary agreement with the Trump Administration and will receive a three-year grace period during which time Pfizer products will not face Section 232 tariffs, provided we further invest in manufacturing in the U.S. We face risks and uncertainties associated with the agreement and negotiating the binding final agreement, including the possibility of, among other things, unfavorable terms and increased costs related to tariffs and investment requirements and our ability to meet those investment requirements, as well as the possibility of tariffs that could be outside the scope of the agreement. The actual impact of any new tariffs on our business would be subject to a number of factors including, but not limited to, restrictions on trade, the effective date and duration of such tariffs, countries included in the scope of tariffs, changes to amounts of tariffs, and potential retaliatory tariffs or other retaliatory actions imposed by other countries.",
+   "diff_ops": [
+    [
+     "=",
+     "We continue to monitor the global trade environment and potential trade conflicts, sanctions and impediments that could impact our business. If trade restrictions or tariffs reduce global economic activity, potential impacts could include declining sales; increased costs; volatility in foreign exchange rates; a decline in the value of our financial assets and pension plan investments; required increases of our pension funding obligations; increased government cost control efforts; delays or failures in the performance of customers, suppliers and other third parties on whom we may depend for the performance of our business; and the risk that our allowance for doubtful accounts may not be adequate. In addition, issued or future executive"
+    ],
+    [
+     "-",
+     "orders"
+    ],
+    [
+     "+",
+     "orders,"
+    ],
+    [
+     "=",
+     "or other new or changes in laws, regulations or policy regarding"
+    ],
+    [
+     "-",
+     "tariffs,"
+    ],
+    [
+     "+",
+     "tariffs or other trade or foreign policy,"
+    ],
+    [
+     "=",
+     "could have a material adverse effect on our business,"
+    ],
+    [
+     "-",
+     "earnings"
+    ],
+    [
+     "+",
+     "earnings, cash flow, liquidity"
+    ],
+    [
+     "=",
+     "and financial guidance."
+    ],
+    [
+     "+",
+     "As discussed above, in September 2025, Pfizer entered into a voluntary agreement with the Trump Administration and will receive a three-year grace period during which time Pfizer products will not face Section 232 tariffs, provided we further invest in manufacturing in the U.S. We face risks and uncertainties associated with the agreement and negotiating the binding final agreement, including the possibility of, among other things, unfavorable terms and increased costs related to tariffs and investment requirements and our ability to meet those investment requirements, as well as the possibility of tariffs that could be outside the scope of the agreement."
+    ],
+    [
+     "=",
+     "The actual impact of"
+    ],
+    [
+     "-",
+     "the"
+    ],
+    [
+     "+",
+     "any"
+    ],
+    [
+     "=",
+     "new tariffs on our business"
+    ],
+    [
+     "-",
+     "is"
+    ],
+    [
+     "+",
+     "would be"
+    ],
+    [
+     "=",
+     "subject to a number of factors including, but not limited to, restrictions on trade, the effective date and duration of such tariffs, countries included in the scope of tariffs, changes to amounts of tariffs, and potential retaliatory tariffs"
+    ],
+    [
+     "+",
+     "or other retaliatory actions"
+    ],
+    [
+     "=",
+     "imposed by other countries."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "The excerpt confirms the new voluntary agreement and the associated three-year tariff grace period.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri22",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 3,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "EU Pharma Package reform agreement creates new regulatory risks",
+   "takeaway": "Pfizer added a new risk factor highlighting the December 2025 agreement on the EU Pharma Package, representing major pharmaceutical legislation reform in the EU.",
+   "evidence_quote": "Additionally, in the EU, the European Parliament and the European Council reached an agreement in December 2025 on the EU Pharma Package - the largest reform of the EU's Pharmaceutical Legislation in 20 years.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "We encounter similar regulatory and legislative issues in most other countries in which we operate. In certain markets, such as in EU member states, the U.K., Japan, China, Canada and Australia, governments have significant power as large single payors to regulate prices, access criteria, or impose other means of cost control, particularly as a result of global financing pressures. For example, the QCE and VBP tender process in China has resulted in significant price cuts for off-patent medicines. Additionally, in the EU, the European Parliament and the European Council reached an agreement in December 2025 on the EU Pharma Package - the largest reform of the EU's Pharmaceutical Legislation in 20 years. The reform still requires formal approval by both institutions and will enter into force upon publication in the EU's Official Journal, expected in 2026. Most provisions are expected to apply from 2028, following a two-year transition period. This landmark reform is expected to significantly influence the way innovative medicines are developed, authorized, monitored, and accessed across the EU.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "The excerpt introduces the EU Pharma Package as a new regulatory development and risk.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri37",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 3,
+   "impact": "OPERATIONS_SUPPLY",
+   "headline": "New risk factor added addressing operational and regulatory risks of AI",
+   "takeaway": "Pfizer introduced a comprehensive new risk factor detailing the uncertainties, compliance costs, and potential liabilities associated with deploying artificial intelligence and machine learning.",
+   "evidence_quote": "AI, including machine learning and generative AI, is increasingly being used in the biopharmaceutical and global healthcare industries.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "AI, including machine learning and generative AI, is increasingly being used in the biopharmaceutical and global healthcare industries. We have begun deploying AI in various parts of our internal and external operations, including in R&D, and continue to explore further use cases for AI, and our investments in AI may not yield anticipated benefits. As with many developing technologies, AI presents risks and challenges. For example, existing regulatory frameworks governing the use, development, and deployment of AI, including regulatory guidance on the use of AI in medical products, remain uncertain and subject to significant change. New regulatory requirements could impose significant compliance costs, limit our ability to deploy AI, require changes to our practices (including documentation, risk management, testing, or transparency measures), or increase litigation and enforcement risk. In addition, AI may be used by payors to limit access to care or to deny prior authorization requests, which could impact Pfizer's business results. Further, AI technology itself can give rise to risks. Generative AI output is probabilistic in nature and may not be reproducible or generate consistent results over time. AI can generate outputs that are false, misleading, incomplete, or inconsistent, and may be difficult to monitor, explain, or reproduce. AI performance may also degrade over time due to changes in inputs, data drift, updates by vendors, or adversarial manipulation. AI design or training may be flawed, including as a result of external vendors or others training AI models on content without the necessary intellectual property rights or other legal rights or permissions or using data sets that may not be appropriate for the intended use, of poor quality, contain biased information, or that become corrupted during a cyber-attack; and flawed or inappropriate data practices by data scientists, engineers, and end-users could impair results. If the output that AI produces or assists in producing is deficient or inaccurate, we could be subjected to competitive harm, regulatory scrutiny, potential legal liability and brand or reputational harm. The use of AI may also lead to the unauthorized release of confidential or proprietary information which may impact our ability to realize the benefits of our data, including intellectual property. Further, reliance on third-party AI tools or services that incorporate AI may expose our organization to compliance gaps that are outside of our control. In addition, we could face risks related to our reliance on a small number of AI models or service providers.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "The excerpt is a newly added paragraph detailing comprehensive risks associated with AI deployment.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri23",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 3,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "EU Health Technology Assessment Regulation Adds Pricing Pressures",
+   "takeaway": "Pfizer introduced a new risk disclosure regarding the implementation of the EU Health Technology Assessment Regulation (EU HTA-R) in January 2025, increasing global access and pricing pressures.",
+   "evidence_quote": "In addition, the European Regulation on Health Technology Assessment (EU HTA-R) took effect in January 2025, introducing a single EU-level submission file for joint clinical assessments for oncology medicines and advanced therapy medicinal products.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "In addition, the European Regulation on Health Technology Assessment (EU HTA-R) took effect in January 2025, introducing a single EU-level submission file for joint clinical assessments for oncology medicines and advanced therapy medicinal products. The EU HTA-R will be extended to orphan medicines in January 2028 and, as of 2030, will cover all medicinal products authorized in the EU through the centralized marketing authorization procedure. For additional information regarding these government initiatives, see the Item 1. Business-Government Regulation and Price Constraints section. We anticipate that these and similar initiatives will continue to increase pricing and access pressures globally. In addition, in many countries, with respect to our vaccines, we participate in a tender process for selection in national immunization programs. Failure to win national immunization tenders or to obtain acceptable pricing, as well as recent entry of additional competitors, could adversely affect our business.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "The excerpt introduces the EU HTA-R and its impact on pricing and access as a new disclosure.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri9",
+   "material": true,
+   "category": "BUSINESS_UPDATE",
+   "severity": 3,
+   "impact": "REVENUE",
+   "headline": "Product concentration shifts and Metsera acquisition added",
+   "takeaway": "Pfizer updated its top product concentration figures to 12 products representing 65% of revenue and highlighted the integration of recent obesity and oncology acquisitions.",
+   "evidence_quote": "Furthermore, our recent business development initiatives have been concentrated in certain therapeutic areas - for example, our acquisitions of Metsera and Seagen represent significant investments in obesity and oncology, respectively,",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
+   "old": "We recorded revenues of more than $1 billion for each of 11 products that collectively accounted for 66% of Total revenues in 2024. For example, Eliquis accounted for 12% of Total revenues in 2024. See Notes 1 and 17. If these products or any of our other major products were to, or continue to (if applicable), experience loss of patent protection (if applicable), changes in prescription or vaccination purchasing or growth rates, reduced product demand, material product liability litigation, unexpected side effects or safety concerns, regulatory proceedings or investigations, lower governmental and/or regulatory confidence, negative publicity affecting doctor or patient confidence, pressure from competitive products, changes in recommendations and coverage, changes in labeling, pricing and access pressures, including those related to the IRA, or supply shortages or if a new, more effective product should be introduced, the adverse impact on our revenues could be significant and our revenue forecasts and expectations could prove to be inaccurate and we may fail to meet these expectations. In particular, certain of our products have experienced patent-based expirations or loss of regulatory exclusivity in certain markets in the last few years, and we expect certain products to face increased generic competition over the next few years. While additional patent-based or regulatory exclusivity expiries will continue, we expect a moderate impact of reduced revenues due to patent expiries in 2025 and anticipate a more significant impact of reduced revenues from patent-based or regulatory exclusivity expiries in 2026 through 2030 as several of our in-line products experience these expirations. In addition, patents covering a number of our best-selling products are, or have been, the subject of pending legal challenges. For additional information on our patents, see the Item 1. Business-Patents and Other Intellectual Property Rights section. For Comirnaty and Paxlovid, while we believe that these products have the potential to provide ongoing stable revenue streams for Pfizer for the foreseeable future, revenues of these products have decreased substantially over time. For Paxlovid, utilization is expected to follow infection trends, and revenues may fluctuate based on the timing, duration and severity of COVID-19 infections. For information on risks associated with Comirnaty and Paxlovid, see the COVID-19 section below.",
+   "new": "We recorded revenues of more than $1 billion for each of 12 products that collectively accounted for 65% of Total revenues in 2025. For example, Eliquis accounted for 13% of Total revenues in 2025. See Notes 1 and 17. If these products or any of our other major products were to, or continue to (if applicable), experience loss of patent protection (if applicable), changes in prescription or vaccination purchasing or growth rates, reduced product demand, material product liability litigation, unexpected side effects or safety concerns, regulatory proceedings or investigations, lower governmental and/or regulatory confidence, negative publicity affecting doctor or patient confidence, pressure from competitive products, changes in recommendations and coverage, changes in labeling, pricing and access pressures, including those related to the IRA and MFN, or supply shortages or if a new, more effective product should be introduced, the adverse impact on our revenues could be significant and our revenue forecasts and expectations could prove to be inaccurate and we may fail to meet these expectations. In particular, certain of our products have experienced patent-based expirations or loss of regulatory exclusivity in certain markets in the last few years, and we expect certain products to face new or increased generic competition over the next few years. We anticipate a significant reduction of revenue from patent-based or regulatory exclusivity expiries in 2026 through 2030 as several of our in-line products experience these expirations. In addition, patents covering a number of our best-selling products are, or have been, the subject of pending legal challenges. For additional information on our patents, see the Item 1. Business-Patents and Other Intellectual Property Rights section. Furthermore, our recent business development initiatives have been concentrated in certain therapeutic areas - for example, our acquisitions of Metsera and Seagen represent significant investments in obesity and oncology, respectively, which are extremely competitive therapeutic areas. In addition, revenues from Comirnaty and Paxlovid have decreased substantially over time and could continue to decrease. For Paxlovid, utilization is expected to follow infection trends, and revenues may fluctuate based on the timing, duration and severity of COVID-19 infections. For information on risks associated with Comirnaty and Paxlovid, see the COVID-19 section below.",
+   "diff_ops": [
+    [
+     "=",
+     "We recorded revenues of more than $1 billion for each of"
+    ],
+    [
+     "-",
+     "11"
+    ],
+    [
+     "+",
+     "12"
+    ],
+    [
+     "=",
+     "products that collectively accounted for"
+    ],
+    [
+     "-",
+     "66%"
+    ],
+    [
+     "+",
+     "65%"
+    ],
+    [
+     "=",
+     "of Total revenues in"
+    ],
+    [
+     "-",
+     "2024."
+    ],
+    [
+     "+",
+     "2025."
+    ],
+    [
+     "=",
+     "For example, Eliquis accounted for"
+    ],
+    [
+     "-",
+     "12%"
+    ],
+    [
+     "+",
+     "13%"
+    ],
+    [
+     "=",
+     "of Total revenues in"
+    ],
+    [
+     "-",
+     "2024."
+    ],
+    [
+     "+",
+     "2025."
+    ],
+    [
+     "=",
+     "See Notes 1 and 17. If these products or any of our other major products were to, or continue to (if applicable), experience loss of patent protection (if applicable), changes in prescription or vaccination purchasing or growth rates, reduced product demand, material product liability litigation, unexpected side effects or safety concerns, regulatory proceedings or investigations, lower governmental and/or regulatory confidence, negative publicity affecting doctor or patient confidence, pressure from competitive products, changes in recommendations and coverage, changes in labeling, pricing and access pressures, including those related to the"
+    ],
+    [
+     "-",
+     "IRA,"
+    ],
+    [
+     "+",
+     "IRA and MFN,"
+    ],
+    [
+     "=",
+     "or supply shortages or if a new, more effective product should be introduced, the adverse impact on our revenues could be significant and our revenue forecasts and expectations could prove to be inaccurate and we may fail to meet these expectations. In particular, certain of our products have experienced patent-based expirations or loss of regulatory exclusivity in certain markets in the last few years, and we expect certain products to face"
+    ],
+    [
+     "+",
+     "new or"
+    ],
+    [
+     "=",
+     "increased generic competition over the next few years."
+    ],
+    [
+     "-",
+     "While additional patent-based or regulatory exclusivity expiries will continue, we expect a moderate impact of reduced revenues due to patent expiries in 2025 and"
+    ],
+    [
+     "+",
+     "We"
+    ],
+    [
+     "=",
+     "anticipate a"
+    ],
+    [
+     "-",
+     "more"
+    ],
+    [
+     "=",
+     "significant"
+    ],
+    [
+     "-",
+     "impact"
+    ],
+    [
+     "+",
+     "reduction"
+    ],
+    [
+     "=",
+     "of"
+    ],
+    [
+     "-",
+     "reduced revenues"
+    ],
+    [
+     "+",
+     "revenue"
+    ],
+    [
+     "=",
+     "from patent-based or regulatory exclusivity expiries in 2026 through 2030 as several of our in-line products experience these expirations. In addition, patents covering a number of our best-selling products are, or have been, the subject of pending legal challenges. For additional information on our patents, see the Item 1. Business-Patents and Other Intellectual Property Rights section."
+    ],
+    [
+     "-",
+     "For"
+    ],
+    [
+     "+",
+     "Furthermore, our recent business development initiatives have been concentrated in certain therapeutic areas - for example, our acquisitions of Metsera and Seagen represent significant investments in obesity and oncology, respectively, which are extremely competitive therapeutic areas. In addition, revenues from"
+    ],
+    [
+     "=",
+     "Comirnaty and"
+    ],
+    [
+     "-",
+     "Paxlovid, while we believe that these products have the potential to provide ongoing stable revenue streams for Pfizer for the foreseeable future, revenues of these products"
+    ],
+    [
+     "+",
+     "Paxlovid"
+    ],
+    [
+     "=",
+     "have decreased substantially over"
+    ],
+    [
+     "-",
+     "time."
+    ],
+    [
+     "+",
+     "time and could continue to decrease."
+    ],
+    [
+     "=",
+     "For Paxlovid, utilization is expected to follow infection trends, and revenues may fluctuate based on the timing, duration and severity of COVID-19 infections. For information on risks associated with Comirnaty and Paxlovid, see the COVID-19 section below."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "The excerpt updates revenue concentration figures and explicitly mentions the Metsera and Seagen acquisitions.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri38",
+   "material": true,
+   "category": "BUSINESS_UPDATE",
+   "severity": 3,
+   "impact": "BALANCE_SHEET",
+   "headline": "Metsera acquisition added to debt and business development risks",
+   "takeaway": "Pfizer updated its business development risk factor to include the recent acquisition of Metsera alongside Seagen and associated financing details.",
+   "evidence_quote": "For example, we financed a portion of the acquisitions of Seagen and Metsera with the proceeds from the issuance of long-term debt, plus additional short-term indebtedness",
+   "evidence_side": "new",
+   "old_quote": "We financed a portion of the transaction with the proceeds from the $31 billion of long-term debt issued in May 2023, plus additional short-term indebtedness issued prior to the acquisition.",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
+   "old": "We have established significant growth goals, which we plan to achieve, in part, by not only advancing our own product pipelines and maximizing the value of our existing products, but also through various forms of business development activities, which can include alliances, licenses, JVs, collaborations, equity- or debt-based investments, dispositions, divestments, mergers and acquisitions. We view our business development activity as an enabler of our strategies and seek to generate growth by pursuing opportunities and transactions that have the potential to strengthen our business and our capabilities. The success of our business development activities is dependent on the availability and accurate evaluation of appropriate opportunities, competition from others that are seeking similar opportunities and our ability to successfully identify, structure and execute transactions, including the ability to satisfy closing conditions in the anticipated timeframes or at all, and our ability to successfully integrate acquired businesses and develop and commercialize acquired products. Pursuing, executing and consummating these transactions may require substantial investment, which may require us to obtain additional equity or debt financing, which has in the past and could in the future result in increased leverage and/or a downgrade of our credit ratings and could limit our ability to obtain future financing. We have incurred substantial indebtedness to fund our acquisition of Seagen. We financed a portion of the transaction with the proceeds from the $31 billion of long-term debt issued in May 2023, plus additional short-term indebtedness issued prior to the acquisition. The amount of debt that we have incurred could have significant consequences including, among other things, reducing our operating or financial flexibility, requiring a portion of our cash flow from operations to make interest payments and reducing the cash flow available to fund capital expenditures and other corporate purposes and to grow our business. To the extent we incur additional indebtedness or interest rates increase, these risks could increase further.",
+   "new": "We have established financial and strategic goals, which we plan to achieve, in part, by not only advancing our own product pipelines and maximizing the value of our existing products, but also through various forms of business development activities, which can include alliances, licenses, JVs, collaborations, equity- or debt-based investments, dispositions, divestments, mergers and acquisitions, including our recent acquisition of Metsera. We view our business development activity as an enabler of our strategies and seek to generate growth by pursuing opportunities and transactions that have the potential to strengthen our business and our capabilities. The success of our business development activities is dependent on the availability and accurate evaluation of appropriate opportunities, competition from others seeking similar opportunities and our ability to successfully identify, structure and execute transactions, including the ability to satisfy closing conditions in the anticipated timeframes or at all, and our ability to successfully integrate acquired businesses and develop and commercialize acquired products. Pursuing, executing and consummating these transactions may require substantial investment, which may require us to obtain additional equity or debt financing, which has in the past and could in the future result in increased leverage and/or a downgrade of our credit ratings and could limit our ability to obtain future financing. We incurred substantial indebtedness to fund certain of our acquisitions. For example, we financed a portion of the acquisitions of Seagen and Metsera with the proceeds from the issuance of long-term debt, plus additional short-term indebtedness issued prior to such acquisitions. Such short-term indebtedness was subsequently repaid. The amount of debt that we have incurred could have significant consequences including, among other things, reducing our operating or financial flexibility, requiring a portion of our cash flow from operations to make interest payments and reducing the cash flow available to fund capital expenditures and other corporate purposes and to grow our business. To the extent we incur additional indebtedness or interest rates increase, these risks could increase further.",
+   "diff_ops": [
+    [
+     "=",
+     "We have established"
+    ],
+    [
+     "-",
+     "significant growth"
+    ],
+    [
+     "+",
+     "financial and strategic"
+    ],
+    [
+     "=",
+     "goals, which we plan to achieve, in part, by not only advancing our own product pipelines and maximizing the value of our existing products, but also through various forms of business development activities, which can include alliances, licenses, JVs, collaborations, equity- or debt-based investments, dispositions, divestments, mergers and"
+    ],
+    [
+     "-",
+     "acquisitions."
+    ],
+    [
+     "+",
+     "acquisitions, including our recent acquisition of Metsera."
+    ],
+    [
+     "=",
+     "We view our business development activity as an enabler of our strategies and seek to generate growth by pursuing opportunities and transactions that have the potential to strengthen our business and our capabilities. The success of our business development activities is dependent on the availability and accurate evaluation of appropriate opportunities, competition from others"
+    ],
+    [
+     "-",
+     "that are"
+    ],
+    [
+     "=",
+     "seeking similar opportunities and our ability to successfully identify, structure and execute transactions, including the ability to satisfy closing conditions in the anticipated timeframes or at all, and our ability to successfully integrate acquired businesses and develop and commercialize acquired products. Pursuing, executing and consummating these transactions may require substantial investment, which may require us to obtain additional equity or debt financing, which has in the past and could in the future result in increased leverage and/or a downgrade of our credit ratings and could limit our ability to obtain future financing. We"
+    ],
+    [
+     "-",
+     "have"
+    ],
+    [
+     "=",
+     "incurred substantial indebtedness to fund"
+    ],
+    [
+     "+",
+     "certain of"
+    ],
+    [
+     "=",
+     "our"
+    ],
+    [
+     "-",
+     "acquisition of Seagen. We"
+    ],
+    [
+     "+",
+     "acquisitions. For example, we"
+    ],
+    [
+     "=",
+     "financed a portion of the"
+    ],
+    [
+     "-",
+     "transaction"
+    ],
+    [
+     "+",
+     "acquisitions of Seagen and Metsera"
+    ],
+    [
+     "=",
+     "with the proceeds from the"
+    ],
+    [
+     "-",
+     "$31 billion"
+    ],
+    [
+     "+",
+     "issuance"
+    ],
+    [
+     "=",
+     "of long-term"
+    ],
+    [
+     "-",
+     "debt issued in May 2023,"
+    ],
+    [
+     "+",
+     "debt,"
+    ],
+    [
+     "=",
+     "plus additional short-term indebtedness issued prior to"
+    ],
+    [
+     "-",
+     "the acquisition."
+    ],
+    [
+     "+",
+     "such acquisitions. Such short-term indebtedness was subsequently repaid."
+    ],
+    [
+     "=",
+     "The amount of debt that we have incurred could have significant consequences including, among other things, reducing our operating or financial flexibility, requiring a portion of our cash flow from operations to make interest payments and reducing the cash flow available to fund capital expenditures and other corporate purposes and to grow our business. To the extent we incur additional indebtedness or interest rates increase, these risks could increase further."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "The excerpt updates the business development risk to include the Metsera acquisition and financing.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri2",
+   "material": true,
+   "category": "SOFTENED",
+   "severity": 3,
+   "impact": "REVENUE",
+   "headline": "Pfizer softens risk language regarding drug pricing and formulary placement",
+   "takeaway": "Pfizer modified its risk factor to state that it may fail to obtain formulary placement at pricing reflecting value rather than favorable net pricing.",
+   "evidence_quote": "fail to obtain such formulary placement at pricing that reflects the value of the treatment.",
+   "evidence_side": "new",
+   "old_quote": "fail to obtain such formulary placement at favorable pricing net of rebates.",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
+   "old": "Private payors, such as health plans, and other managed care entities, such as PBMs, continue to take action to manage the utilization and costs of drugs in the U.S., the single largest market for biopharmaceutical products. The negotiating power of MCOs, PBMs and other private third-party payors has increased due to consolidation, and they, along with state and federal governments, increasingly employ formularies to control costs and encourage utilization of certain drugs, including through the use of deductibles, utilization management tools, cost sharing or formulary placement. They may demand rebates and/or fees from biopharmaceutical manufacturers for preferred placement on a drug formulary. The growing availability and use of higher cost innovative specialty pharmaceutical medicines that treat rare or life threatening conditions also has generated increased payor interest in the development of cost-containment strategies. These initiatives have increased consumers' interest in drug prices and input in medication choices, as they pay for a larger portion of their prescription costs and may cause them to favor lower-cost generic alternatives. We may fail to obtain or maintain timely or adequate pricing or formulary placement of our products, or fail to obtain such formulary placement at favorable pricing net of rebates.",
+   "new": "Private payors, such as health plans, and other managed care entities, such as PBMs, continue to take action to manage the utilization and costs of drugs in the U.S., the single largest market for biopharmaceutical products. The negotiating power of MCOs, PBMs and other private third-party payors has increased due to consolidation, and they, along with state and federal governments, increasingly employ tools to control costs and encourage utilization of certain drugs, including through the use of deductibles, utilization management tools, cost sharing or formulary placement. They may demand rebates and/or fees from biopharmaceutical manufacturers for preferred formulary placement, or for unrestricted access on a drug formulary. The growing availability and use of higher-cost innovative specialty pharmaceutical medicines that treat rare life-threatening conditions has also increased payor interest in the deployment of cost-containment strategies. We may fail to obtain or maintain timely or adequate pricing or formulary placement of our products, or fail to obtain such formulary placement at pricing that reflects the value of the treatment.",
+   "diff_ops": [
+    [
+     "=",
+     "Private payors, such as health plans, and other managed care entities, such as PBMs, continue to take action to manage the utilization and costs of drugs in the U.S., the single largest market for biopharmaceutical products. The negotiating power of MCOs, PBMs and other private third-party payors has increased due to consolidation, and they, along with state and federal governments, increasingly employ"
+    ],
+    [
+     "-",
+     "formularies"
+    ],
+    [
+     "+",
+     "tools"
+    ],
+    [
+     "=",
+     "to control costs and encourage utilization of certain drugs, including through the use of deductibles, utilization management tools, cost sharing or formulary placement. They may demand rebates and/or fees from biopharmaceutical manufacturers for preferred"
+    ],
+    [
+     "-",
+     "placement"
+    ],
+    [
+     "+",
+     "formulary placement, or for unrestricted access"
+    ],
+    [
+     "=",
+     "on a drug formulary. The growing availability and use of"
+    ],
+    [
+     "-",
+     "higher cost"
+    ],
+    [
+     "+",
+     "higher-cost"
+    ],
+    [
+     "=",
+     "innovative specialty pharmaceutical medicines that treat rare"
+    ],
+    [
+     "-",
+     "or life threatening"
+    ],
+    [
+     "+",
+     "life-threatening"
+    ],
+    [
+     "=",
+     "conditions"
+    ],
+    [
+     "+",
+     "has"
+    ],
+    [
+     "=",
+     "also"
+    ],
+    [
+     "-",
+     "has generated"
+    ],
+    [
+     "=",
+     "increased payor interest in the"
+    ],
+    [
+     "-",
+     "development"
+    ],
+    [
+     "+",
+     "deployment"
+    ],
+    [
+     "=",
+     "of cost-containment strategies."
+    ],
+    [
+     "-",
+     "These initiatives have increased consumers' interest in drug prices and input in medication choices, as they pay for a larger portion of their prescription costs and may cause them to favor lower-cost generic alternatives."
+    ],
+    [
+     "=",
+     "We may fail to obtain or maintain timely or adequate pricing or formulary placement of our products, or fail to obtain such formulary placement at"
+    ],
+    [
+     "-",
+     "favorable"
+    ],
+    [
+     "=",
+     "pricing"
+    ],
+    [
+     "-",
+     "net"
+    ],
+    [
+     "+",
+     "that reflects the value"
+    ],
+    [
+     "=",
+     "of"
+    ],
+    [
+     "-",
+     "rebates."
+    ],
+    [
+     "+",
+     "the treatment."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "The language change from 'favorable pricing net of rebates' to 'pricing that reflects the value' is accurate.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri3",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 3,
+   "impact": "REVENUE",
+   "headline": "New risk added regarding payer restrictions on patient assistance and co-pays",
+   "takeaway": "Pfizer added a risk factor warning that payer restrictions on co-pay assistance and steering can delay treatment access or drive generic adoption.",
+   "evidence_quote": "Some payers are directing beneficiaries to third-party patient assistance programs, rather than covering certain treatments.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "Some payers are directing beneficiaries to third-party patient assistance programs, rather than covering certain treatments. In other instances, insurers disallow manufacturers' co-pay assistance from counting toward reaching the deductible or out-of-pocket maximum. Both approaches can delay access to treatment or result in treatment abandonment. Further, consumers are facing responsibility for a larger portion of their prescription costs, or administrative hurdles to access, and may favor lower-cost, or generic alternatives, or seek direct-to-consumer medications outside of insurance plans.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Excerpts confirm this is a newly added risk factor regarding payer restrictions on co-pay assistance.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri30",
+   "material": true,
+   "category": "BUSINESS_UPDATE",
+   "severity": 3,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "Oxbryta EU marketing authorization recommended for suspension",
+   "takeaway": "Following a negative EMA benefit-risk opinion for Oxbryta, the company highlights ongoing regulatory headwinds in Europe and the US.",
+   "evidence_quote": "Following a comprehensive process, in October 2025, the EMA adopted a negative opinion on benefit-risk for Oxbryta for the treatment of hemolytic anemia due to SCD, recommending that the marketing authorization for the product remain suspended.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
+   "old": "As a condition to granting marketing authorization or approval of a product, the FDA may require, or the sponsor may voluntarily agree to undertake, post-marketing commitments such as additional clinical trials or other studies. The results generated in these trials have in the past impacted certain of our products and could impact our products in the future, such as by resulting in the loss of marketing approval, changes in labeling, and/or new or increased concerns about safety and/or efficacy, including newly discovered adverse events. Regulatory agencies in countries outside the U.S. often have similar regulations and may impose comparable requirements, although there are differences between the U.S., the EU and other international regulatory requirements, which may contribute to inconsistency or uncertainty in the marketability of our products across different jurisdictions. Post-marketing studies and clinical trials, whether conducted by us or by others, whether mandated by regulatory agencies or conducted voluntarily, and other emerging data about products, such as adverse event reports, may also adversely affect the availability or commercial potential of our products. Further, if safety or efficacy concerns are raised about a product in the same class as one of our products, those concerns could implicate the entire class; and this, in turn, could have an adverse impact on the availability or commercial viability of our product(s) or product candidates as well as other products in the class. The potential regulatory, commercial or other implications of post-marketing study results typically cannot immediately be determined. In September 2024, we made the decision to voluntarily withdraw Oxbryta in all markets where it is approved based on the totality of clinical data that indicated at that time the overall benefit of Oxbryta no longer outweighs the risk in the approved sickle cell patient population. For more information, see the Product Developments section within MD&A.",
+   "new": "As a condition to granting marketing authorization or approval of a product, the FDA may require, or the sponsor may voluntarily agree to undertake, post-marketing commitments such as additional clinical trials or other studies. The results generated in these trials have in the past impacted certain of our products and could impact our products in the future, such as by resulting in the loss of marketing approval, changes in labeling, and/or new or increased concerns about safety and/or efficacy, including newly discovered adverse events. Regulatory agencies in countries outside the U.S. often have similar regulations and may impose comparable requirements, although there are differences between the U.S., the EU and other international regulatory requirements, which may contribute to inconsistency or uncertainty in the marketability of our products across different jurisdictions. Post-marketing studies and clinical trials, whether conducted by us or by others, whether mandated by regulatory agencies or conducted voluntarily, and other emerging data about products, such as adverse event reports, may also adversely affect the availability or commercial potential of our products. Further, if safety or efficacy concerns are raised about a product in the same class as one of our products, those concerns could implicate the entire class; and this, in turn, could have an adverse impact on the availability or commercial viability of our product(s) or product candidates as well as other products in the class. The potential regulatory, commercial or other implications of post-marketing study results typically cannot immediately be determined. In September 2024, we made the decision to voluntarily withdraw Oxbryta in all markets where it was approved based on the totality of clinical data that indicated at that time the overall benefit of Oxbryta no longer outweighed the risk in the approved sickle cell patient population. Following a comprehensive process, in October 2025, the EMA adopted a negative opinion on benefit-risk for Oxbryta for the treatment of hemolytic anemia due to SCD, recommending that the marketing authorization for the product remain suspended. In the U.S., Pfizer's engagement with the FDA is ongoing. For more information, see the Product Developments section within MD&A.",
+   "diff_ops": [
+    [
+     "=",
+     "As a condition to granting marketing authorization or approval of a product, the FDA may require, or the sponsor may voluntarily agree to undertake, post-marketing commitments such as additional clinical trials or other studies. The results generated in these trials have in the past impacted certain of our products and could impact our products in the future, such as by resulting in the loss of marketing approval, changes in labeling, and/or new or increased concerns about safety and/or efficacy, including newly discovered adverse events. Regulatory agencies in countries outside the U.S. often have similar regulations and may impose comparable requirements, although there are differences between the U.S., the EU and other international regulatory requirements, which may contribute to inconsistency or uncertainty in the marketability of our products across different jurisdictions. Post-marketing studies and clinical trials, whether conducted by us or by others, whether mandated by regulatory agencies or conducted voluntarily, and other emerging data about products, such as adverse event reports, may also adversely affect the availability or commercial potential of our products. Further, if safety or efficacy concerns are raised about a product in the same class as one of our products, those concerns could implicate the entire class; and this, in turn, could have an adverse impact on the availability or commercial viability of our product(s) or product candidates as well as other products in the class. The potential regulatory, commercial or other implications of post-marketing study results typically cannot immediately be determined. In September 2024, we made the decision to voluntarily withdraw Oxbryta in all markets where it"
+    ],
+    [
+     "-",
+     "is"
+    ],
+    [
+     "+",
+     "was"
+    ],
+    [
+     "=",
+     "approved based on the totality of clinical data that indicated at that time the overall benefit of Oxbryta no longer"
+    ],
+    [
+     "-",
+     "outweighs"
+    ],
+    [
+     "+",
+     "outweighed"
+    ],
+    [
+     "=",
+     "the risk in the approved sickle cell patient population."
+    ],
+    [
+     "+",
+     "Following a comprehensive process, in October 2025, the EMA adopted a negative opinion on benefit-risk for Oxbryta for the treatment of hemolytic anemia due to SCD, recommending that the marketing authorization for the product remain suspended. In the U.S., Pfizer's engagement with the FDA is ongoing."
+    ],
+    [
+     "=",
+     "For more information, see the Product Developments section within MD&A."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "New text details the EMA negative opinion and recommendation to suspend Oxbryta marketing authorization.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri5",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 3,
+   "impact": "COMPETITION",
+   "headline": "Increased R&D competition from international players including China",
+   "takeaway": "Pfizer explicitly noted rising competition globally, specifically calling out expanded R&D capabilities in China.",
+   "evidence_quote": "In addition to the impact of competitive product launches, we are facing an increasing number of potential competitors worldwide, including from China, that have expanded R&D capabilities.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
+   "old": "Competitive product launches have and may erode future sales of our products, including our existing products and those currently under development, or result in product obsolescence. Such launches continue to occur, and potentially competitive products are in various stages of development. We cannot predict with accuracy the timing or impact of the introduction of competitive products that treat or prevent diseases and conditions like those treated or prevented by our in-line products and product candidates.",
+   "new": "Competitive product launches have and may erode future sales of our products, including our existing products and those currently under development, or result in product obsolescence. Such launches continue to occur, and potentially competitive products are in various stages of development. We cannot predict with accuracy the timing or impact of the introduction of competitive products that treat or prevent diseases and conditions like those treated or prevented by our in-line products and product candidates. In addition to the impact of competitive product launches, we are facing an increasing number of potential competitors worldwide, including from China, that have expanded R&D capabilities.",
+   "diff_ops": [
+    [
+     "=",
+     "Competitive product launches have and may erode future sales of our products, including our existing products and those currently under development, or result in product obsolescence. Such launches continue to occur, and potentially competitive products are in various stages of development. We cannot predict with accuracy the timing or impact of the introduction of competitive products that treat or prevent diseases and conditions like those treated or prevented by our in-line products and product candidates."
+    ],
+    [
+     "+",
+     "In addition to the impact of competitive product launches, we are facing an increasing number of potential competitors worldwide, including from China, that have expanded R&D capabilities."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "New text explicitly adds potential competitors from China with expanded R&D capabilities.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri28",
+   "material": true,
+   "category": "ESCALATED",
+   "severity": 3,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "Expanded regulatory flexibility risk disclosures for accelerated approvals",
+   "takeaway": "The company added regulatory flexibility by the FDA as a risk factor that could make continued product approvals contingent upon confirmatory studies.",
+   "evidence_quote": "Also, certain of our products have received and may in the future receive approvals under accelerated approval pathways, or other determinations of regulatory flexibility by the FDA, where continued approval may be contingent upon confirmatory studies demonstrating the anticipated clinical benefit and/or safety profile.",
+   "evidence_side": "new",
+   "old_quote": "Also, certain of our products have received and may in the future receive approvals under accelerated approval pathways where continued approval may be contingent upon confirmatory studies demonstrating the anticipated clinical benefit and/or safety profile.",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
+   "old": "Regulatory approvals of our products depend on myriad factors, including regulatory determinations as to the product's safety and efficacy. In the context of public health emergencies like the COVID-19 pandemic, regulators evaluate various factors and criteria to potentially allow for marketing authorization on an emergency or conditional basis. Additionally, clinical trial and other product data are subject to differing interpretations and assessments by regulatory authorities. As a result of regulatory interpretations and assessments or other developments that may occur during the review process, or even after a product is authorized or approved for marketing, a product's commercial potential could be adversely affected by potential emerging concerns or regulatory decisions regarding or impacting the scope of indicated patient populations, labeling or marketing, manufacturing processes, safety issues and/or other matters, including decisions relating to emerging developments regarding potential product impurities. Also, certain of our products have received and may in the future receive approvals under accelerated approval pathways where continued approval may be contingent upon confirmatory studies demonstrating the anticipated clinical benefit and/or safety profile.",
+   "new": "Regulatory approvals of our products depend on a myriad of factors, including regulatory determinations as to the product's safety and efficacy. In the context of public health emergencies like the COVID-19 pandemic, regulators evaluate various factors and criteria to potentially allow for marketing authorization on an emergency or conditional basis. Additionally, clinical trial and other product data are subject to differing interpretations and assessments by regulatory authorities. As a result of regulatory interpretations and assessments or other developments that may occur during the review process, or even after a product is authorized or approved for marketing, a product's commercial potential could be adversely affected by potential emerging concerns or regulatory decisions regarding or impacting the scope of indicated patient populations, labeling or marketing, manufacturing processes, safety issues and/or other matters, including decisions relating to developments regarding potential product impurities. Also, certain of our products have received and may in the future receive approvals under accelerated approval pathways, or other determinations of regulatory flexibility by the FDA, where continued approval may be contingent upon confirmatory studies demonstrating the anticipated clinical benefit and/or safety profile.",
+   "diff_ops": [
+    [
+     "=",
+     "Regulatory approvals of our products depend on"
+    ],
+    [
+     "+",
+     "a"
+    ],
+    [
+     "=",
+     "myriad"
+    ],
+    [
+     "+",
+     "of"
+    ],
+    [
+     "=",
+     "factors, including regulatory determinations as to the product's safety and efficacy. In the context of public health emergencies like the COVID-19 pandemic, regulators evaluate various factors and criteria to potentially allow for marketing authorization on an emergency or conditional basis. Additionally, clinical trial and other product data are subject to differing interpretations and assessments by regulatory authorities. As a result of regulatory interpretations and assessments or other developments that may occur during the review process, or even after a product is authorized or approved for marketing, a product's commercial potential could be adversely affected by potential emerging concerns or regulatory decisions regarding or impacting the scope of indicated patient populations, labeling or marketing, manufacturing processes, safety issues and/or other matters, including decisions relating to"
+    ],
+    [
+     "-",
+     "emerging"
+    ],
+    [
+     "=",
+     "developments regarding potential product impurities. Also, certain of our products have received and may in the future receive approvals under accelerated approval"
+    ],
+    [
+     "-",
+     "pathways"
+    ],
+    [
+     "+",
+     "pathways, or other determinations of regulatory flexibility by the FDA,"
+    ],
+    [
+     "=",
+     "where continued approval may be contingent upon confirmatory studies demonstrating the anticipated clinical benefit and/or safety profile."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "New text explicitly adds 'other determinations of regulatory flexibility by the FDA' to the risk disclosure.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri6",
+   "material": true,
+   "category": "ESCALATED",
+   "severity": 3,
+   "impact": "COMPETITION",
+   "headline": "Expanded competitive risk factors including technological innovation",
+   "takeaway": "The competitive risk disclosure was broadened to include technological innovation and enhanced coverage requirements.",
+   "evidence_quote": "Some of our competitors may have competitive, technical or other advantages over us for the development of technologies and processes or greater experience in particular therapeutic areas, and technological innovation and/or consolidation among certain pharmaceutical and biotechnology companies can enhance such advantages.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
+   "old": "Some of our competitors may have competitive, technical or other advantages over us for the development of technologies and processes or greater experience in particular therapeutic areas, and consolidation among certain pharmaceutical and biotechnology companies can enhance such advantages. These advantages may make it difficult for us to compete with them successfully to discover, develop and market new products and for our current products to compete with new products or indications they may bring to market. Our products and product candidates compete, and may compete in the future, against products or product candidates that offer higher rebates or discounts, exclusionary contracting, lower prices, equivalent or superior efficacy, better safety profiles, easier administration, earlier market availability or other competitive features, including potential preference to prescribe existing competitor treatments over our novel therapies. For example, with the growing competition in the vaccine space, we are subject to increasing discounts to meet competitive dynamics and to help ensure our vaccines are available in retail pharmacies. If we are unable to compete effectively, this could reduce actual or anticipated future sales, which could negatively impact our results of operations.",
+   "new": "Some of our competitors may have competitive, technical or other advantages over us for the development of technologies and processes or greater experience in particular therapeutic areas, and technological innovation and/or consolidation among certain pharmaceutical and biotechnology companies can enhance such advantages. These advantages may make it difficult for us to compete with them successfully to discover, develop and market new products and for our current products to compete with new products or indications they may bring to market. Our products and product candidates compete, and may compete in the future, against products or product candidates that offer higher rebates or discounts, exclusionary contracting, lower prices, equivalent or superior efficacy and/or coverage, better safety or tolerability profiles, easier administration, earlier market availability or other competitive features, including greater brand recognition or potential preference to prescribe existing competitor treatments over our novel therapies. For example, with the growing competition in the vaccine space, we are subject to increasing discounts to meet competitive dynamics and to help ensure our vaccines are available in retail pharmacies. If we are unable to compete effectively, this could reduce actual or anticipated future sales, which could negatively impact our results of operations.",
+   "diff_ops": [
+    [
+     "=",
+     "Some of our competitors may have competitive, technical or other advantages over us for the development of technologies and processes or greater experience in particular therapeutic areas, and"
+    ],
+    [
+     "+",
+     "technological innovation and/or"
+    ],
+    [
+     "=",
+     "consolidation among certain pharmaceutical and biotechnology companies can enhance such advantages. These advantages may make it difficult for us to compete with them successfully to discover, develop and market new products and for our current products to compete with new products or indications they may bring to market. Our products and product candidates compete, and may compete in the future, against products or product candidates that offer higher rebates or discounts, exclusionary contracting, lower prices, equivalent or superior"
+    ],
+    [
+     "-",
+     "efficacy,"
+    ],
+    [
+     "+",
+     "efficacy and/or coverage,"
+    ],
+    [
+     "=",
+     "better safety"
+    ],
+    [
+     "+",
+     "or tolerability"
+    ],
+    [
+     "=",
+     "profiles, easier administration, earlier market availability or other competitive features, including"
+    ],
+    [
+     "+",
+     "greater brand recognition or"
+    ],
+    [
+     "=",
+     "potential preference to prescribe existing competitor treatments over our novel therapies. For example, with the growing competition in the vaccine space, we are subject to increasing discounts to meet competitive dynamics and to help ensure our vaccines are available in retail pharmacies. If we are unable to compete effectively, this could reduce actual or anticipated future sales, which could negatively impact our results of operations."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "New text expands risk factors to include technological innovation, coverage, tolerability, and brand recognition.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri15",
+   "material": true,
+   "category": "BUSINESS_UPDATE",
+   "severity": 2,
+   "impact": "OPERATIONS_SUPPLY",
+   "headline": "Chantix Returns to Market Following Nitrosamine Resolution",
+   "takeaway": "Pfizer updated its manufacturing risk disclosure to confirm that following regulatory guidance updates, Chantix returned to the market in 2025.",
+   "evidence_quote": "Following issuance of updated guidance on acceptable intake limits for N-nitroso-varenicline by regulatory authorities, in 2025, Chantix returned to market in the U.S. and in certain international markets.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
+   "old": "Regulatory agencies periodically inspect our manufacturing facilities, as well as third-party facilities that we rely on, to evaluate compliance with cGMP or other applicable requirements. Failure to comply with these requirements may subject us to possible legal or regulatory actions, such as warning letters, suspension of manufacturing, seizure of product, injunctions, debarment, product recalls, delays or denials of product approvals, import bans or denials of import certifications. In response to requests from various regulatory authorities, manufacturers across the pharmaceutical industry, including Pfizer, are evaluating their product portfolios for the potential presence or formation of nitrosamines and we are actively engaging with regulatory authorities on this topic. If nitrosamines are detected above certain levels in our products, this may lead to market action for such products. For example, in 2021, Pfizer recalled all lots of Chantix due to the presence of a nitrosamine, N-nitroso-varenicline, at or above the acceptable intake limits communicated by various regulatory authorities. Regulatory authorities have since issued updated guidance on nitrosamine acceptable intake levels. With this guidance, which included an updated intake level for N-nitroso-varenicline, we have started making regulatory submissions to potentially enable Chantix to return to market in the U.S. and in certain international markets.",
+   "new": "Regulatory agencies periodically inspect our manufacturing facilities, as well as third-party facilities that we rely on, to evaluate compliance with cGMP or other applicable requirements. Failure to comply with these requirements may subject us to possible legal or regulatory actions, such as warning letters, suspension of manufacturing, seizure of product, injunctions, debarment, product recalls, delays or denials of product approvals, import bans or denials of import certifications. In response to requests from various regulatory authorities, manufacturers across the pharmaceutical industry, including Pfizer, are evaluating their product portfolios for the potential presence or formation of nitrosamines and we are actively engaging with regulatory authorities on this topic. If nitrosamines are detected in products, this may lead to submission of comprehensive data packages to regulatory authorities to support discussions on the relevant intake limit for the product and potential impact on patient supply, and, in some instances, may lead to market action for such products. For example, in 2021, Pfizer recalled Chantix due to the presence of a nitrosamine, N-nitroso-varenicline, at or above acceptable intake limits communicated by various regulatory authorities. Following issuance of updated guidance on acceptable intake limits for N-nitroso-varenicline by regulatory authorities, in 2025, Chantix returned to market in the U.S. and in certain international markets.",
+   "diff_ops": [
+    [
+     "=",
+     "Regulatory agencies periodically inspect our manufacturing facilities, as well as third-party facilities that we rely on, to evaluate compliance with cGMP or other applicable requirements. Failure to comply with these requirements may subject us to possible legal or regulatory actions, such as warning letters, suspension of manufacturing, seizure of product, injunctions, debarment, product recalls, delays or denials of product approvals, import bans or denials of import certifications. In response to requests from various regulatory authorities, manufacturers across the pharmaceutical industry, including Pfizer, are evaluating their product portfolios for the potential presence or formation of nitrosamines and we are actively engaging with regulatory authorities on this topic. If nitrosamines are detected"
+    ],
+    [
+     "-",
+     "above certain levels"
+    ],
+    [
+     "=",
+     "in"
+    ],
+    [
+     "-",
+     "our"
+    ],
+    [
+     "=",
+     "products, this"
+    ],
+    [
+     "+",
+     "may lead to submission of comprehensive data packages to regulatory authorities to support discussions on the relevant intake limit for the product and potential impact on patient supply, and, in some instances,"
+    ],
+    [
+     "=",
+     "may lead to market action for such products. For example, in 2021, Pfizer recalled"
+    ],
+    [
+     "-",
+     "all lots of"
+    ],
+    [
+     "=",
+     "Chantix due to the presence of a nitrosamine, N-nitroso-varenicline, at or above"
+    ],
+    [
+     "-",
+     "the"
+    ],
+    [
+     "=",
+     "acceptable intake limits communicated by various regulatory authorities."
+    ],
+    [
+     "-",
+     "Regulatory authorities have since issued"
+    ],
+    [
+     "+",
+     "Following issuance of"
+    ],
+    [
+     "=",
+     "updated guidance on"
+    ],
+    [
+     "-",
+     "nitrosamine"
+    ],
+    [
+     "=",
+     "acceptable intake"
+    ],
+    [
+     "-",
+     "levels. With this guidance, which included an updated intake level"
+    ],
+    [
+     "+",
+     "limits"
+    ],
+    [
+     "=",
+     "for"
+    ],
+    [
+     "-",
+     "N-nitroso-varenicline, we have started making"
+    ],
+    [
+     "+",
+     "N-nitroso-varenicline by"
+    ],
+    [
+     "=",
+     "regulatory"
+    ],
+    [
+     "-",
+     "submissions to potentially enable"
+    ],
+    [
+     "+",
+     "authorities, in 2025,"
+    ],
+    [
+     "=",
+     "Chantix"
+    ],
+    [
+     "-",
+     "to return"
+    ],
+    [
+     "+",
+     "returned"
+    ],
+    [
+     "=",
+     "to market in the U.S. and in certain international markets."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "New text updates the Chantix situation to confirm its return to the market in 2025.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri43",
+   "material": true,
+   "category": "SOFTENED",
+   "severity": 2,
+   "impact": "OTHER",
+   "headline": "Pfizer softens ESG and stakeholder risk disclosures",
+   "takeaway": "Pfizer generalized its ESG risk disclosures, shifting from specific stakeholder sensitivities to differing stakeholder views.",
+   "evidence_quote": "stakeholders have differing views on matters perceived to be related to responsible business practices,",
+   "evidence_side": "new",
+   "old_quote": "stakeholders are increasingly sensitive to matters perceived to be related to responsible business growth,",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
+   "old": "Certain governmental authorities, non-governmental organizations, customers, investors, employees, and other stakeholders are increasingly sensitive to matters perceived to be related to responsible business growth, such as equitable access to medicines and vaccines, product quality and safety, human capital, diversity, equity and inclusion, environmental stewardship, support for local communities, value chain environmental and social due diligence, and corporate governance and transparency. In addition, governments and the public expect companies like us to report on our business practices with respect to human rights, responsible sourcing and environmental impact, as well as the actions of our third-party contractors and suppliers around the world. This focus may lead to new expectations or requirements that could result in increased costs associated with research, development, manufacture, or distribution of our products. Our ability to compete could also be affected by changing customer preferences and requirements, such as growing demand for companies to establish validated Net Zero targets or offer more sustainable products. While we are committed to responsible business growth, if we do not meet, or are perceived not to meet, our goals or other stakeholder expectations in these key areas, we risk negative stakeholder reaction, including from proxy advisory services, as well as damage to our brand and reputation, reduced demand for our products or other negative impacts on our business and operations. While we monitor a broad range of corporate responsibility matters, we cannot be certain that we will manage such matters successfully, or that we will successfully meet the expectations of investors, employees, consumers, governments and other stakeholders.",
+   "new": "Certain governmental authorities, non-governmental organizations, customers, investors, employees, and other stakeholders have differing views on matters perceived to be related to responsible business practices, such as equitable access to medicines and vaccines, product quality and safety, human capital, diversity, equity and inclusion, environmental stewardship, support for local communities, value chain environmental and human rights due diligence, and corporate governance and transparency. In addition, certain governments and the public expect companies like us to report on our business practices with respect to human rights, responsible sourcing and environmental impact, as well as the actions of our third-party contractors and suppliers around the world. This focus may lead to new expectations or requirements that could result in increased costs associated with research, development, manufacture, or distribution of our products. Our ability to compete could also be affected by changing customer preferences and requirements, such as demand for companies to establish Net Zero targets or offer more sustainable products. While we are committed to responsible business practices, if we do not meet, or are perceived not to meet, our goals or other stakeholder expectations in these key areas, we risk negative stakeholder reaction, as well as damage to our brand and reputation, reduced demand for our products or other negative impacts on our business and operations.",
+   "diff_ops": [
+    [
+     "=",
+     "Certain governmental authorities, non-governmental organizations, customers, investors, employees, and other stakeholders"
+    ],
+    [
+     "-",
+     "are increasingly sensitive to"
+    ],
+    [
+     "+",
+     "have differing views on"
+    ],
+    [
+     "=",
+     "matters perceived to be related to responsible business"
+    ],
+    [
+     "-",
+     "growth,"
+    ],
+    [
+     "+",
+     "practices,"
+    ],
+    [
+     "=",
+     "such as equitable access to medicines and vaccines, product quality and safety, human capital, diversity, equity and inclusion, environmental stewardship, support for local communities, value chain environmental and"
+    ],
+    [
+     "-",
+     "social"
+    ],
+    [
+     "+",
+     "human rights"
+    ],
+    [
+     "=",
+     "due diligence, and corporate governance and transparency. In addition,"
+    ],
+    [
+     "+",
+     "certain"
+    ],
+    [
+     "=",
+     "governments and the public expect companies like us to report on our business practices with respect to human rights, responsible sourcing and environmental impact, as well as the actions of our third-party contractors and suppliers around the world. This focus may lead to new expectations or requirements that could result in increased costs associated with research, development, manufacture, or distribution of our products. Our ability to compete could also be affected by changing customer preferences and requirements, such as"
+    ],
+    [
+     "-",
+     "growing"
+    ],
+    [
+     "=",
+     "demand for companies to establish"
+    ],
+    [
+     "-",
+     "validated"
+    ],
+    [
+     "=",
+     "Net Zero targets or offer more sustainable products. While we are committed to responsible business"
+    ],
+    [
+     "-",
+     "growth,"
+    ],
+    [
+     "+",
+     "practices,"
+    ],
+    [
+     "=",
+     "if we do not meet, or are perceived not to meet, our goals or other stakeholder expectations in these key areas, we risk negative stakeholder reaction,"
+    ],
+    [
+     "-",
+     "including from proxy advisory services,"
+    ],
+    [
+     "=",
+     "as well as damage to our brand and reputation, reduced demand for our products or other negative impacts on our business and operations."
+    ],
+    [
+     "-",
+     "While we monitor a broad range of corporate responsibility matters, we cannot be certain that we will manage such matters successfully, or that we will successfully meet the expectations of investors, employees, consumers, governments and other stakeholders."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Excerpts show a shift from specific sensitivities to differing stakeholder views on responsible business practices.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri49",
+   "material": true,
+   "category": "REMOVED_RISK",
+   "severity": 2,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "Removed specific post-marketing study disclosures for COVID-19 vaccine EUAs",
+   "takeaway": "Pfizer removed specific risk disclosures regarding post-observational safety studies tied to previous COVID-19 vaccine emergency use authorizations.",
+   "evidence_quote": "The terms of our EUA for Comirnaty require that we conduct post-observational studies to evaluate the association",
+   "evidence_side": "old",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "removed",
+   "flags": [],
+   "old": "The terms of our EUA for Comirnaty require that we conduct post-observational studies to evaluate the association between the Pfizer-BioNTech COVID-19 Vaccine (Original monovalent), Pfizer-BioNTech COVID-19 Vaccine, Bivalent, and the Pfizer-BioNTech COVID-19 Vaccine (2023-2024 Formula), and a pre-specified list of adverse events of special interest, including myocarditis and pericarditis, along with deaths and hospitalizations, and severe COVID-19. The required study populations include individuals specified in our September 2023 authorization letter (reissued) as well as populations of interest, such as healthcare workers, pregnant women, immunocompromised individuals and subpopulations with specific comorbidities. Additionally, in relation to the FDA approval for Comirnaty, we are required to complete certain post marketing study requirements and commitments through 2024 and beyond.",
+   "new": "",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "The paragraph detailing specific COVID-19 vaccine post-observational study requirements was completely removed.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri16",
+   "material": true,
+   "category": "ESCALATED",
+   "severity": 2,
+   "impact": "REVENUE",
+   "headline": "Expanded counterfeit risks to oncology and compounded medicines",
+   "takeaway": "Pfizer noted broader risks from compounded medicines, oncology portfolio targeting, and competitor products.",
+   "evidence_quote": "The prevalence of counterfeit medicines is an industry-wide issue due to a variety of factors, including the adoption of e-commerce and the proliferation of heavily marketed compounded medicines.",
+   "evidence_side": "new",
+   "old_quote": "The prevalence of counterfeit medicines is an industry-wide issue due to a variety of factors, including the adoption of e-commerce.",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
+   "old": "Our reputation, in-line and pipeline portfolios render our medicines and vaccines prime targets for counterfeiters. Counterfeits pose a significant risk to patient health and safety because of the conditions under which they are manufactured-often in unregulated, unlicensed, uninspected, and unsanitary sites-as well as the lack of regulation of their contents. Failure to mitigate this threat could adversely impact consumers who use our products, potentially causing them harm. This situation, in turn, may result in the loss of patient confidence in the Pfizer name and in the integrity of our medicines and vaccines, and potentially impact our business through lost sales, product recalls, and possible litigation. The prevalence of counterfeit medicines is an industry-wide issue due to a variety of factors, including the adoption of e-commerce. As consumers increasingly turn to the internet as a source for many products including medicines, they are at the same time increasingly exposed to fake medicines via the internet as criminals increasingly distribute counterfeit and substandard medicines through \"rogue\" online pharmacies. The internet exposes patients to greater risk as it is a preferred vehicle for dangerous counterfeit offers and scams that target unsuspecting consumers. Traffic to these generally deceptive pharmacy sites is largely driven by misplaced trust in sophisticated internet retailers and social media offers coupled with the convenience e-commerce affords consumers. Counterfeiters generally target any medicine or vaccine boasting strong demand and we have observed heightened counterfeit and fraud attempts to our internal medicine portfolio, as well as products utilized in the treatment of COVID-19.",
+   "new": "Our reputation, in-line and pipeline portfolios render our medicines and vaccines prime targets for counterfeiters. Counterfeits pose a significant risk to patient health and safety because of the conditions under which they are manufactured-often in unregulated, unlicensed, uninspected, and unsanitary sites-as well as the lack of regulation of their contents. Failure to mitigate this threat could adversely impact consumers who use our products, potentially causing them harm. This situation, in turn, may result in the loss of patient confidence in the Pfizer name and in the integrity of our medicines and vaccines, and potentially impact our business through lost sales, product recalls, and possible litigation. The prevalence of counterfeit medicines is an industry-wide issue due to a variety of factors, including the adoption of e-commerce and the proliferation of heavily marketed compounded medicines. As consumers increasingly turn to the internet as a source for many products including medicines, they are at the same time increasingly exposed to fake medicines via the internet as criminals increasingly distribute counterfeit and substandard medicines through \"rogue\" online pharmacies. The internet exposes patients to greater risk as it is a preferred vehicle for dangerous counterfeit offers and scams that target unsuspecting consumers. Traffic to these generally deceptive pharmacy sites is largely driven by misplaced trust in sophisticated internet retailers and social media offers coupled with the convenience e-commerce affords consumers. Counterfeiters generally target any medicine or vaccine boasting strong demand and we have observed heightened counterfeit and fraud attempts to our internal medicine portfolio, our oncology portfolio, as well as products utilized in the treatment of COVID-19 and competitor products in therapeutic areas where we are conducting R&D.",
+   "diff_ops": [
+    [
+     "=",
+     "Our reputation, in-line and pipeline portfolios render our medicines and vaccines prime targets for counterfeiters. Counterfeits pose a significant risk to patient health and safety because of the conditions under which they are manufactured-often in unregulated, unlicensed, uninspected, and unsanitary sites-as well as the lack of regulation of their contents. Failure to mitigate this threat could adversely impact consumers who use our products, potentially causing them harm. This situation, in turn, may result in the loss of patient confidence in the Pfizer name and in the integrity of our medicines and vaccines, and potentially impact our business through lost sales, product recalls, and possible litigation. The prevalence of counterfeit medicines is an industry-wide issue due to a variety of factors, including the adoption of"
+    ],
+    [
+     "-",
+     "e-commerce."
+    ],
+    [
+     "+",
+     "e-commerce and the proliferation of heavily marketed compounded medicines."
+    ],
+    [
+     "=",
+     "As consumers increasingly turn to the internet as a source for many products including medicines, they are at the same time increasingly exposed to fake medicines via the internet as criminals increasingly distribute counterfeit and substandard medicines through \"rogue\" online pharmacies. The internet exposes patients to greater risk as it is a preferred vehicle for dangerous counterfeit offers and scams that target unsuspecting consumers. Traffic to these generally deceptive pharmacy sites is largely driven by misplaced trust in sophisticated internet retailers and social media offers coupled with the convenience e-commerce affords consumers. Counterfeiters generally target any medicine or vaccine boasting strong demand and we have observed heightened counterfeit and fraud attempts to our internal medicine portfolio,"
+    ],
+    [
+     "+",
+     "our oncology portfolio,"
+    ],
+    [
+     "=",
+     "as well as products utilized in the treatment of"
+    ],
+    [
+     "-",
+     "COVID-19."
+    ],
+    [
+     "+",
+     "COVID-19 and competitor products in therapeutic areas where we are conducting R&D."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Excerpts show exact additions regarding compounded medicines, oncology portfolio, and competitor R&D products.",
+   "category_ok": true
+  }
+ ],
+ "complete": true,
+ "tokens": {
+  "input": 43316,
+  "output": 8068,
+  "llm_calls": 11
+ },
+ "generated_at": "2026-12-01 22:00:30 UTC",
+ "trace": [
+  {
+   "agent": "Fetcher",
+   "action": "Resolve ticker to SEC CIK",
+   "status": "ok",
+   "started": 1796162402.9073694,
+   "ms": 100,
+   "detail": "PFIZER INC (CIK 0000078003)",
+   "meta": {},
+   "t_offset_ms": 0
+  },
+  {
+   "agent": "Fetcher",
+   "action": "Locate the two latest 10-K filings",
+   "status": "ok",
+   "started": 1796162403.0081918,
+   "ms": 11,
+   "detail": "10-K filed 2026-02-26 vs 10-K filed 2025-02-27",
+   "meta": {},
+   "t_offset_ms": 100
+  },
+  {
+   "agent": "Fetcher",
+   "action": "Download filings from EDGAR (rate-limited, cached)",
+   "status": "ok",
+   "started": 1796162403.0201526,
+   "ms": 90,
+   "detail": "5100 KB + 5213 KB",
+   "meta": {},
+   "t_offset_ms": 112
+  },
+  {
+   "agent": "Extractor",
+   "action": "Isolate Item 1A Risk Factors and Item 7 MD&A",
+   "status": "warn",
+   "started": 1796162403.1104167,
+   "ms": 8488,
+   "detail": "Risk Factors 87->93 paragraphs, MD&A 0->0 paragraphs (SECTION_UNAVAILABLE: MD&A not found in one filing; not compared)",
+   "meta": {},
+   "t_offset_ms": 203
+  },
+  {
+   "agent": "Differ",
+   "action": "Align paragraphs, find edits incl. small high-signal ones",
+   "status": "ok",
+   "started": 1796162411.5992134,
+   "ms": 407,
+   "detail": "Risk Factors: +10 / -4 / ~37; MD&A: +0 / -0 / ~0; top 42 sent to Analyst (4 via high-signal triggers)",
+   "meta": {},
+   "t_offset_ms": 8692
+  },
+  {
+   "agent": "Analyst",
+   "action": "Classify 42 changes with Gemini (structured JSON)",
+   "status": "ok",
+   "started": 1796162412.0071685,
+   "ms": 9388,
+   "detail": "42 raw findings from 7 batches; models: gemini-3.5-flash-lite x7; 36,001 tokens",
+   "meta": {},
+   "t_offset_ms": 9099
+  },
+  {
+   "agent": "Analyst",
+   "action": "batch ri17..ri50: 6 findings",
+   "status": "ok",
+   "started": 1796162414.92519,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 12017
+  },
+  {
+   "agent": "Analyst",
+   "action": "batch ri24..ri48: 6 findings",
+   "status": "ok",
+   "started": 1796162415.2012231,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 12294
+  },
+  {
+   "agent": "Analyst",
+   "action": "batch ri18..ri15: 6 findings",
+   "status": "ok",
+   "started": 1796162415.606956,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 12699
+  },
+  {
+   "agent": "Analyst",
+   "action": "batch ri2..ri42: 6 findings",
+   "status": "ok",
+   "started": 1796162417.2807808,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 14373
+  },
+  {
+   "agent": "Analyst",
+   "action": "gemini-3.5-flash-lite returned 429, retrying in 1.5s",
+   "status": "warn",
+   "started": 1796162417.341102,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 14433
+  },
+  {
+   "agent": "Analyst",
+   "action": "batch ri34..ri27: 6 findings",
+   "status": "ok",
+   "started": 1796162417.683616,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 14776
+  },
+  {
+   "agent": "Analyst",
+   "action": "batch ri25..ri11: 6 findings",
+   "status": "ok",
+   "started": 1796162417.7563004,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 14849
+  },
+  {
+   "agent": "Analyst",
+   "action": "batch ri28..ri12: 6 findings",
+   "status": "ok",
+   "started": 1796162421.3878212,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 18480
+  },
+  {
+   "agent": "Verifier",
+   "action": "Ground every claim in verbatim filing text",
+   "status": "ok",
+   "started": 1796162421.396074,
+   "ms": 17,
+   "detail": "kept 25 of 42; dropped 17 (immaterial (analyst): 14, quote not found verbatim (hallucination guard): 3)",
+   "meta": {},
+   "t_offset_ms": 18488
+  },
+  {
+   "agent": "Checker",
+   "action": "Second Gemini pass: does the evidence support each takeaway?",
+   "status": "ok",
+   "started": 1796162421.4132411,
+   "ms": 8810,
+   "detail": "supported 25, partly 0, unsupported 0 (dropped)",
+   "meta": {},
+   "t_offset_ms": 18506
+  },
+  {
+   "agent": "Checker",
+   "action": "gemini-3.5-flash-lite returned 429, retrying in 1.5s",
+   "status": "ok",
+   "started": 1796162422.220477,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 19313
+  },
+  {
+   "agent": "Checker",
+   "action": "gemini-3.5-flash-lite returned 429, retrying in 1.5s",
+   "status": "ok",
+   "started": 1796162422.2247438,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 19317
+  },
+  {
+   "agent": "Checker",
+   "action": "checked 8 takeaways via gemini-3.5-flash-lite",
+   "status": "ok",
+   "started": 1796162424.2856863,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 21378
+  },
+  {
+   "agent": "Checker",
+   "action": "gemini-3.5-flash-lite returned 429, retrying in 3.0s",
+   "status": "ok",
+   "started": 1796162424.574791,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 21667
+  },
+  {
+   "agent": "Checker",
+   "action": "gemini-3.5-flash-lite returned 429, retrying in 3.0s",
+   "status": "ok",
+   "started": 1796162424.7932088,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 21886
+  },
+  {
+   "agent": "Checker",
+   "action": "checked 1 takeaways via gemini-3.5-flash-lite",
+   "status": "ok",
+   "started": 1796162425.0118835,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 22104
+  },
+  {
+   "agent": "Checker",
+   "action": "gemini-3.5-flash-lite unavailable (429), falling back to next model",
+   "status": "ok",
+   "started": 1796162428.4404762,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 25533
+  },
+  {
+   "agent": "Checker",
+   "action": "checked 8 takeaways via gemini-3.5-flash-lite",
+   "status": "ok",
+   "started": 1796162430.143897,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 27236
+  },
+  {
+   "agent": "Checker",
+   "action": "checked 8 takeaways via gemini-3.1-flash-lite",
+   "status": "ok",
+   "started": 1796162430.222378,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 27315
+  },
+  {
+   "agent": "Reporter",
+   "action": "Assemble report and cache it",
+   "status": "ok",
+   "started": 1796162430.224038,
+   "ms": 0,
+   "detail": "25 findings",
+   "meta": {},
+   "t_offset_ms": 27316
+  }
+ ],
+ "elapsed_s": 27.3
+}

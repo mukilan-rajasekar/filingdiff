@@ -1,5 +1,6 @@
 {
  "ticker": "NVDA",
+ "version": 2,
  "company": "NVIDIA CORP",
  "cik": "0001045810",
  "filings": {
@@ -20,320 +21,1031 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm"
   }
  },
+ "sections_unavailable": [],
  "diff_stats": {
   "risk_factors": {
    "old_paragraphs": 205,
    "new_paragraphs": 220,
-   "unchanged": 173,
-   "modified": 18,
+   "unchanged": 161,
+   "modified": 30,
    "added": 29,
    "removed": 14,
+   "flagged_small_edits": 0,
+   "section_found": true,
    "candidates_sent": 30
   },
   "mdna": {
    "old_paragraphs": 89,
    "new_paragraphs": 87,
-   "unchanged": 40,
-   "modified": 21,
+   "unchanged": 37,
+   "modified": 24,
    "added": 26,
    "removed": 28,
+   "flagged_small_edits": 1,
+   "section_found": true,
    "candidates_sent": 12
   }
  },
  "candidates": [
   {
-   "id": "ri61",
-   "section": "risk_factors",
-   "kind": "removed",
-   "score": 380.0,
-   "preview": "Given the increasing strategic importance of AI and rising geopolitical tensions, the USG has changed and may again change the export control rules at any time "
-  },
-  {
-   "id": "ri60",
-   "section": "risk_factors",
-   "kind": "removed",
-   "score": 350.0,
-   "preview": "Following these 2022 export controls, we transitioned some operations, including certain testing, validation, and supply and distribution operations out of Chin"
-  },
-  {
-   "id": "ri32",
-   "section": "risk_factors",
-   "kind": "added",
-   "score": 280.0,
-   "preview": "The export controls applicable to China are complex and address a variety of parameters, including the total processing performance of a chip, the \"performance "
-  },
-  {
-   "id": "ri38",
-   "section": "risk_factors",
-   "kind": "added",
-   "score": 271.1,
-   "preview": "For example, the USG already imposed license conditions that limit the ability of foreign firms to create and offer as a service large-scale GPU clusters, such "
-  },
-  {
-   "id": "ri16",
-   "section": "risk_factors",
-   "kind": "modified",
-   "score": 227.2,
-   "preview": "We acquire and invest in businesses that offer products, services and technologies that we believe will help expand or enhance our strategic objectives. Acquisi"
-  },
-  {
-   "id": "ri17",
-   "section": "risk_factors",
-   "kind": "added",
-   "score": 213.2,
-   "preview": "Our investments in companies could create volatility and fluctuations in our results. These investments may generate realized and unrealized gains or losses and"
-  },
-  {
-   "id": "ri46",
-   "section": "risk_factors",
-   "kind": "modified",
-   "score": 210.0,
-   "preview": "Additionally, restrictions imposed by the Chinese government on the duration of gaming activities and access to games may adversely affect our Gaming revenue, a"
-  },
-  {
-   "id": "ri8",
-   "section": "risk_factors",
-   "kind": "added",
-   "score": 186.2,
-   "preview": "The availability of data centers, energy, and capital to support the buildout of NVIDIA AI infrastructure by our customers and partners is crucial, and any shor"
-  },
-  {
-   "id": "ri42",
-   "section": "risk_factors",
-   "kind": "added",
-   "score": 168.2,
-   "preview": "Export controls have and are likely in the future to have a disproportionate impact on NVIDIA and may disadvantage us against certain of our competitors that se"
-  },
-  {
-   "id": "ri40",
-   "section": "risk_factors",
-   "kind": "added",
-   "score": 168.0,
-   "preview": "The USG already imposed export controls restricting certain gaming GPUs, and if the USG expands such controls to restrict additional gaming products, it may dis"
-  },
-  {
-   "id": "ri49",
-   "section": "risk_factors",
-   "kind": "removed",
-   "score": 162.8,
-   "preview": "During the third quarter of fiscal year 2023, the USG announced export restrictions and export licensing requirements targeting China's semiconductor and superc"
-  },
-  {
-   "id": "ri44",
-   "section": "risk_factors",
-   "kind": "added",
-   "score": 161.6,
-   "preview": "The increasingly complex export controls impose complex and burdensome compliance obligations on our partners, suppliers, and customers. While we seek to strict"
-  },
-  {
    "id": "ri43",
    "section": "risk_factors",
    "kind": "added",
-   "score": 160.9,
-   "preview": "As a result, export controls have in the past and may in the future negatively impact demand for our products and services not only in China, but also in other "
+   "score": 340.0,
+   "flags": [
+    "red_flag"
+   ],
+   "preview": "The export controls applicable to China are complex and address a variety of parameters, including the total processing performance of a chip, the \"performance "
   },
   {
-   "id": "ri35",
-   "section": "risk_factors",
-   "kind": "added",
-   "score": 148.2,
-   "preview": "In May 2025, the USG announced that it would rescind the AI Diffusion IFR and implement a replacement rule. The scope, timing, and requirements of the forthcomi"
-  },
-  {
-   "id": "ri22",
-   "section": "risk_factors",
-   "kind": "added",
-   "score": 146.0,
-   "preview": "We have entered and may in the future enter into commercial arrangements, including long-term capacity purchase obligations and financial guarantees, and have b"
-  },
-  {
-   "id": "ri24",
+   "id": "ri57",
    "section": "risk_factors",
    "kind": "modified",
-   "score": 133.0,
-   "preview": "Increasing use of economic sanctions and export controls has impacted and may in the future impact demand for our products or services, negatively impacting our"
+   "score": 312.0,
+   "flags": [
+    "red_flag"
+   ],
+   "preview": "Additionally, restrictions imposed by the Chinese government on the duration of gaming activities and access to games may adversely affect our Gaming revenue, a"
   },
   {
-   "id": "ri5",
+   "id": "ri10",
    "section": "risk_factors",
    "kind": "added",
-   "score": 125.0,
-   "preview": "We have entered into an intellectual property license arrangement with Groq, Inc., or Groq, that required significant, nonrefundable payments. Successfully inco"
-  },
-  {
-   "id": "ri30",
-   "section": "risk_factors",
-   "kind": "added",
-   "score": 123.5,
-   "preview": "In February 2026, the USG granted a license that would allow us to ship small amounts of H200 products to specific China-based customers. To date, we have not g"
-  },
-  {
-   "id": "ri20",
-   "section": "risk_factors",
-   "kind": "modified",
-   "score": 123.2,
-   "preview": "We have experienced periods where we receive a significant amount of our revenue from a limited number of customers, and this trend may continue. For fiscal yea"
-  },
-  {
-   "id": "ri51",
-   "section": "risk_factors",
-   "kind": "removed",
-   "score": 120.6,
-   "preview": "On January 15, 2025, the USG published the \"AI Diffusion\" IFR in the Federal Register. After a 120-day delayed compliance period, the IFR will, unless modified,"
-  },
-  {
-   "id": "ri28",
-   "section": "risk_factors",
-   "kind": "added",
-   "score": 115.7,
-   "preview": "In April 2025, the USG informed us that it requires a license for export to China (including Hong Kong and Macau) and D:5 countries, or to companies headquarter"
-  },
-  {
-   "id": "ri37",
-   "section": "risk_factors",
-   "kind": "added",
-   "score": 114.5,
-   "preview": "Given the increasing strategic importance of AI and rising geopolitical tensions, the USG has changed and may again change the export control rules at any time "
-  },
-  {
-   "id": "ri36",
-   "section": "risk_factors",
-   "kind": "modified",
-   "score": 113.1,
-   "preview": "Our competitive position has been harmed by export controls, and our competitive position and future results will be further harmed, over the long term, if the "
-  },
-  {
-   "id": "ri12",
-   "section": "risk_factors",
-   "kind": "modified",
-   "score": 110.4,
-   "preview": "In general, if a product liability claim regarding any of our products is brought against us, even if the alleged damage is due to the actions or inactions of a"
-  },
-  {
-   "id": "ri9",
-   "section": "risk_factors",
-   "kind": "modified",
-   "score": 96.0,
-   "preview": "Challenges in estimating demand could become more pronounced or volatile in the future on both a global and regional basis. Extended lead times may occur if we "
-  },
-  {
-   "id": "ri11",
-   "section": "risk_factors",
-   "kind": "added",
-   "score": 88.5,
-   "preview": "We are increasing our U.S.-based manufacturing and investing in specialized equipment and processes to support domestic production. We may experience delays or "
-  },
-  {
-   "id": "ri34",
-   "section": "risk_factors",
-   "kind": "added",
-   "score": 85.8,
-   "preview": "In January 2025, the USG published the AI Diffusion IFR in the Federal Register. The IFR would have imposed a worldwide licensing requirement on our data center"
-  },
-  {
-   "id": "ri50",
-   "section": "risk_factors",
-   "kind": "removed",
-   "score": 84.6,
-   "preview": "On October 23, 2023, the USG informed us that the licensing requirements were effective immediately for shipments of our A100, A800, H100, H800, and L40S produc"
+   "score": 248.0,
+   "flags": [],
+   "preview": "The availability of data centers, energy, and capital to support the buildout of NVIDIA AI infrastructure by our customers and partners is crucial, and any shor"
   },
   {
    "id": "ri29",
    "section": "risk_factors",
    "kind": "added",
-   "score": 84.5,
+   "score": 228.0,
+   "flags": [
+    "red_flag"
+   ],
+   "preview": "We have entered and may in the future enter into commercial arrangements, including long-term capacity purchase obligations and financial guarantees, and have b"
+  },
+  {
+   "id": "ri73",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 198.4,
+   "flags": [],
+   "preview": "Given the increasing strategic importance of AI and rising geopolitical tensions, the USG has changed and may again change the export control rules at any time "
+  },
+  {
+   "id": "ri51",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 192.0,
+   "flags": [],
+   "preview": "The USG already imposed export controls restricting certain gaming GPUs, and if the USG expands such controls to restrict additional gaming products, it may dis"
+  },
+  {
+   "id": "ri55",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 192.0,
+   "flags": [],
+   "preview": "The increasingly complex export controls impose complex and burdensome compliance obligations on our partners, suppliers, and customers. While we seek to strict"
+  },
+  {
+   "id": "ri72",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 176.0,
+   "flags": [],
+   "preview": "Following these 2022 export controls, we transitioned some operations, including certain testing, validation, and supply and distribution operations out of Chin"
+  },
+  {
+   "id": "ri17",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 164.0,
+   "flags": [],
+   "preview": "In general, if a product liability claim regarding any of our products is brought against us, even if the alleged damage is due to the actions or inactions of a"
+  },
+  {
+   "id": "ri49",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 164.0,
+   "flags": [],
+   "preview": "For example, the USG already imposed license conditions that limit the ability of foreign firms to create and offer as a service large-scale GPU clusters, such "
+  },
+  {
+   "id": "ri53",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 164.0,
+   "flags": [],
+   "preview": "Export controls have and are likely in the future to have a disproportionate impact on NVIDIA and may disadvantage us against certain of our competitors that se"
+  },
+  {
+   "id": "ri54",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 164.0,
+   "flags": [],
+   "preview": "As a result, export controls have in the past and may in the future negatively impact demand for our products and services not only in China, but also in other "
+  },
+  {
+   "id": "ri48",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 161.9,
+   "flags": [],
+   "preview": "Given the increasing strategic importance of AI and rising geopolitical tensions, the USG has changed and may again change the export control rules at any time "
+  },
+  {
+   "id": "ri35",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 143.5,
+   "flags": [],
+   "preview": "Increasing use of economic sanctions and export controls has impacted and may in the future impact demand for our products or services, negatively impacting our"
+  },
+  {
+   "id": "ri11",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 139.2,
+   "flags": [],
+   "preview": "Challenges in estimating demand could become more pronounced or volatile in the future on both a global and regional basis. Extended lead times may occur if we "
+  },
+  {
+   "id": "ri24",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 136.0,
+   "flags": [],
+   "preview": "Our investments in companies could create volatility and fluctuations in our results. These investments may generate realized and unrealized gains or losses and"
+  },
+  {
+   "id": "ri39",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 136.0,
+   "flags": [],
+   "preview": "In April 2025, the USG informed us that it requires a license for export to China (including Hong Kong and Macau) and D:5 countries, or to companies headquarter"
+  },
+  {
+   "id": "ri41",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 136.0,
+   "flags": [],
+   "preview": "In February 2026, the USG granted a license that would allow us to ship small amounts of H200 products to specific China-based customers. To date, we have not g"
+  },
+  {
+   "id": "ri46",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 136.0,
+   "flags": [],
+   "preview": "In May 2025, the USG announced that it would rescind the AI Diffusion IFR and implement a replacement rule. The scope, timing, and requirements of the forthcomi"
+  },
+  {
+   "id": "ri47",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 132.6,
+   "flags": [],
+   "preview": "Our competitive position has been harmed by export controls, and our competitive position and future results will be further harmed, over the long term, if the "
+  },
+  {
+   "id": "ri1",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 132.2,
+   "flags": [
+    "signal"
+   ],
+   "preview": "\u2022Product, system security and data protection incidents or breaches, as well as cyber-attacks could disrupt our operations and adversely affect our financial co"
+  },
+  {
+   "id": "ri32",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 131.0,
+   "flags": [
+    "numeric_guidance"
+   ],
+   "preview": "Governments and regulators are also considering, and in certain cases, have imposed restrictions on the hardware, software, and systems used to develop frontier"
+  },
+  {
+   "id": "ri22",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 126.0,
+   "flags": [
+    "signal"
+   ],
+   "preview": "Our business and those of our suppliers and customers is subject to sustainability-related laws, regulations and lawsuits. New or proposed regulations relating "
+  },
+  {
+   "id": "ri13",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 125.0,
+   "flags": [],
+   "preview": "We are increasing our U.S.-based manufacturing and investing in specialized equipment and processes to support domestic production. We may experience delays or "
+  },
+  {
+   "id": "ri52",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 114.8,
+   "flags": [],
+   "preview": "Export controls restricting our ability to sell data center GPUs may also negatively impact demand for our networking products used in servers containing our GP"
+  },
+  {
+   "id": "ri6",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 113.9,
+   "flags": [],
+   "preview": "We entered into multi-year cloud service agreements to support our research and development activities. The timing and availability of these cloud services have"
+  },
+  {
+   "id": "ri45",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 112.2,
+   "flags": [],
+   "preview": "In January 2025, the USG published the AI Diffusion IFR in the Federal Register. The IFR would have imposed a worldwide licensing requirement on our data center"
+  },
+  {
+   "id": "ri40",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 110.5,
+   "flags": [],
    "preview": "In August 2025, the USG granted licenses that would allow us to ship certain H20 products to certain China-based customers. We generated approximately $60 milli"
   },
   {
-   "id": "ri25",
+   "id": "ri63",
    "section": "risk_factors",
-   "kind": "added",
-   "score": 83.9,
-   "preview": "In August 2022, the USG announced export restrictions and export licensing requirements targeting China's semiconductor and supercomputing industries. These res"
-  },
-  {
-   "id": "md51",
-   "section": "mdna",
    "kind": "removed",
-   "score": 350.0,
-   "preview": "Product transitions are complex and we often ship both new and prior architecture products simultaneously as our channel partners prepare to ship and support ne"
+   "score": 108.8,
+   "flags": [],
+   "preview": "On January 15, 2025, the USG published the \"AI Diffusion\" IFR in the Federal Register. After a 120-day delayed compliance period, the IFR will, unless modified,"
   },
   {
-   "id": "md58",
-   "section": "mdna",
-   "kind": "removed",
-   "score": 326.8,
-   "preview": "Our competitive position has been harmed by the existing export controls, and our competitive position and future results may be further harmed, over the long t"
-  },
-  {
-   "id": "md54",
-   "section": "mdna",
-   "kind": "removed",
-   "score": 196.0,
-   "preview": "In October 2023, the USG announced new and updated licensing requirements that became effective in our fourth quarter of fiscal year 2024 for exports to China a"
-  },
-  {
-   "id": "md55",
-   "section": "mdna",
-   "kind": "removed",
-   "score": 192.0,
-   "preview": "We expanded our Data Center product portfolio to offer new solutions, including those for which the USG does not require a license or advance notice before each"
-  },
-  {
-   "id": "md4",
-   "section": "mdna",
-   "kind": "added",
-   "score": 188.8,
-   "preview": "We continue to execute Data Center compute product introductions, bringing new advanced architectures on a one-year product cadence, including our Rubin platfor"
+   "id": "ri23",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 108.0,
+   "flags": [],
+   "preview": "We acquire and invest in businesses that offer products, services and technologies that we believe will help expand or enhance our strategic objectives. Acquisi"
   },
   {
    "id": "md3",
    "section": "mdna",
    "kind": "added",
-   "score": 188.1,
+   "score": 248.0,
+   "flags": [],
    "preview": "The availability of data centers, energy, and capital to support the buildout of NVIDIA AI infrastructure by our customers and partners is crucial, and any shor"
   },
   {
-   "id": "md49",
+   "id": "md12",
+   "section": "mdna",
+   "kind": "added",
+   "score": 215.9,
+   "flags": [
+    "red_flag"
+   ],
+   "preview": "\u2022To support the build-out of complex datacenter infrastructures, we enter into commercial arrangements, including guarantees with partners. We provided $3.5 bil"
+  },
+  {
+   "id": "md61",
    "section": "mdna",
    "kind": "removed",
-   "score": 179.2,
+   "score": 198.4,
+   "flags": [],
+   "preview": "Our competitive position has been harmed by the existing export controls, and our competitive position and future results may be further harmed, over the long t"
+  },
+  {
+   "id": "md4",
+   "section": "mdna",
+   "kind": "added",
+   "score": 192.0,
+   "flags": [],
+   "preview": "We continue to execute Data Center compute product introductions, bringing new advanced architectures on a one-year product cadence, including our Rubin platfor"
+  },
+  {
+   "id": "md52",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 176.0,
+   "flags": [],
    "preview": "We continue to increase our supply and capacity purchases with existing and new suppliers to support our demand projections and increasing complexity of our dat"
   },
   {
-   "id": "md60",
+   "id": "md54",
    "section": "mdna",
    "kind": "removed",
-   "score": 148.5,
-   "preview": "We are monitoring the impact of the geopolitical conflict in and around Israel on our operations, including the health and safety of our approximately 4,700 emp"
+   "score": 176.0,
+   "flags": [],
+   "preview": "Product transitions are complex and we often ship both new and prior architecture products simultaneously as our channel partners prepare to ship and support ne"
   },
   {
-   "id": "md6",
+   "id": "md46",
    "section": "mdna",
    "kind": "added",
-   "score": 123.5,
-   "preview": "In February 2026, the USG granted a license that would allow us to ship small amounts of H200 products to specific China-based customers. To date, we have not g"
-  },
-  {
-   "id": "md56",
-   "section": "mdna",
-   "kind": "removed",
-   "score": 120.6,
-   "preview": "On January 15, 2025, the USG published the \"AI Diffusion\" IFR in the Federal Register. After a 120-day delayed compliance period, the IFR will, unless modified,"
-  },
-  {
-   "id": "md43",
-   "section": "mdna",
-   "kind": "added",
-   "score": 120.3,
+   "score": 164.0,
+   "flags": [],
    "preview": "From January 26, 2026 through February 20, 2026, we repurchased 8 million shares for $1.5 billion pursuant to a pre-established trading plan. We may execute rep"
+  },
+  {
+   "id": "md8",
+   "section": "mdna",
+   "kind": "added",
+   "score": 163.2,
+   "flags": [],
+   "preview": "While currently our supply chain is mainly concentrated in Asia, we are expanding into the U.S. and Latin America. These moves are expected to strengthen our su"
+  },
+  {
+   "id": "md37",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 155.0,
+   "flags": [
+    "date_shift"
+   ],
+   "preview": "Our effective tax rates for fiscal years 2026 and 2025 were lower than the U.S. federal statutory rate of 21.0% primarily due to tax benefits from FDDEI, stock-"
+  },
+  {
+   "id": "md58",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 153.6,
+   "flags": [],
+   "preview": "We expanded our Data Center product portfolio to offer new solutions, including those for which the USG does not require a license or advance notice before each"
+  },
+  {
+   "id": "md50",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 137.0,
+   "flags": [
+    "date_shift"
+   ],
+   "preview": "Unrecognized tax benefits of $4.0 billion, which includes related interest and penalties of $374 million, were recorded in non-current income tax payable at the"
   },
   {
    "id": "md5",
    "section": "mdna",
    "kind": "added",
-   "score": 114.4,
+   "score": 136.0,
+   "flags": [],
    "preview": "In April 2025, the USG informed us that a license is required for exports of our H20 product into the China market. As a result of these requirements, we incurr"
+  }
+ ],
+ "not_sent": [
+  {
+   "id": "ri50",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 102.0,
+   "flags": [],
+   "preview": "Open-source foundation models are rapidly growing in popularity with developers worldwide. Any regulatory control or other restriction that limits our ability to provide products and services that sup"
+  },
+  {
+   "id": "ri36",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 98.6,
+   "flags": [],
+   "preview": "In August 2022, the USG announced export restrictions and export licensing requirements targeting China's semiconductor and supercomputing industries. These restrictions impacted exports of certain ch"
+  },
+  {
+   "id": "ri42",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 92.2,
+   "flags": [],
+   "preview": "In the event that we are able to sell licensed products into the China market, we may not be able to pass along all or any of the tariff to our customers, and may be subject to litigation, increased c"
+  },
+  {
+   "id": "ri61",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 86.4,
+   "flags": [],
+   "preview": "During the third quarter of fiscal year 2023, the USG announced export restrictions and export licensing requirements targeting China's semiconductor and supercomputing industries. These restrictions "
+  },
+  {
+   "id": "ri62",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 86.4,
+   "flags": [],
+   "preview": "On October 23, 2023, the USG informed us that the licensing requirements were effective immediately for shipments of our A100, A800, H100, H800, and L40S products (removing the grace period granted by"
+  },
+  {
+   "id": "ri5",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 80.0,
+   "flags": [],
+   "preview": "We have entered into an intellectual property license arrangement with Groq, Inc., or Groq, that required significant, nonrefundable payments. Successfully incorporating the licensed technology into o"
+  },
+  {
+   "id": "ri27",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 80.0,
+   "flags": [],
+   "preview": "We have experienced periods where we receive a significant amount of our revenue from a limited number of customers, and this trend may continue. For fiscal year 2026, sales to one direct customer rep"
+  },
+  {
+   "id": "ri65",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 75.6,
+   "flags": [],
+   "preview": "The AI Diffusion IFR would divide the world into three tiers, relegating most countries to \"Tier 2\" status. The AI Diffusion IFR would confer special benefits on select \"Universal Verified End Users\","
+  },
+  {
+   "id": "ri33",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 73.1,
+   "flags": [],
+   "preview": "Such restrictions could include additional unilateral or multilateral export controls on certain products or technology, including but not limited to AI technologies. As geopolitical tensions have inc"
+  },
+  {
+   "id": "ri66",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 72.4,
+   "flags": [],
+   "preview": "The AI Diffusion IFR would reduce the market for U.S.-designed and manufactured computing products and services, by expressly limiting exports, reexports, and transfers of covered products to Tier 2 c"
+  },
+  {
+   "id": "ri71",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 70.7,
+   "flags": [],
+   "preview": "The AI Diffusion IFR's licensing requirement could impact our ability to complete development of products in a timely manner, support existing customers using covered products, or supply customers wit"
+  },
+  {
+   "id": "ri69",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 64.0,
+   "flags": [],
+   "preview": "The AI Diffusion IFR would increase our and our customers' costs of doing business, creating compliance challenges and risks, and impact our supply and distribution chains, which will be subject to ne"
+  },
+  {
+   "id": "ri67",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 62.6,
+   "flags": [],
+   "preview": "The AI Diffusion IFR would limit access to the market for IT services and computing infrastructure, by favoring a select number of government-approved firms that achieve UVEU status. UVEUs may choose "
+  },
+  {
+   "id": "ri70",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 61.4,
+   "flags": [],
+   "preview": "The AI Diffusion IFR would expose U.S. providers and the U.S. industry to an enhanced risk of retaliation from other countries, in the form of tariffs, import/export controls, or other regulatory acti"
+  },
+  {
+   "id": "ri56",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 59.4,
+   "flags": [],
+   "preview": "In addition to export controls, the USG may impose restrictions on the import and sale of products that incorporate technologies developed or manufactured in whole or in part in China. For example, th"
+  },
+  {
+   "id": "ri44",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 39.2,
+   "flags": [],
+   "preview": "In addition to controls targeting D:1, D:4 and D:5 countries, the USG has also imposed worldwide export controls impacting our products, and may impose additional controls in the future."
+  },
+  {
+   "id": "ri64",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 39.2,
+   "flags": [],
+   "preview": "Unless a license exception is available, the worldwide licensing requirements will apply to the following NVIDIA products, and any others we develop that meet the characteristics of 3A090.a or 4A090.a"
+  },
+  {
+   "id": "ri68",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 36.1,
+   "flags": [],
+   "preview": "The AI Diffusion IFR would encourage our customers to invest in alternatives that are not affected by USG regulations, including foreign competition."
+  },
+  {
+   "id": "ri37",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 35.0,
+   "flags": [],
+   "preview": "In July 2023, the USG also informed us of an additional licensing requirement for a subset of A100 and H100 products destined to certain customers and other regions, including some countries in the Mi"
+  },
+  {
+   "id": "ri16",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 33.8,
+   "flags": [],
+   "preview": "Undiscovered vulnerabilities in our products or services could result in loss of data or intangible property, or expose our customers to unscrupulous third parties who develop and deploy malicious sof"
+  },
+  {
+   "id": "ri25",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 33.0,
+   "flags": [],
+   "preview": "We are finalizing an investment and partnership agreement with OpenAI. There is no assurance that we will enter into an investment and partnership agreement with OpenAI or that a transaction will be c"
+  },
+  {
+   "id": "ri58",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 33.0,
+   "flags": [],
+   "preview": "Further, changes in tax laws or their interpretation by tax authorities in the U.S. or foreign jurisdictions could increase our future tax liability or cause other adverse tax impacts, which may mater"
+  },
+  {
+   "id": "ri12",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 31.1,
+   "flags": [],
+   "preview": "We continue to increase our supply and capacity purchases with existing and new suppliers to support our demand projections and increasing complexity of our data center products. We expect supply cons"
+  },
+  {
+   "id": "ri26",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 31.1,
+   "flags": [],
+   "preview": "Our investment portfolio contains industry sector concentration risks, and a decline in any one or multiple industry sectors could increase our impairment losses."
+  },
+  {
+   "id": "ri14",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 29.7,
+   "flags": [],
+   "preview": "Product transitions are complex and we often ship both new and prior architecture products simultaneously as our channel partners prepare to ship and support new products. We are generally in various "
+  },
+  {
+   "id": "ri18",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 27.0,
+   "flags": [],
+   "preview": "\u2022increased credit and collectability risks, higher borrowing costs or reduced availability of capital markets, reduced liquidity, adverse impacts on our customers and suppliers; and"
+  },
+  {
+   "id": "ri19",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 25.7,
+   "flags": [],
+   "preview": "\u2022failures of counterparties, including financial institutions and insurers, asset impairments, and declines in the value of our financial instruments."
+  },
+  {
+   "id": "ri9",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 24.3,
+   "flags": [],
+   "preview": "\u2022our customers' and partners' ability to secure capital and energy and to build complex datacenter infrastructure timely; and"
+  },
+  {
+   "id": "ri38",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 24.0,
+   "flags": [],
+   "preview": "In October 2023, the USG announced new and updated licensing requirements for exports to China and Country Groups D:1, D:4, and D:5 (including but not limited to, Saudi Arabia, the United Arab Emirate"
+  },
+  {
+   "id": "ri3",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 19.0,
+   "flags": [],
+   "preview": "\u2022Commercial arrangements expose us to counterparty risks, which may negatively impact our business, financial condition, or results of operations."
+  },
+  {
+   "id": "ri21",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 19.0,
+   "flags": [],
+   "preview": "We are monitoring the impact of the geopolitical conflict in and around Israel on our operations, including the health and safety of our approximately 6,000 employees in the region who primarily suppo"
+  },
+  {
+   "id": "ri31",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 14.0,
+   "flags": [],
+   "preview": "We are subject to laws and regulations domestically and worldwide, affecting our operations in areas including, but not limited to, IP ownership and infringement; taxes; import and export requirements"
+  },
+  {
+   "id": "ri7",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 13.0,
+   "flags": [],
+   "preview": "Our target markets remain competitive, and competition may intensify with expanding and changing product and service offerings, industry standards, customer and market needs, new entrants and consolid"
+  },
+  {
+   "id": "ri8",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 12.0,
+   "flags": [],
+   "preview": "If we overestimate demand, or if customers cancel or defer orders or choose to purchase from our competitors, we may not be able to utilize on-hand inventory or reduce purchase commitments accordingly"
+  },
+  {
+   "id": "ri34",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 10.8,
+   "flags": [],
+   "preview": "Export controls have and could in the future disrupt our supply chain and distribution channels, negatively impacting our ability to serve demand, including in markets outside China and for our non-da"
+  },
+  {
+   "id": "ri2",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 10.0,
+   "flags": [],
+   "preview": "\u2022A significant amount of our revenue stems from a limited number of partners and distributors and we have a concentration of sales to customers who purchase directly or indirectly from us, and our rev"
+  },
+  {
+   "id": "ri20",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 10.0,
+   "flags": [],
+   "preview": "Additionally, we maintain a portfolio of liquid investments for cash management purposes, including various holdings, types, and maturities. These investments are subject to general credit, liquidity,"
+  },
+  {
+   "id": "ri60",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 8.6,
+   "flags": [],
+   "preview": "\u2022our customers' ability to invest in AI infrastructure."
+  },
+  {
+   "id": "ri28",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 7.0,
+   "flags": [],
+   "preview": "Commercial arrangements expose us to counterparty risks."
+  },
+  {
+   "id": "ri30",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 6.0,
+   "flags": [],
+   "preview": "To remain competitive and successfully execute our business strategy, we must attract, retain, and motivate our executives and key employees, as well as recruit and develop exceptional talent. However"
+  },
+  {
+   "id": "ri59",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 5.4,
+   "flags": [],
+   "preview": "We currently and will likely continue to face legal, administrative and regulatory proceedings, claims, demands and/or investigations involving shareholder, consumer, competition, intellectual propert"
+  },
+  {
+   "id": "ri4",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 4.0,
+   "flags": [],
+   "preview": "\u2022develop or secure access to new products and technologies through investments in research and development;"
+  },
+  {
+   "id": "ri15",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 4.0,
+   "flags": [],
+   "preview": "Demand estimates for our products, applications, and services can be incorrect, which may create volatility in our revenue or supply levels. We may not be able to generate significant revenue from the"
+  },
+  {
+   "id": "md6",
+   "section": "mdna",
+   "kind": "added",
+   "score": 136.0,
+   "flags": [],
+   "preview": "In February 2026, the USG granted a license that would allow us to ship small amounts of H200 products to specific China-based customers. To date, we have not generated any revenue under the H200 lice"
+  },
+  {
+   "id": "md63",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 131.2,
+   "flags": [],
+   "preview": "We are monitoring the impact of the geopolitical conflict in and around Israel on our operations, including the health and safety of our approximately 4,700 employees in the region who primarily suppo"
+  },
+  {
+   "id": "md48",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 130.0,
+   "flags": [
+    "numeric_guidance"
+   ],
+   "preview": "For descriptions of our facility lease guarantees, long-term debt, purchase commitments, and operating lease obligations, refer to Note 10, Note 11, Note 12, and Note 17 of the Notes to the Consolidat"
+  },
+  {
+   "id": "md22",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 121.0,
+   "flags": [
+    "date_shift"
+   ],
+   "preview": "A discussion regarding our financial condition and results of operations for fiscal year 2026 compared to fiscal year 2025 is presented below. A discussion regarding our financial condition and result"
+  },
+  {
+   "id": "md76",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 113.3,
+   "flags": [],
+   "preview": "From January 27, 2025 through February 21, 2025, we repurchased 29 million shares for $3.7 billion pursuant to a pre-established trading plan. Our share repurchase program aims to offset dilution from"
+  },
+  {
+   "id": "md51",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 109.4,
+   "flags": [],
+   "preview": "Demand estimates for our products, applications, and services can be incorrect and create volatility in our revenue or supply levels. We may not be able to generate significant revenue from them. Adva"
+  },
+  {
+   "id": "md59",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 108.8,
+   "flags": [],
+   "preview": "On January 15, 2025, the USG published the \"AI Diffusion\" IFR in the Federal Register. After a 120-day delayed compliance period, the IFR will, unless modified, impose a worldwide licensing requiremen"
+  },
+  {
+   "id": "md62",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 108.2,
+   "flags": [],
+   "preview": "While we work to enhance the resiliency and redundancy of our supply chain, which is currently concentrated in the Asia-Pacific region, new and existing export controls or changes to existing export c"
+  },
+  {
+   "id": "md30",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 108.0,
+   "flags": [],
+   "preview": "Indirect Customers - Indirect customer revenue is an estimation based upon multiple factors including customer purchase order information, product specifications, internal sales data, and other source"
+  },
+  {
+   "id": "md23",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 105.4,
+   "flags": [],
+   "preview": "Compute & Networking revenue - The year over year increase was driven by the major platform shifts - accelerated computing and AI. Revenue from Data Center computing grew 59% driven by demand for our "
+  },
+  {
+   "id": "md65",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 93.5,
+   "flags": [],
+   "preview": "Data Center revenue for fiscal year 2025 was up 142% from a year ago. The strong year-on-year growth was driven by demand for our Hopper architecture accelerated computing platform used for large lang"
+  },
+  {
+   "id": "md10",
+   "section": "mdna",
+   "kind": "added",
+   "score": 90.5,
+   "flags": [],
+   "preview": "\u2022We invested $17.5 billion in private companies and infrastructure funds, primarily to support early\u2010stage startups. These investments include AI model makers that purchase our products directly or th"
+  },
+  {
+   "id": "md20",
+   "section": "mdna",
+   "kind": "added",
+   "score": 88.4,
+   "flags": [],
+   "preview": "Non-marketable equity securities consist of investments in private companies without readily determinable fair values. They are measured at cost minus impairment, if any, and are adjusted for observab"
+  },
+  {
+   "id": "md57",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 86.4,
+   "flags": [],
+   "preview": "In October 2023, the USG announced new and updated licensing requirements that became effective in our fourth quarter of fiscal year 2024 for exports to China and Country Groups D1, D4, and D5 (includ"
+  },
+  {
+   "id": "md38",
+   "section": "mdna",
+   "kind": "added",
+   "score": 83.7,
+   "flags": [],
+   "preview": "In July 2025, the One Big Beautiful Bill Act (OBBBA) was enacted into law and contains several changes to key U.S. federal income tax laws. We have recognized the tax effects of currently effective OB"
+  },
+  {
+   "id": "md47",
+   "section": "mdna",
+   "kind": "added",
+   "score": 81.0,
+   "flags": [],
+   "preview": "In January 2026, we increased the amount of our commercial paper program, pursuant to which we may issue unsecured commercial paper notes from time to time or all at once up to $25.0 billion. As of Ja"
+  },
+  {
+   "id": "md32",
+   "section": "mdna",
+   "kind": "added",
+   "score": 68.9,
+   "flags": [],
+   "preview": "Gross margins decreased to 71.1% in fiscal year 2026 from 75.0% in fiscal year 2025 as our business model transitioned from offering Hopper HGX systems to Blackwell full-scale datacenter solutions and"
+  },
+  {
+   "id": "md26",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 66.2,
+   "flags": [],
+   "preview": "We refer to customers who purchase products directly from NVIDIA as direct customers, such as AIBs, distributors, ODMs, OEMs, CSPs, AI model makers, and system integrators. Certain direct customers ma"
+  },
+  {
+   "id": "md7",
+   "section": "mdna",
+   "kind": "added",
+   "score": 64.6,
+   "flags": [],
+   "preview": "The recent rise in high-quality open-source foundation models is making advanced AI capabilities broadly accessible. Open-source AI is dependent on developer adoption and if deployed on our competitor"
+  },
+  {
+   "id": "md2",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 62.9,
+   "flags": [],
+   "preview": "Revenue growth in fiscal year 2026 was driven by data center compute and networking platforms for accelerated computing and AI solutions. Our Blackwell architectures represented the majority of our Da"
+  },
+  {
+   "id": "md16",
+   "section": "mdna",
+   "kind": "added",
+   "score": 62.9,
+   "flags": [],
+   "preview": "Gaming revenue for fiscal year 2026 was up 41% from a year ago, driven by strong Blackwell demand. We expect supply constraints to be a headwind to Gaming in the first quarter of fiscal 2027 and beyon"
+  },
+  {
+   "id": "md68",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 56.8,
+   "flags": [],
+   "preview": "Revenue from License and Development Arrangements is recognized over the period in which the development services are performed. Each fiscal reporting period, we measure progress to completion based o"
+  },
+  {
+   "id": "md18",
+   "section": "mdna",
+   "kind": "added",
+   "score": 56.7,
+   "flags": [],
+   "preview": "Gross margin decreased in fiscal year 2026 as our business model transitioned from offering Hopper HGX systems to Blackwell full-scale datacenter solutions. The gross margin decrease was also impacted"
+  },
+  {
+   "id": "md49",
+   "section": "mdna",
+   "kind": "added",
+   "score": 53.0,
+   "flags": [],
+   "preview": "We expect to continue investing in our ecosystem. We are finalizing an investment and partnership agreement with OpenAI. There is no assurance that we will enter into an investment and partnership agr"
+  },
+  {
+   "id": "md15",
+   "section": "mdna",
+   "kind": "added",
+   "score": 51.0,
+   "flags": [],
+   "preview": "Data Center revenue for fiscal year 2026 was up 68% from a year ago. The strong year-on-year growth was driven by the major platform shifts - accelerated computing and AI."
+  },
+  {
+   "id": "md64",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 49.7,
+   "flags": [],
+   "preview": "We specialize in markets where our computing platforms can provide tremendous acceleration for applications. These platforms incorporate processors, interconnects, software, algorithms, systems, and s"
+  },
+  {
+   "id": "md17",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 49.3,
+   "flags": [],
+   "preview": "Professional Visualization revenue for fiscal year 2026 was up 70% from a year ago, driven by exceptional demand for Blackwell as well as the launch of our new DGX Spark."
+  },
+  {
+   "id": "md74",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 48.0,
+   "flags": [],
+   "preview": "Given our current and possible future earnings, we believe that we may release the valuation allowance associated with certain state deferred tax assets in the near term, which would decrease our inco"
+  },
+  {
+   "id": "md55",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 47.5,
+   "flags": [],
+   "preview": "In August 2022, the USG announced licensing requirements that, with certain exceptions, impact exports to China (including Hong Kong and Macau) and Russia of our A100 and H100 integrated circuits, DGX"
+  },
+  {
+   "id": "md45",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 45.0,
+   "flags": [],
+   "preview": "Except for approximately $1.7 billion of cash, cash equivalents, and marketable securities held outside the U.S. for which we have not accrued any related foreign or state taxes if we repatriate these"
+  },
+  {
+   "id": "md72",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 42.2,
+   "flags": [],
+   "preview": "Gross margins increased to 75.0% in fiscal year 2025 from 72.7% in fiscal year 2024. The year over year increase was primarily driven by a higher mix of Data Center revenue."
+  },
+  {
+   "id": "md14",
+   "section": "mdna",
+   "kind": "added",
+   "score": 41.9,
+   "flags": [],
+   "preview": "Refer to \"Item 1A. Risk Factors - Risks Related to Regulatory, Legal, Our Stock and Other Matters\" for a further discussion of the potential impact of these factors on our business."
+  },
+  {
+   "id": "md27",
+   "section": "mdna",
+   "kind": "added",
+   "score": 40.0,
+   "flags": [],
+   "preview": "Direct Customers - For fiscal year 2026, sales to one direct customer represented 22% of total revenue and sales to another direct customer represented 14% of total revenue, all of which were primaril"
+  },
+  {
+   "id": "md60",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 39.2,
+   "flags": [],
+   "preview": "Unless a license exception is available, the worldwide licensing requirements will apply to the following NVIDIA products, and any others we develop that meet the characteristics of 3A090.a or 4A090.a"
+  },
+  {
+   "id": "md25",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 39.0,
+   "flags": [],
+   "preview": "Reportable segment operating income - The year over year increase in Compute & Networking segment operating income was driven by growth in revenue, partially offset by a $4.5 billion charge associated"
+  },
+  {
+   "id": "md78",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 38.1,
+   "flags": [],
+   "preview": "To date, there has been no material impact to our results of operations associated with global sustainability regulations, compliance, costs from sourcing renewable energy or climate-related business "
+  },
+  {
+   "id": "md28",
+   "section": "mdna",
+   "kind": "added",
+   "score": 38.0,
+   "flags": [],
+   "preview": "For fiscal year 2025, sales to one direct customer represented 12% of total revenue and sales to two direct customers each represented 11% of total revenue, all of which were primarily attributable to"
   }
  ],
  "analyst_stats": {
@@ -341,45 +1053,257 @@
   "failed_batches": 0,
   "models": {
    "gemini-3.5-flash-lite": 7
-  }
+  },
+  "retried_missing": 0,
+  "unreviewed": 0,
+  "unreviewed_ids": [],
+  "input_tokens": 15535,
+  "output_tokens": 6184,
+  "llm_calls": 7
  },
  "verifier_stats": {
   "checked": 42,
-  "kept": 33,
-  "dropped": 9,
+  "kept": 31,
+  "dropped": 11,
   "dropped_by_reason": {
-   "quote not found verbatim (hallucination guard)": 1,
-   "immaterial (analyst)": 8
-  }
+   "immaterial (analyst)": 10,
+   "quote cites unchanged text": 1
+  },
+  "side_corrected": 0,
+  "dropped_items": [
+   {
+    "change_id": "ri6",
+    "headline": "Discontinuation of direct enterprise DGX Cloud offerings",
+    "category": "BUSINESS_UPDATE",
+    "reason": "quote cites unchanged text",
+    "quote": "We entered into multi-year cloud service agreements to support our research and development activities."
+   }
+  ]
+ },
+ "checker_stats": {
+  "checked": 31,
+  "supported": 31,
+  "partial": 0,
+  "unsupported": 0,
+  "unchecked": 0,
+  "category_flags": 1,
+  "input_tokens": 9498,
+  "output_tokens": 1898,
+  "llm_calls": 4,
+  "dropped_items": []
  },
  "findings": [
   {
-   "change_id": "ri38",
+   "change_id": "ri43",
    "material": true,
    "category": "NEW_RISK",
-   "severity": 4,
-   "headline": "Risk of chip tracking, throttling, and foreign skepticism",
-   "takeaway": "New disclosures warn that proposed government mandates for tracking or throttling mechanisms could introduce vulnerabilities and hurt customer demand abroad.",
-   "evidence_quote": "Such government mandates in chip designs could introduce system vulnerabilities and expose us to significant risk and potential liability, negatively impact demand for our products, and could have a material impact on our business, operating results, and financial condition.",
+   "severity": 5,
+   "impact": "REVENUE",
+   "headline": "Effectively foreclosed from China data center market",
+   "takeaway": "NVIDIA discloses it is effectively foreclosed from China's data center market and competitors are building ecosystems.",
+   "evidence_quote": "As of the end of fiscal year 2026, we were effectively foreclosed from competing in China's data center computing/compute market,",
    "evidence_side": "new",
+   "old_quote": "",
    "section": "risk_factors",
    "kind": "added",
+   "flags": [
+    "red_flag"
+   ],
    "old": "",
-   "new": "For example, the USG already imposed license conditions that limit the ability of foreign firms to create and offer as a service large-scale GPU clusters, such as imposing license conditions on the use of products to be exported to certain countries, and may impose additional conditions such as requiring chip tracking and throttling mechanisms that could disable or impair GPUs if certain events, including unauthorized system configuration, use, or location, are detected. Such government mandates in chip designs could introduce system vulnerabilities and expose us to significant risk and potential liability, negatively impact demand for our products, and could have a material impact on our business, operating results, and financial condition. Even if not enacted into binding legislation, draft bills have impacted and may in the future negatively impact our business. For example, following U.S. legislative proposals calling for mandatory features in our chips, China's government publicly questioned whether our H20 products have built-in vulnerabilities, discouraging customers from purchasing our products. We provided a public response explaining that our GPUs, including H20, do not include such built-in vulnerabilities, and will respond to any follow-up questions we receive.",
+   "new": "The export controls applicable to China are complex and address a variety of parameters, including the total processing performance of a chip, the \"performance density\" of a chip, the interconnect bandwidth of a chip, and the memory bandwidth of a chip. Under the current rules and geopolitical landscape, we are unable to create and deliver a competitive product for China's data center market that receives approval from both the USG and the Chinese government. As of the end of fiscal year 2026, we were effectively foreclosed from competing in China's data center computing/compute market, and our effective foreclosure from the China market helped our competitors build larger developer and customer ecosystems to challenge us worldwide. Unless we are able to return with a product that meets the approval of both the USG and the Chinese government, our lost opportunity and the benefit to our competitors will have a material and adverse impact on our business, operating results, and financial condition.",
    "diff_ops": [],
-   "verified": true
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Excerpts confirm NVIDIA is foreclosed from China data center market.",
+   "category_ok": true
   },
   {
-   "change_id": "ri46",
+   "change_id": "ri35",
+   "material": true,
+   "category": "ESCALATED",
+   "severity": 5,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "China antitrust regulators make preliminary adverse finding against Nvidia",
+   "takeaway": "China antitrust regulators published preliminary findings that Nvidia's compliance with U.S. export controls violated terms of the Mellanox acquisition approval, elevating regulatory and financial penalties risk.",
+   "evidence_quote": "On September 15, 2025, China's antitrust regulators published their preliminary finding that our compliance with applicable U.S. export controls, which required us to offer degraded products to the Chinese market, discriminated unfairly against customers in the China market and therefore violated the terms of China's approval of our Mellanox acquisition.",
+   "evidence_side": "new",
+   "old_quote": "For example, regulators in China are investigating whether complying with applicable U.S. export controls discriminates unfairly against customers in the China market.",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
+   "old": "Increasing use of economic sanctions and export controls has impacted and may in the future impact demand for our products or services, negatively impacting our business and financial results. Reduced demand due to export controls could also lead to excess inventory or cause us to incur related supply charges. Additional unilateral or multilateral controls are also likely to include deemed export control limitations that negatively impact the ability of our research and development teams to execute our roadmap or other objectives in a timely manner. Additional export restrictions may not only impact our ability to serve overseas markets, but also provoke responses from foreign governments, including China, that negatively impact our supply chain or our ability to provide our products and services to customers in all markets worldwide, which could also substantially reduce our revenue. Regulators in China have inquired about our sales and efforts to supply the China market and our fulfillment of the commitments we entered at the close of our Mellanox acquisition. For example, regulators in China are investigating whether complying with applicable U.S. export controls discriminates unfairly against customers in the China market. If regulators conclude that we have failed to fulfill such commitments or we have violated any applicable law in China, we could be subject to financial penalties, restrictions on our ability to conduct our business, restrictions regarding our networking products and services, or otherwise impact our operations in China, any of which could have a material and adverse impact on our business, operating results and financial condition.",
+   "new": "Increasing use of economic sanctions and export controls has impacted and may in the future impact demand for our products or services, negatively impacting our business and financial results. Reduced demand due to export controls has and could in the future lead to excess inventory or cause us to incur related supply charges. Additional unilateral or multilateral controls are also likely to include deemed export control limitations that negatively impact the ability of our research and development teams to execute our roadmap or other objectives in a timely manner. Additional export restrictions may not only impact our ability to serve overseas markets, but also provoke responses from foreign governments, including China, that negatively impact our supply chain or our ability to provide our products and services to customers in all markets worldwide, which could also substantially reduce our revenue. Regulators in China have inquired about our sales and efforts to supply the China market and our fulfillment of the commitments we entered at the close of our Mellanox acquisition. On September 15, 2025, China's antitrust regulators published their preliminary finding that our compliance with applicable U.S. export controls, which required us to offer degraded products to the Chinese market, discriminated unfairly against customers in the China market and therefore violated the terms of China's approval of our Mellanox acquisition. If regulators conclude that we have failed to fulfill the terms of our Mellanox acquisition or we have violated any applicable law in China, we could be subject to financial penalties, restrictions on our ability to conduct our business, restrictions or other orders regarding our networking business, products, and services, or otherwise impact our operations in China, any of which could have a material and adverse impact on our business, operating results and financial condition.",
+   "diff_ops": [
+    [
+     "=",
+     "Increasing use of economic sanctions and export controls has impacted and may in the future impact demand for our products or services, negatively impacting our business and financial results. Reduced demand due to export controls"
+    ],
+    [
+     "+",
+     "has and"
+    ],
+    [
+     "=",
+     "could"
+    ],
+    [
+     "-",
+     "also"
+    ],
+    [
+     "+",
+     "in the future"
+    ],
+    [
+     "=",
+     "lead to excess inventory or cause us to incur related supply charges. Additional unilateral or multilateral controls are also likely to include deemed export control limitations that negatively impact the ability of our research and development teams to execute our roadmap or other objectives in a timely manner. Additional export restrictions may not only impact our ability to serve overseas markets, but also provoke responses from foreign governments, including China, that negatively impact our supply chain or our ability to provide our products and services to customers in all markets worldwide, which could also substantially reduce our revenue. Regulators in China have inquired about our sales and efforts to supply the China market and our fulfillment of the commitments we entered at the close of our Mellanox acquisition."
+    ],
+    [
+     "-",
+     "For example,"
+    ],
+    [
+     "+",
+     "On September 15, 2025, China's antitrust"
+    ],
+    [
+     "=",
+     "regulators"
+    ],
+    [
+     "-",
+     "in China are investigating whether complying"
+    ],
+    [
+     "+",
+     "published their preliminary finding that our compliance"
+    ],
+    [
+     "=",
+     "with applicable U.S. export"
+    ],
+    [
+     "-",
+     "controls discriminates"
+    ],
+    [
+     "+",
+     "controls, which required us to offer degraded products to the Chinese market, discriminated"
+    ],
+    [
+     "=",
+     "unfairly against customers in the China"
+    ],
+    [
+     "-",
+     "market."
+    ],
+    [
+     "+",
+     "market and therefore violated the terms of China's approval of our Mellanox acquisition."
+    ],
+    [
+     "=",
+     "If regulators conclude that we have failed to fulfill"
+    ],
+    [
+     "-",
+     "such commitments"
+    ],
+    [
+     "+",
+     "the terms of our Mellanox acquisition"
+    ],
+    [
+     "=",
+     "or we have violated any applicable law in China, we could be subject to financial penalties, restrictions on our ability to conduct our business, restrictions"
+    ],
+    [
+     "+",
+     "or other orders"
+    ],
+    [
+     "=",
+     "regarding our networking"
+    ],
+    [
+     "-",
+     "products"
+    ],
+    [
+     "+",
+     "business, products,"
+    ],
+    [
+     "=",
+     "and services, or otherwise impact our operations in China, any of which could have a material and adverse impact on our business, operating results and financial condition."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "China antitrust regulators published preliminary adverse findings as stated.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri39",
+   "material": true,
+   "category": "BUSINESS_UPDATE",
+   "severity": 5,
+   "impact": "BALANCE_SHEET",
+   "headline": "Nvidia incurred $4.5 billion charge for H20 excess inventory",
+   "takeaway": "Due to new USG export license requirements for China in April 2025, Nvidia incurred a $4.5 billion charge associated with H20 excess inventory and purchase obligations.",
+   "evidence_quote": "As a result of these requirements, we incurred a $4.5 billion charge in the first quarter of fiscal year 2026 associated with H20 for excess inventory and purchase obligations, as the demand for H20 products diminished.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "In April 2025, the USG informed us that it requires a license for export to China (including Hong Kong and Macau) and D:5 countries, or to companies headquartered or with an ultimate parent therein, of our H20 integrated circuits and any other circuits achieving the H20's memory bandwidth, interconnect bandwidth, or combination thereof. As a result of these requirements, we incurred a $4.5 billion charge in the first quarter of fiscal year 2026 associated with H20 for excess inventory and purchase obligations, as the demand for H20 products diminished.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Text supports $4.5 billion charge from April 2025 H20 license requirements.",
+   "category_ok": true
+  },
+  {
+   "change_id": "md5",
+   "material": true,
+   "category": "BUSINESS_UPDATE",
+   "severity": 5,
+   "impact": "REVENUE",
+   "headline": "Export license requirement for H20 product resulted in $4.5 billion charge",
+   "takeaway": "U.S. export restrictions on the H20 product forced a $4.5 billion inventory and purchase obligation charge in Q1 FY2026.",
+   "evidence_quote": "In April 2025, the USG informed us that a license is required for exports of our H20 product into the China market.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "mdna",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "In April 2025, the USG informed us that a license is required for exports of our H20 product into the China market. As a result of these requirements, we incurred a $4.5 billion charge in the first quarter of fiscal year 2026 associated with H20 for excess inventory and purchase obligations, as the demand for H20 diminished. In August 2025, the USG granted licenses that would allow us to ship certain H20 products to certain China-based customers. We generated approximately $60 million in H20 revenue under those licenses.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "New text details the $4.5 billion H20 charge and subsequent licenses.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri57",
    "material": true,
    "category": "ESCALATED",
    "severity": 4,
-   "headline": "China market access risks updated for export controls and local standards",
-   "takeaway": "Nvidia explicitly notes that even if U.S. export controls were relaxed, Chinese government policies and performance standards could still effectively block its data center products.",
-   "evidence_quote": "Although we are already effectively foreclosed from the China market by U.S. export controls, if those controls changed to allow us to return to the market, the Chinese government could modify or implement the Action Plan in a way that effectively prevents us from being able to design products to meet the new standard",
+   "impact": "REVENUE",
+   "headline": "China actively discouraging purchase of NVIDIA products",
+   "takeaway": "China has actively discouraged customers from using NVIDIA data center products, escalating geopolitical risks.",
+   "evidence_quote": "The Chinese government has encouraged customers to purchase from our China-based competitors and discouraged customers from purchasing, importing, or using our data center products,",
    "evidence_side": "new",
+   "old_quote": "The Chinese government may also encourage customers to purchase from our China-based competitors, or impose restrictions on the sale to certain customers of our products,",
    "section": "risk_factors",
    "kind": "modified",
+   "flags": [
+    "red_flag"
+   ],
    "old": "Additionally, restrictions imposed by the Chinese government on the duration of gaming activities and access to games may adversely affect our Gaming revenue, and increased oversight of digital platform companies may adversely affect our Data Center revenue. The Chinese government may also encourage customers to purchase from our China-based competitors, or impose restrictions on the sale to certain customers of our products, or any products containing components made by our partners and suppliers. For example, the Chinese government announced restrictions relating to certain sales of products containing certain products made by Micron, a supplier of ours. As another example, an agency of the Chinese government announced an Action Plan that endorses new standards regarding the compute performance per watt and per memory bandwidth of accelerators used in new and renovated data centers in China. If the Chinese government modifies or implements the Action Plan in a way that effectively prevents us from being able to design products to meet the new standard, this may restrict the ability of customers to use some of our data center products and may have a material and adverse impact on our business, operating results and financial condition. Further restrictions on our products or the products of our suppliers could negatively impact our business and financial results.",
    "new": "Additionally, restrictions imposed by the Chinese government on the duration of gaming activities and access to games may adversely affect our Gaming revenue, and even if we are able to participate in the China data center compute market, increased oversight of digital platform companies may adversely affect our Data Center revenue. The Chinese government has encouraged customers to purchase from our China-based competitors and discouraged customers from purchasing, importing, or using our data center products, including any China-specific product designed to comply with U.S. export controls. As another example, an agency of the Chinese government announced an Action Plan that endorses new standards regarding the compute performance per watt and per memory bandwidth of accelerators used in new and renovated data centers in China. Although we are already effectively foreclosed from the China market by U.S. export controls, if those controls changed to allow us to return to the market, the Chinese government could modify or implement the Action Plan in a way that effectively prevents us from being able to design products to meet the new standard, which may restrict the ability of customers to use some of our data center products and may have a material and adverse impact on our business, operating results and financial condition. Further restrictions on our products or the products of our suppliers could negatively impact our business and financial results.",
    "diff_ops": [
@@ -492,220 +1416,157 @@
      "may restrict the ability of customers to use some of our data center products and may have a material and adverse impact on our business, operating results and financial condition. Further restrictions on our products or the products of our suppliers could negatively impact our business and financial results."
     ]
    ],
-   "verified": true
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Updated text confirms China discouraging purchases and pushing local alternatives.",
+   "category_ok": true
   },
   {
-   "change_id": "ri8",
+   "change_id": "ri55",
    "material": true,
    "category": "NEW_RISK",
    "severity": 4,
-   "headline": "New risk highlighting data center, energy, and capital constraints for AI infrastructure",
-   "takeaway": "Nvidia adds a risk factor warning that shortages of data centers, energy, or customer financing could slow down the buildout of AI infrastructure and reduce demand.",
-   "evidence_quote": "The availability of data centers, energy, and capital to support the buildout of NVIDIA AI infrastructure by our customers and partners is crucial, and any shortage of these and other necessary resources could impact our future revenue and financial performance.",
+   "impact": "REGULATORY_LEGAL",
+   "headline": "New export control compliance and reputation risks added",
+   "takeaway": "NVIDIA added a new risk factor warning that reports of product diversion or allegations of violating the spirit of export controls could harm business and reputation.",
+   "evidence_quote": "The increasingly complex export controls impose complex and burdensome compliance obligations on our partners, suppliers, and customers.",
    "evidence_side": "new",
+   "old_quote": "",
    "section": "risk_factors",
    "kind": "added",
+   "flags": [],
    "old": "",
-   "new": "The availability of data centers, energy, and capital to support the buildout of NVIDIA AI infrastructure by our customers and partners is crucial, and any shortage of these and other necessary resources could impact our future revenue and financial performance. Expanding energy capacity to meet demand is a complex, multi-year process involving significant regulatory, technical, and construction challenges. In addition, access to capital can be particularly constrained for less-capitalized companies, which may face difficulties securing financing for large-scale infrastructure projects. These limitations could delay customer and partner deployments or reduce the scale of accelerated computing and AI adoption.",
+   "new": "The increasingly complex export controls impose complex and burdensome compliance obligations on our partners, suppliers, and customers. While we seek to strictly comply with all applicable export control regulators, reports of diversion of controlled products, even when unsubstantiated and untrue, may negatively impact our business, relationships with partners and customers, and our reputation. Incorrect allegations that our compliance efforts satisfy the letter but not the \"spirit\" of the applicable regulations, as well as incorrect allegations that legitimate and appropriate business is using supposed \"loopholes\" in the export controls may negatively impact our business, relationships with partners and customers, and our reputation.",
    "diff_ops": [],
-   "verified": true
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Paragraph warns about compliance burdens and reputation risks from diversion reports.",
+   "category_ok": true
   },
   {
-   "change_id": "ri42",
+   "change_id": "ri49",
    "material": true,
    "category": "NEW_RISK",
    "severity": 4,
-   "headline": "Export controls risk adding risk of customer design-outs and competitor advantage",
-   "takeaway": "Nvidia warns that ongoing export restrictions risk encouraging customers to design out U.S. semiconductors entirely and disadvantage Nvidia against global competitors.",
-   "evidence_quote": "Export controls have and are likely in the future to have a disproportionate impact on NVIDIA and may disadvantage us against certain of our competitors that sell chips that are outside the scope of such control.",
+   "impact": "OPERATIONS_SUPPLY",
+   "headline": "New risk from government chip tracking and design mandates",
+   "takeaway": "NVIDIA highlighted risks that potential government requirements for chip tracking, throttling, or built-in vulnerabilities could hurt product demand and introduce system risks.",
+   "evidence_quote": "For example, the USG already imposed license conditions that limit the ability of foreign firms to create and offer as a service large-scale GPU clusters,",
    "evidence_side": "new",
+   "old_quote": "",
    "section": "risk_factors",
    "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "For example, the USG already imposed license conditions that limit the ability of foreign firms to create and offer as a service large-scale GPU clusters, such as imposing license conditions on the use of products to be exported to certain countries, and may impose additional conditions such as requiring chip tracking and throttling mechanisms that could disable or impair GPUs if certain events, including unauthorized system configuration, use, or location, are detected. Such government mandates in chip designs could introduce system vulnerabilities and expose us to significant risk and potential liability, negatively impact demand for our products, and could have a material impact on our business, operating results, and financial condition. Even if not enacted into binding legislation, draft bills have impacted and may in the future negatively impact our business. For example, following U.S. legislative proposals calling for mandatory features in our chips, China's government publicly questioned whether our H20 products have built-in vulnerabilities, discouraging customers from purchasing our products. We provided a public response explaining that our GPUs, including H20, do not include such built-in vulnerabilities, and will respond to any follow-up questions we receive.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Text discusses risks of chip tracking mandates and alleged vulnerabilities.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri53",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 4,
+   "impact": "COMPETITION",
+   "headline": "Export controls risk driving customers to foreign competitors",
+   "takeaway": "NVIDIA added disclosures warning that export controls encourage customers to design out U.S. chips and push foreign governments to favor non-U.S. competitors.",
+   "evidence_quote": "Export controls have and are likely in the future to have a disproportionate impact on NVIDIA and may disadvantage us against certain of our competitors",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [],
    "old": "",
    "new": "Export controls have and are likely in the future to have a disproportionate impact on NVIDIA and may disadvantage us against certain of our competitors that sell chips that are outside the scope of such control. Export controls have already and may in the future encourage customers outside China and other impacted regions to \"design-out\" certain U.S. semiconductors from their products to reduce the compliance burden and risk, and to ensure that they are able to serve markets worldwide. Export controls have already encouraged and may in the future encourage overseas governments to request that our customers purchase from our competitors rather than NVIDIA or other U.S. firms, harming our business, market position, and financial results.",
    "diff_ops": [],
-   "verified": true
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Text notes export controls disproportionately impact NVIDIA and drive design-outs.",
+   "category_ok": true
   },
   {
-   "change_id": "ri43",
+   "change_id": "ri54",
    "material": true,
    "category": "NEW_RISK",
    "severity": 4,
-   "headline": "Export controls expanding to other regions and boosting foreign competitors",
-   "takeaway": "NVIDIA added a new risk factor warning that U.S. export controls are impacting demand beyond China in regions like Europe and Latin America, creating excess inventory risks and funding foreign competitor growth.",
-   "evidence_quote": "As a result, export controls have in the past and may in the future negatively impact demand for our products and services not only in China, but also in other markets, such as Europe, Latin America, and Southeast Asia.",
+   "impact": "MARGINS",
+   "headline": "Export controls create excess inventory and purchase obligation risks",
+   "takeaway": "NVIDIA disclosed that unexpected new export controls can result in excess inventory and purchase obligations, citing recent experiences with the H20 chip.",
+   "evidence_quote": "As a result, export controls have in the past and may in the future negatively impact demand for our products and services not only in China,",
    "evidence_side": "new",
+   "old_quote": "",
    "section": "risk_factors",
    "kind": "added",
+   "flags": [],
    "old": "",
    "new": "As a result, export controls have in the past and may in the future negatively impact demand for our products and services not only in China, but also in other markets, such as Europe, Latin America, and Southeast Asia. Export controls increase the risk of investing in U.S. advanced semiconductor products, because by the time a new product is ready for market, it may be subject to new unilateral export controls restricting its sale, resulting in excess inventory and purchase obligations as we recently experienced with the H20. At the same time, such controls may increase investment in foreign competitors, which would be less likely to be restricted by U.S. controls.",
    "diff_ops": [],
-   "verified": true
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Excerpts show newly added text detailing export controls impacting demand and causing excess inventory like H20.",
+   "category_ok": true
   },
   {
-   "change_id": "ri35",
+   "change_id": "ri48",
    "material": true,
    "category": "NEW_RISK",
    "severity": 4,
-   "headline": "New regulatory uncertainty regarding AI export diffusion rules and legislation",
-   "takeaway": "NVIDIA disclosed risks related to upcoming replacement rules for AI export controls and legislative proposals like the GAIN AI Act that could restrict executive branch flexibilities and licensing.",
-   "evidence_quote": "In May 2025, the USG announced that it would rescind the AI Diffusion IFR and implement a replacement rule. The scope, timing, and requirements of the forthcoming rule remain uncertain.",
+   "impact": "REGULATORY_LEGAL",
+   "headline": "New export control risks added regarding U.S. government rules",
+   "takeaway": "Nvidia added a new risk factor warning that potential future changes to export control rules by the U.S. government could restrict inventory sales and product development.",
+   "evidence_quote": "Given the increasing strategic importance of AI and rising geopolitical tensions, the USG has changed and may again change the export control rules at any time and further subject a wider range of our products to export restrictions and licensing requirements,",
    "evidence_side": "new",
+   "old_quote": "",
    "section": "risk_factors",
    "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "Given the increasing strategic importance of AI and rising geopolitical tensions, the USG has changed and may again change the export control rules at any time and further subject a wider range of our products to export restrictions and licensing requirements, negatively impacting our business and financial results. In the event of such change, we may be unable to sell our inventory of such products and may be unable to develop replacement products not subject to the licensing requirements.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Added text accurately supports the risk regarding potential changes to export control rules and inventory sales.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri46",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 4,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "New export control rules and legislative proposals create regulatory uncertainty",
+   "takeaway": "Nvidia added a risk factor disclosing potential regulatory hurdles from the replacement of the AI Diffusion IFR and proposed legislation such as the GAIN AI Act.",
+   "evidence_quote": "In May 2025, the USG announced that it would rescind the AI Diffusion IFR and implement a replacement rule.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [],
    "old": "",
    "new": "In May 2025, the USG announced that it would rescind the AI Diffusion IFR and implement a replacement rule. The scope, timing, and requirements of the forthcoming rule remain uncertain. The replacement rule may impose new restrictions on our products or operations and/or add license requirements that could have a material impact on our business, operating results, and financial condition. For example, in October 2025, the Senate passed the \"GAIN AI Act\" in the NDAA. The GAIN AI Act would restrict the Trump Administration's ability to adapt the Biden Administration's export control rules, and could also allow private U.S. persons to review and overturn licensing and foreign policy decisions made by the Trump Administration.",
    "diff_ops": [],
-   "verified": true
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "New text explicitly discusses the AI Diffusion IFR, replacement rule, and the GAIN AI Act.",
+   "category_ok": true
   },
   {
-   "change_id": "ri24",
+   "change_id": "ri47",
    "material": true,
    "category": "ESCALATED",
    "severity": 4,
-   "headline": "China antitrust regulators published preliminary findings against NVIDIA export compliance",
-   "takeaway": "NVIDIA updated its regulatory risk to specify that China's antitrust regulators published a preliminary finding that compliance with U.S. export controls, which required offering degraded products, discriminated unfairly against Chinese customers.",
-   "evidence_quote": "On September 15, 2025, China's antitrust regulators published their preliminary finding that our compliance with applicable U.S. export controls, which required us to offer degraded products to the Chinese market, discriminated unfairly against customers in the China market and therefore violated the te",
+   "impact": "REVENUE",
+   "headline": "Export control risks escalated regarding business losses and foreign competition",
+   "takeaway": "Nvidia highlights that export restrictions have already caused business opportunities to evaporate and expanded risks to include the Middle East and other regions.",
+   "evidence_quote": "The licensing process may not be resolved before significant business opportunities evaporate.",
    "evidence_side": "new",
+   "old_quote": "Our competitive position has been harmed by the existing export controls, and our competitive position and future results may be further harmed,",
    "section": "risk_factors",
    "kind": "modified",
-   "old": "Increasing use of economic sanctions and export controls has impacted and may in the future impact demand for our products or services, negatively impacting our business and financial results. Reduced demand due to export controls could also lead to excess inventory or cause us to incur related supply charges. Additional unilateral or multilateral controls are also likely to include deemed export control limitations that negatively impact the ability of our research and development teams to execute our roadmap or other objectives in a timely manner. Additional export restrictions may not only impact our ability to serve overseas markets, but also provoke responses from foreign governments, including China, that negatively impact our supply chain or our ability to provide our products and services to customers in all markets worldwide, which could also substantially reduce our revenue. Regulators in China have inquired about our sales and efforts to supply the China market and our fulfillment of the commitments we entered at the close of our Mellanox acquisition. For example, regulators in China are investigating whether complying with applicable U.S. export controls discriminates unfairly against customers in the China market. If regulators conclude that we have failed to fulfill such commitments or we have violated any applicable law in China, we could be subject to financial penalties, restrictions on our ability to conduct our business, restrictions regarding our networking products and services, or otherwise impact our operations in China, any of which could have a material and adverse impact on our business, operating results and financial condition.",
-   "new": "Increasing use of economic sanctions and export controls has impacted and may in the future impact demand for our products or services, negatively impacting our business and financial results. Reduced demand due to export controls has and could in the future lead to excess inventory or cause us to incur related supply charges. Additional unilateral or multilateral controls are also likely to include deemed export control limitations that negatively impact the ability of our research and development teams to execute our roadmap or other objectives in a timely manner. Additional export restrictions may not only impact our ability to serve overseas markets, but also provoke responses from foreign governments, including China, that negatively impact our supply chain or our ability to provide our products and services to customers in all markets worldwide, which could also substantially reduce our revenue. Regulators in China have inquired about our sales and efforts to supply the China market and our fulfillment of the commitments we entered at the close of our Mellanox acquisition. On September 15, 2025, China's antitrust regulators published their preliminary finding that our compliance with applicable U.S. export controls, which required us to offer degraded products to the Chinese market, discriminated unfairly against customers in the China market and therefore violated the terms of China's approval of our Mellanox acquisition. If regulators conclude that we have failed to fulfill the terms of our Mellanox acquisition or we have violated any applicable law in China, we could be subject to financial penalties, restrictions on our ability to conduct our business, restrictions or other orders regarding our networking business, products, and services, or otherwise impact our operations in China, any of which could have a material and adverse impact on our business, operating results and financial condition.",
-   "diff_ops": [
-    [
-     "=",
-     "Increasing use of economic sanctions and export controls has impacted and may in the future impact demand for our products or services, negatively impacting our business and financial results. Reduced demand due to export controls"
-    ],
-    [
-     "+",
-     "has and"
-    ],
-    [
-     "=",
-     "could"
-    ],
-    [
-     "-",
-     "also"
-    ],
-    [
-     "+",
-     "in the future"
-    ],
-    [
-     "=",
-     "lead to excess inventory or cause us to incur related supply charges. Additional unilateral or multilateral controls are also likely to include deemed export control limitations that negatively impact the ability of our research and development teams to execute our roadmap or other objectives in a timely manner. Additional export restrictions may not only impact our ability to serve overseas markets, but also provoke responses from foreign governments, including China, that negatively impact our supply chain or our ability to provide our products and services to customers in all markets worldwide, which could also substantially reduce our revenue. Regulators in China have inquired about our sales and efforts to supply the China market and our fulfillment of the commitments we entered at the close of our Mellanox acquisition."
-    ],
-    [
-     "-",
-     "For example,"
-    ],
-    [
-     "+",
-     "On September 15, 2025, China's antitrust"
-    ],
-    [
-     "=",
-     "regulators"
-    ],
-    [
-     "-",
-     "in China are investigating whether complying"
-    ],
-    [
-     "+",
-     "published their preliminary finding that our compliance"
-    ],
-    [
-     "=",
-     "with applicable U.S. export"
-    ],
-    [
-     "-",
-     "controls discriminates"
-    ],
-    [
-     "+",
-     "controls, which required us to offer degraded products to the Chinese market, discriminated"
-    ],
-    [
-     "=",
-     "unfairly against customers in the China"
-    ],
-    [
-     "-",
-     "market."
-    ],
-    [
-     "+",
-     "market and therefore violated the terms of China's approval of our Mellanox acquisition."
-    ],
-    [
-     "=",
-     "If regulators conclude that we have failed to fulfill"
-    ],
-    [
-     "-",
-     "such commitments"
-    ],
-    [
-     "+",
-     "the terms of our Mellanox acquisition"
-    ],
-    [
-     "=",
-     "or we have violated any applicable law in China, we could be subject to financial penalties, restrictions on our ability to conduct our business, restrictions"
-    ],
-    [
-     "+",
-     "or other orders"
-    ],
-    [
-     "=",
-     "regarding our networking"
-    ],
-    [
-     "-",
-     "products"
-    ],
-    [
-     "+",
-     "business, products,"
-    ],
-    [
-     "=",
-     "and services, or otherwise impact our operations in China, any of which could have a material and adverse impact on our business, operating results and financial condition."
-    ]
-   ],
-   "verified": true
-  },
-  {
-   "change_id": "ri28",
-   "material": true,
-   "category": "NEW_RISK",
-   "severity": 4,
-   "headline": "Export license requirements for H20 chips and $4.5 billion charge",
-   "takeaway": "New export restrictions on H20 chips to China and D:5 countries resulted in a $4.5 billion inventory and purchase obligation charge.",
-   "evidence_quote": "In April 2025, the USG informed us that it requires a license for export to China (including Hong Kong and Macau) and D:5 countries",
-   "evidence_side": "new",
-   "section": "risk_factors",
-   "kind": "added",
-   "old": "",
-   "new": "In April 2025, the USG informed us that it requires a license for export to China (including Hong Kong and Macau) and D:5 countries, or to companies headquartered or with an ultimate parent therein, of our H20 integrated circuits and any other circuits achieving the H20's memory bandwidth, interconnect bandwidth, or combination thereof. As a result of these requirements, we incurred a $4.5 billion charge in the first quarter of fiscal year 2026 associated with H20 for excess inventory and purchase obligations, as the demand for H20 products diminished.",
-   "diff_ops": [],
-   "verified": true
-  },
-  {
-   "change_id": "ri36",
-   "material": true,
-   "category": "ESCALATED",
-   "severity": 4,
-   "headline": "Escalated language on the negative impact of export controls",
-   "takeaway": "The company strengthened risk language from future results 'may' be harmed to 'will' be harmed by export controls.",
-   "evidence_quote": "Our competitive position has been harmed by export controls, and our competitive position and future results will be further harmed, over the long term",
-   "evidence_side": "new",
-   "section": "risk_factors",
-   "kind": "modified",
+   "flags": [],
    "old": "Our competitive position has been harmed by the existing export controls, and our competitive position and future results may be further harmed, over the long term, if there are further changes in the USG's export controls, including further expansion of the geographic, customer, or product scope of the controls, if customers purchase product from competitors, if customers develop their own internal solution, if we are unable to provide contractual warranty or other extended service obligations, if the USG does not grant licenses in a timely manner or denies licenses to significant customers or if we incur significant transition costs. Even if the USG grants any requested licenses, the licenses may be temporary or impose burdensome conditions that we or our customers or end users cannot or choose not to fulfill. The licensing requirements may benefit certain of our competitors, as the licensing process will make our pre-sale and post-sale technical support efforts more cumbersome and less certain and encourage customers in China to pursue alternatives to our products, including semiconductor suppliers based in China, Europe, and Israel.",
    "new": "Our competitive position has been harmed by export controls, and our competitive position and future results will be further harmed, over the long term, if the restrictions remain in place or are expanded in geographic, customer, or product scope, if customers purchase product from competitors, if customers develop their own internal solution, if we are unable to provide contractual warranty or other extended service obligations, if the USG does not grant licenses in a timely manner or denies licenses to significant customers or if we incur significant transition costs. The licensing process may not be resolved before significant business opportunities evaporate. Even if the USG grants any requested licenses, the licenses have already and may in the future be temporary, impose burdensome conditions regarding the installation, maintenance, and use of such products, or include financial or economic requirements that we or our customers or end users cannot or choose not to fulfill. The licensing requirements have already and may in the future benefit certain of our competitors, as the licensing process will make our pre-sale and post-sale technical support efforts more cumbersome and less certain and encourage customers in China, the Middle East, and other regions to pursue alternatives to our products, including semiconductor suppliers based in China, Europe, and Israel.",
    "diff_ops": [
@@ -850,328 +1711,497 @@
      "to pursue alternatives to our products, including semiconductor suppliers based in China, Europe, and Israel."
     ]
    ],
-   "verified": true
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Excerpts confirm escalation of competitive harm, expanded regional scope, and lost business opportunities.",
+   "category_ok": true
   },
   {
-   "change_id": "ri34",
+   "change_id": "ri52",
    "material": true,
    "category": "NEW_RISK",
    "severity": 4,
-   "headline": "AI Diffusion IFR regulatory risk for data center products",
-   "takeaway": "Disclosure of the proposed AI Diffusion IFR highlights the threat of worldwide licensing requirements and complex tier-based restrictions on key data center architectures.",
-   "evidence_quote": "In January 2025, the USG published the AI Diffusion IFR in the Federal Register. The IFR would have imposed a worldwide licensing requirement on our data center products, such as our H200, GB200 and GB300.",
+   "impact": "REVENUE",
+   "headline": "New risk on export controls for networking products",
+   "takeaway": "Nvidia added a risk disclosure regarding potential USG export controls on networking products and interconnects used for large AI clusters.",
+   "evidence_quote": "Export controls restricting our ability to sell data center GPUs may also negatively impact demand for our networking products used in servers containing our GPUs.",
    "evidence_side": "new",
+   "old_quote": "",
    "section": "risk_factors",
    "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "Export controls restricting our ability to sell data center GPUs may also negatively impact demand for our networking products used in servers containing our GPUs. The USG may also impose export controls on our networking products, such as high-speed network interconnects, to limit the ability of downstream parties to create large clusters for frontier model training.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "New text explicitly highlights potential export controls on networking products and high-speed network interconnects.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri45",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 4,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "New disclosure on AI Diffusion IFR regulatory proposal",
+   "takeaway": "The company added a risk factor detailing the January 2025 AI Diffusion IFR and its potential worldwide licensing requirements.",
+   "evidence_quote": "In January 2025, the USG published the AI Diffusion IFR in the Federal Register. The IFR would have imposed a worldwide licensing requirement on our data center products, such as our H200, GB200 and GB300.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [],
    "old": "",
    "new": "In January 2025, the USG published the AI Diffusion IFR in the Federal Register. The IFR would have imposed a worldwide licensing requirement on our data center products, such as our H200, GB200 and GB300. The AI Diffusion IFR would have divided the world into three tiers, relegating most countries to \"Tier 2\" status, and would have created a complex and burdensome scheme for licensing approvals.",
    "diff_ops": [],
-   "verified": true
-  },
-  {
-   "change_id": "md5",
-   "material": true,
-   "category": "BUSINESS_UPDATE",
-   "severity": 4,
-   "headline": "Incurred $4.5 billion H20 inventory charge due to export restrictions",
-   "takeaway": "US export restrictions on the H20 product led to a $4.5 billion inventory and purchase obligation charge in Q1 FY2026, followed by later limited license revenue.",
-   "evidence_quote": "In April 2025, the USG informed us that a license is required for exports of our H20 product into the China market.",
-   "evidence_side": "new",
-   "section": "mdna",
-   "kind": "added",
-   "old": "",
-   "new": "In April 2025, the USG informed us that a license is required for exports of our H20 product into the China market. As a result of these requirements, we incurred a $4.5 billion charge in the first quarter of fiscal year 2026 associated with H20 for excess inventory and purchase obligations, as the demand for H20 diminished. In August 2025, the USG granted licenses that would allow us to ship certain H20 products to certain China-based customers. We generated approximately $60 million in H20 revenue under those licenses.",
-   "diff_ops": [],
-   "verified": true
-  },
-  {
-   "change_id": "ri61",
-   "material": true,
-   "category": "REMOVED_RISK",
-   "severity": 3,
-   "headline": "Removal of legacy export control discussion",
-   "takeaway": "Nvidia removed specific outdated text regarding general USG export control threats, replacing it with a more definitive disclosure regarding current market exclusion in China.",
-   "evidence_quote": "Given the increasing strategic importance of AI and rising geopolitical tensions, the USG has changed and may again change the export control rules at any time and further subject a wider range of our products to export restrictions and licensing requirements, negatively impacting our business and financial results.",
-   "evidence_side": "old",
-   "section": "risk_factors",
-   "kind": "removed",
-   "old": "Given the increasing strategic importance of AI and rising geopolitical tensions, the USG has changed and may again change the export control rules at any time and further subject a wider range of our products to export restrictions and licensing requirements, negatively impacting our business and financial results. In the event of such change, we may be unable to sell our inventory of such products and may be unable to develop replacement products not subject to the licensing requirements, effectively excluding us from all or part of the China market, as well as other impacted markets, including the Middle East and countries designated \"Tier 2\" by the AI Diffusion IFR. For example, the USG has already imposed conditions to limit the ability of foreign firms to create and offer as a service large-scale GPU clusters, for example by imposing license conditions on the use of products to be exported to certain countries, and may impose additional conditions such as requiring chip tracking and throttling mechanisms that could disable or impair GPUs if certain events, including unauthorized system configuration, use, or location, are detected. The USG has already imposed export controls restricting certain gaming GPUs, and if the USG expands such controls to restrict additional gaming products, it may disrupt a significant portion of our supply and distribution chain and negatively impact sales of such products to markets outside China, including the U.S. and Europe. In addition, as the performance of the gaming GPUs increases over time, export controls may have a greater impact on our ability to compete in markets subject to those controls. Export controls may disrupt our supply and distribution chain for a substantial portion of our products, which are warehoused in and distributed from Hong Kong. Export controls restricting our ability to sell data center GPUs may also negatively impact demand for our networking products used in servers containing our GPUs. The USG may also impose export controls on our networking products, such as high-speed network interconnects, to limit the ability of downstream parties to create large clusters for frontier model training. Any new control that impacts a wider range of our products would likely have a disproportionate impact on NVIDIA and may disadvantage us against certain of our competitors that sell chips that are outside the scope of such control. Excessive or shifting export controls have already and may in the future encourage customers outside China and other impacted regions to \"design-out\" certain U.S. semiconductors from their products to reduce the compliance burden and risk, and to ensure that they are able to serve markets worldwide. Excessive or shifting export controls have already encouraged and may in the future encourage overseas governments to request that our customers purchase from our competitors rather than NVIDIA or other U.S. firms, harming our business, market position, and financial results. As a result, excessive or shifting export controls may negatively impact demand for our products and services not only in China, but also in other markets, such as Europe, Latin America, and Southeast Asia. Excessive or shifting export controls increase the risk of investing in U.S. advanced semiconductor products, because by the time a new product is ready for market, it may be subject to new unilateral export controls restricting its sale. At the same time, such controls may increase investment in foreign competitors, which would be less likely to be restricted by U.S. controls. If additional products are subject to worldwide licensing requirements, we may incur significant inventory provisions and excess purchase obligation charges.",
-   "new": "",
-   "diff_ops": [],
-   "verified": true
-  },
-  {
-   "change_id": "ri60",
-   "material": true,
-   "category": "REMOVED_RISK",
-   "severity": 3,
-   "headline": "Removal of older China licensing process details",
-   "takeaway": "The company removed narrative concerning historical compliance with 2022 export controls and old NAC processing hurdles as the regulatory reality in China shifted.",
-   "evidence_quote": "Following these 2022 export controls, we transitioned some operations, including certain testing, validation, and supply and distribution operations out of China and Hong Kong.",
-   "evidence_side": "old",
-   "section": "risk_factors",
-   "kind": "removed",
-   "old": "Following these 2022 export controls, we transitioned some operations, including certain testing, validation, and supply and distribution operations out of China and Hong Kong. Any future transitions could be costly and time consuming, and adversely affect our research and development and supply and distribution operations, as well as our revenue, during any such transition period. We expanded our Data Center product portfolio to offer new solutions, including those for which the USG does not require a license or advance notice before each shipment. To the extent that a customer requires products covered by the licensing requirements, we may seek a license for the customer. However, the licensing process is time-consuming. We have no assurance that the USG will grant such a license or that the USG will act on the license application in a timely manner or at all. Even if a license is approved, it may impose burdensome conditions that we or our customer or end users cannot or decide not to accept. The USG evaluates license requests in a closed process that does not have clear standards or an opportunity for review. For example, the Notified Advanced Computing, or \"NAC,\" process has not resulted in approvals for exports of products to customers in China. The license process for exports to D1 and D4 countries has been time-consuming and resulted in license conditions that are onerous, even for small-sized systems that are not able to train frontier AI models. The requirements have a disproportionate impact on NVIDIA and already have disadvantaged and may in the future disadvantage NVIDIA against certain of our competitors who sell products that are not subject to the new restrictions or may be able to acquire licenses for their products.",
-   "new": "",
-   "diff_ops": [],
-   "verified": true
-  },
-  {
-   "change_id": "ri17",
-   "material": true,
-   "category": "NEW_RISK",
-   "severity": 3,
-   "headline": "Expanded risks concerning strategic investments and ecosystem",
-   "takeaway": "Nvidia added comprehensive risk disclosures regarding potential impairments, illiquidity, and volatility from its private and public investments in the ecosystem.",
-   "evidence_quote": "Our investments in companies could create volatility and fluctuations in our results.",
-   "evidence_side": "new",
-   "section": "risk_factors",
-   "kind": "added",
-   "old": "",
-   "new": "Our investments in companies could create volatility and fluctuations in our results. These investments may generate realized and unrealized gains or losses and we could realize losses up to the value of the investments. We have invested and may continue to invest in our ecosystem. Many of these companies may not achieve profitability in the near term, or at all, and there is no guarantee that we will realize a return on our investment. We may continue to invest in companies to further our strategic objectives and to support certain key business initiatives, which could be subject to delays and challenges in obtaining regulatory approvals. Our investments in private companies include early-stage companies still defining their strategic direction. Many of the securities in which we invest are non-marketable and illiquid at the time of our initial investment. To the extent any of the companies in which we invest are not successful, we could recognize an impairment and/or lose all or part of our investment.",
-   "diff_ops": [],
-   "verified": true
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Added text covers the January 2025 AI Diffusion IFR and its tiered licensing requirements.",
+   "category_ok": true
   },
   {
    "change_id": "ri40",
    "material": true,
    "category": "NEW_RISK",
-   "severity": 3,
-   "headline": "Risk of export controls expanding to gaming GPUs and supply chain impact",
-   "takeaway": "Nvidia highlights potential risks from expanded export controls on gaming GPUs and potential disruptions to its supply chain managed through Hong Kong.",
-   "evidence_quote": "The USG already imposed export controls restricting certain gaming GPUs, and if the USG expands such controls to restrict additional gaming products, it may disrupt a significant portion of our supply and distribution chain and negatively impact sales of such products to markets outside China, including the U.S. and Europe.",
+   "severity": 4,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "Disclosure of USG revenue share expectation on H20 sales",
+   "takeaway": "Nvidia disclosed that USG officials expect to receive 15% or more of revenue generated from licensed H20 chip sales to China.",
+   "evidence_quote": "USG officials expressed an expectation that the USG will receive 15% or more of the revenue generated from licensed sales of our products, but the USG did not publish a regulation codifying such requirement.",
    "evidence_side": "new",
+   "old_quote": "",
    "section": "risk_factors",
    "kind": "added",
+   "flags": [],
    "old": "",
-   "new": "The USG already imposed export controls restricting certain gaming GPUs, and if the USG expands such controls to restrict additional gaming products, it may disrupt a significant portion of our supply and distribution chain and negatively impact sales of such products to markets outside China, including the U.S. and Europe. In addition, as the performance of the gaming GPUs increases over time, export controls may have a greater impact on our ability to compete in markets subject to those controls. Export controls may disrupt our supply and distribution chain for a substantial portion of our products, which are warehoused in and distributed from Hong Kong.",
+   "new": "In August 2025, the USG granted licenses that would allow us to ship certain H20 products to certain China-based customers. We generated approximately $60 million in H20 revenue under those licenses. USG officials expressed an expectation that the USG will receive 15% or more of the revenue generated from licensed sales of our products, but the USG did not publish a regulation codifying such requirement.",
    "diff_ops": [],
-   "verified": true
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "New text outlines the shipment of H20 products and the USG revenue share expectation of 15% or more.",
+   "category_ok": true
   },
   {
-   "change_id": "ri44",
+   "change_id": "md3",
    "material": true,
    "category": "NEW_RISK",
-   "severity": 3,
-   "headline": "Compliance burden and reputational risks from complex export controls",
-   "takeaway": "Nvidia adds a risk factor covering the heavy compliance burden of export controls and potential reputational damage from unsubstantiated diversion claims.",
-   "evidence_quote": "The increasingly complex export controls impose complex and burdensome compliance obligations on our partners, suppliers, and customers.",
+   "severity": 4,
+   "impact": "OPERATIONS_SUPPLY",
+   "headline": "New risk disclosure regarding data center energy and capital constraints",
+   "takeaway": "Nvidia added a risk disclosure highlighting that customer deployment of AI infrastructure is vulnerable to shortages in data centers, energy, and capital.",
+   "evidence_quote": "The availability of data centers, energy, and capital to support the buildout of NVIDIA AI infrastructure",
    "evidence_side": "new",
-   "section": "risk_factors",
+   "old_quote": "",
+   "section": "mdna",
    "kind": "added",
+   "flags": [],
    "old": "",
-   "new": "The increasingly complex export controls impose complex and burdensome compliance obligations on our partners, suppliers, and customers. While we seek to strictly comply with all applicable export control regulators, reports of diversion of controlled products, even when unsubstantiated and untrue, may negatively impact our business, relationships with partners and customers, and our reputation. Incorrect allegations that our compliance efforts satisfy the letter but not the \"spirit\" of the applicable regulations, as well as incorrect allegations that legitimate and appropriate business is using supposed \"loopholes\" in the export controls may negatively impact our business, relationships with partners and customers, and our reputation.",
+   "new": "The availability of data centers, energy, and capital to support the buildout of NVIDIA AI infrastructure by our customers and partners is crucial, and any shortage of these or other necessary resources could impact our future revenue and financial performance. Expanding energy capacity to meet demand is a complex, multi-year process that involves significant regulatory, technical, and construction challenges. In addition, access to capital can be particularly constrained for less-capitalized companies, which may face difficulties securing financing for large-scale infrastructure projects. These limitations could delay customer and partner deployments or reduce the scale of accelerated computing and AI adoption.",
    "diff_ops": [],
-   "verified": true
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Added paragraph discusses risks related to shortages of data centers, energy, and capital for AI infrastructure.",
+   "category_ok": true
   },
   {
-   "change_id": "ri22",
+   "change_id": "md12",
    "material": true,
    "category": "NEW_RISK",
-   "severity": 3,
-   "headline": "Exposure to counterparty and infrastructure buildout risks from customer arrangements",
-   "takeaway": "NVIDIA highlights new counterparty risks arising from long-term capacity purchase obligations and financial guarantees provided to support customer datacenter infrastructure buildouts.",
-   "evidence_quote": "We have entered and may in the future enter into commercial arrangements, including long-term capacity purchase obligations and financial guarantees, and have been asked to offer financing arrangements to support our customers' and partners' buildout of datacenter infrastructure.",
+   "severity": 4,
+   "impact": "BALANCE_SHEET",
+   "headline": "Nvidia discloses $3.5 billion in partner land, power, and shell guarantees",
+   "takeaway": "The company revealed significant off-balance-sheet commercial guarantees provided to early-stage companies to support datacenter build-outs.",
+   "evidence_quote": "We provided $3.5 billion in land, power, and shell guarantees to early\u2010stage companies, generally over multi\u2010year periods.",
    "evidence_side": "new",
-   "section": "risk_factors",
+   "old_quote": "",
+   "section": "mdna",
    "kind": "added",
+   "flags": [
+    "red_flag"
+   ],
    "old": "",
-   "new": "We have entered and may in the future enter into commercial arrangements, including long-term capacity purchase obligations and financial guarantees, and have been asked to offer financing arrangements to support our customers' and partners' buildout of datacenter infrastructure. We have not entered into any financing arrangements. Commercial arrangements expose us to counterparty risk, including customers' or partners' inability to fulfill their financial commitments and secure necessary financing or infrastructure, the occurrence of significant project delays, and counterparty financial distress or insolvency, all of which may negatively impact our business, financial condition, or results of operations. Financing arrangements, if undertaken, may in some circumstances result in lower upfront cash flows associated with extended payment terms or payment terms made over a multi-year term and may increase credit risk.",
+   "new": "\u2022To support the build-out of complex datacenter infrastructures, we enter into commercial arrangements, including guarantees with partners. We provided $3.5 billion in land, power, and shell guarantees to early\u2010stage companies, generally over multi\u2010year periods. If the escrow and the partners' operating activities are not sufficient to cover an event of default under these guarantees, we may elect to assume the underlying leases for internal use or sublease them to third parties.",
    "diff_ops": [],
-   "verified": true
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Excerpts confirm $3.5B land, power, and shell guarantees to early-stage companies.",
+   "category_ok": true
   },
   {
-   "change_id": "ri5",
+   "change_id": "md50",
    "material": true,
    "category": "NEW_RISK",
-   "severity": 3,
-   "headline": "New IP license agreement with Groq carries execution and recovery risks",
-   "takeaway": "NVIDIA disclosed significant upfront payments for an IP license from Groq, noting risks that the technology may not be successfully integrated or recover the associated costs.",
-   "evidence_quote": "We have entered into an intellectual property license arrangement with Groq, Inc., or Groq, that required significant, nonrefundable payments. Successfully incorporating the licensed technology into our architectures and product roadmaps requires significant engineering effort and may not occur on expected timelines or at all.",
+   "severity": 4,
+   "impact": "BALANCE_SHEET",
+   "headline": "Unrecognized tax benefits nearly double; new IRS examination disclosed",
+   "takeaway": "Unrecognized tax benefits rose to $4.0 billion, and the company disclosed a new IRS audit for fiscal years 2023 and 2024.",
+   "evidence_quote": "Unrecognized tax benefits of $4.0 billion, which includes related interest and penalties of $374 million, were recorded in non-current income tax payable at the end of fiscal year 2026.",
    "evidence_side": "new",
-   "section": "risk_factors",
-   "kind": "added",
-   "old": "",
-   "new": "We have entered into an intellectual property license arrangement with Groq, Inc., or Groq, that required significant, nonrefundable payments. Successfully incorporating the licensed technology into our architectures and product roadmaps requires significant engineering effort and may not occur on expected timelines or at all. The licensed technology may not achieve the desired results as designed or achieve customer or ecosystem adoption. The economic outcomes of this arrangement depend on our ability to translate the licensed technology into commercially viable products and services over time, and we may be unable to recover the associated costs or realize an adequate return on this spend. If our efforts to use the licensed technology are delayed or unsuccessful, our business, operating results, and financial condition could be negatively impacted.",
-   "diff_ops": [],
-   "verified": true
-  },
-  {
-   "change_id": "ri30",
-   "material": true,
-   "category": "NEW_RISK",
-   "severity": 3,
-   "headline": "New H200 China licensing program subject to U.S. import tariffs and inspection",
-   "takeaway": "NVIDIA disclosed a newly granted U.S. license allowing small shipments of H200 products to China, contingent on a U.S. inspection process that incurs a 25% tariff upon importation.",
-   "evidence_quote": "In February 2026, the USG granted a license that would allow us to ship small amounts of H200 products to specific China-based customers. To date, we have not generated any revenue under the H200 licensing program, and do not yet know whether any imports will be allowed into China.",
-   "evidence_side": "new",
-   "section": "risk_factors",
-   "kind": "added",
-   "old": "",
-   "new": "In February 2026, the USG granted a license that would allow us to ship small amounts of H200 products to specific China-based customers. To date, we have not generated any revenue under the H200 licensing program, and do not yet know whether any imports will be allowed into China. The license requires that the H200s go through an inspection process in the United States prior to any shipment to the customer. As a result, any H200 shipped under the new licensing program will be subject to a 25% tariff upon importation into the United States.",
-   "diff_ops": [],
-   "verified": true
-  },
-  {
-   "change_id": "ri20",
-   "material": true,
-   "category": "BUSINESS_UPDATE",
-   "severity": 3,
-   "headline": "Customer concentration update for fiscal year 2026",
-   "takeaway": "Sales to one direct customer represented 22% of total revenue and another represented 14% in fiscal year 2026.",
-   "evidence_quote": "For fiscal year 2026, sales to one direct customer represented 22% of total revenue and sales to another direct customer represented 14% of total revenue",
-   "evidence_side": "new",
-   "section": "risk_factors",
+   "old_quote": "Unrecognized tax benefits of $2.2 billion, which includes related interest and penalties of $251 million, were recorded in non-current income tax payable at the end of fiscal year 2025.",
+   "section": "mdna",
    "kind": "modified",
-   "old": "We have experienced periods where we receive a significant amount of our revenue from a limited number of customers, and this trend may continue. Sales to direct Customers A, B and C represented 12%, 11% and 11% of total revenue, respectively, for fiscal year 2025, all of which were primarily attributable to the Compute & Networking segment. With several of these partners, we are selling multiple products and systems in our portfolio through their channels. Our operating results depend on sales to our partner network, as well as the ability of these partners to sell products that incorporate our technologies. We have a small number of partners that are involved in system integration with our key customers. As our system design becomes increasingly complex, system integrators may be unable to meet specifications of our key customers. Changes in our partners' or customers' business models or their ownership can reduce the number of partners available to us and harm our ability to sell our advanced data center systems to customers. In the future, these partners may decide to purchase fewer products, not to incorporate our products into their ecosystem, or to alter their purchasing patterns in some other way. Because most of our sales are made on a purchase order basis, our customers can generally cancel, change, or delay product purchase commitments with little notice to us and without penalty. Our partners or customers may develop their own solutions; our customers may purchase products from our competitors; and our partners may discontinue sales or lose market share in the markets for which they purchase our products, all of which may alter partners' or customers' purchasing patterns. Many of our indirect customers often do not purchase directly from us but through multiple OEMs, ODMs, system integrators, distributors, and other channel partners. For fiscal year 2025, an indirect customer which primarily purchases our products through system integrators and distributors, including through Customer B, is estimated to represent 10% or more of total revenue, attributable to the Compute & Networking segment. If end demand increases or our finished goods supply availability is concentrated near a quarter end, the system integrators, distributors, and channel partners may have limited ability to increase their credit, which could impact the timing and amount of our revenue. The loss of any of our large customers, a significant reduction in purchases by them, our inability to sell to a customer due to U.S. or other countries' trade restrictions, or any difficulties in collecting accounts receivable would likely harm our financial condition and results of operations.",
-   "new": "We have experienced periods where we receive a significant amount of our revenue from a limited number of customers, and this trend may continue. For fiscal year 2026, sales to one direct customer represented 22% of total revenue and sales to another direct customer represented 14% of total revenue, all of which were primarily attributable to the Compute & Networking segment. With several of these partners, we are selling multiple products and systems in our portfolio through their channels. Our operating results depend on sales to our partner network, as well as the ability of these partners to sell products that incorporate our technologies. We have a small number of partners that are involved in system integration with our key customers. As our system design becomes increasingly complex, system integrators may be unable to meet specifications of our key customers. Changes in our partners' or customers' business models or their ownership can reduce the number of partners available to us and harm our ability to sell our advanced data center systems to customers. In the future, these partners may decide to purchase fewer products, not to incorporate our products into their ecosystem, or to alter their purchasing patterns in some other way. Because most of our sales are made on a purchase order basis, our customers can generally cancel, change, or delay product purchase commitments with little notice to us and without penalty. Our partners or customers may develop their own solutions; our customers may purchase products from our competitors; and our partners may discontinue sales or lose market share in the markets for which they purchase our products, all of which may alter partners' or customers' purchasing patterns. Many of our indirect customers often do not purchase directly from us but through multiple OEMs, ODMs, system integrators, distributors, and other channel partners. We generate a significant amount of our revenue from a limited number of indirect customers, and we estimate some individually representing 10% or more of our revenue. If end demand increases or our finished goods supply availability is concentrated near a quarter end, the system integrators, distributors, and channel partners may have limited ability to increase their credit, which could impact the timing and amount of our revenue. The loss of any of our large customers, a significant reduction in purchases by them, our inability to sell to a customer due to U.S. or other countries' trade restrictions, or any difficulties in collecting accounts receivable would likely harm our financial condition and results of operations.",
+   "flags": [
+    "date_shift"
+   ],
+   "old": "Unrecognized tax benefits of $2.2 billion, which includes related interest and penalties of $251 million, were recorded in non-current income tax payable at the end of fiscal year 2025. We are unable to estimate the timing of any potential tax liability, interest payments, or penalties in individual years due to uncertainties in the underlying income tax positions and the timing of the effective settlement of such tax positions. Refer to Note 13 of the Notes to the Consolidated Financial Statements in Part IV, Item 15 of this Annual Report on Form 10-K for further information.",
+   "new": "Unrecognized tax benefits of $4.0 billion, which includes related interest and penalties of $374 million, were recorded in non-current income tax payable at the end of fiscal year 2026. We are unable to estimate the timing of any potential tax liability, interest payments, or penalties in individual years due to uncertainties in the underlying income tax positions and the timing of the effective settlement of such tax positions. We are currently under examination by the Internal Revenue Service for our fiscal years 2023 and 2024. Refer to Note 13 of the Notes to the Consolidated Financial Statements in Part IV, Item 15 of this Annual Report on Form 10-K for further information.",
    "diff_ops": [
     [
      "=",
-     "We have experienced periods where we receive a significant amount of our revenue from a limited number of customers, and this trend may continue."
+     "Unrecognized tax benefits of"
     ],
     [
      "-",
-     "Sales"
+     "$2.2"
     ],
     [
      "+",
-     "For fiscal year 2026, sales"
+     "$4.0"
     ],
     [
      "=",
-     "to"
-    ],
-    [
-     "+",
-     "one"
-    ],
-    [
-     "=",
-     "direct"
+     "billion, which includes related interest and penalties of"
     ],
     [
      "-",
-     "Customers A, B"
+     "$251"
     ],
     [
      "+",
-     "customer represented 22% of total revenue"
+     "$374"
     ],
     [
      "=",
-     "and"
+     "million, were recorded in non-current income tax payable at the end of fiscal year"
     ],
     [
      "-",
-     "C"
+     "2025."
     ],
     [
      "+",
-     "sales to another direct customer"
+     "2026."
     ],
     [
      "=",
-     "represented"
-    ],
-    [
-     "-",
-     "12%, 11% and 11%"
+     "We are unable to estimate the timing of any potential tax liability, interest payments, or penalties in individual years due to uncertainties in the underlying income tax positions and the timing of the effective settlement of such tax positions."
     ],
     [
      "+",
-     "14%"
+     "We are currently under examination by the Internal Revenue Service for our fiscal years 2023 and 2024."
     ],
     [
      "=",
-     "of total revenue,"
-    ],
-    [
-     "-",
-     "respectively, for fiscal year 2025,"
-    ],
-    [
-     "=",
-     "all of which were primarily attributable to the Compute & Networking segment. With several of these partners, we are selling multiple products and systems in our portfolio through their channels. Our operating results depend on sales to our partner network, as well as the ability of these partners to sell products that incorporate our technologies. We have a small number of partners that are involved in system integration with our key customers. As our system design becomes increasingly complex, system integrators may be unable to meet specifications of our key customers. Changes in our partners' or customers' business models or their ownership can reduce the number of partners available to us and harm our ability to sell our advanced data center systems to customers. In the future, these partners may decide to purchase fewer products, not to incorporate our products into their ecosystem, or to alter their purchasing patterns in some other way. Because most of our sales are made on a purchase order basis, our customers can generally cancel, change, or delay product purchase commitments with little notice to us and without penalty. Our partners or customers may develop their own solutions; our customers may purchase products from our competitors; and our partners may discontinue sales or lose market share in the markets for which they purchase our products, all of which may alter partners' or customers' purchasing patterns. Many of our indirect customers often do not purchase directly from us but through multiple OEMs, ODMs, system integrators, distributors, and other channel partners."
-    ],
-    [
-     "-",
-     "For fiscal year 2025, an"
-    ],
-    [
-     "+",
-     "We generate a significant amount of our revenue from a limited number of"
-    ],
-    [
-     "=",
-     "indirect"
-    ],
-    [
-     "-",
-     "customer which primarily purchases our products through system integrators"
-    ],
-    [
-     "+",
-     "customers,"
-    ],
-    [
-     "=",
-     "and"
-    ],
-    [
-     "-",
-     "distributors, including through Customer B, is estimated to represent"
-    ],
-    [
-     "+",
-     "we estimate some individually representing"
-    ],
-    [
-     "=",
-     "10% or more of"
-    ],
-    [
-     "-",
-     "total revenue, attributable to the Compute & Networking segment."
-    ],
-    [
-     "+",
-     "our revenue."
-    ],
-    [
-     "=",
-     "If end demand increases or our finished goods supply availability is concentrated near a quarter end, the system integrators, distributors, and channel partners may have limited ability to increase their credit, which could impact the timing and amount of our revenue. The loss of any of our large customers, a significant reduction in purchases by them, our inability to sell to a customer due to U.S. or other countries' trade restrictions, or any difficulties in collecting accounts receivable would likely harm our financial condition and results of operations."
+     "Refer to Note 13 of the Notes to the Consolidated Financial Statements in Part IV, Item 15 of this Annual Report on Form 10-K for further information."
     ]
    ],
-   "verified": true
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Tax benefits rose from $2.2B to $4.0B and IRS exam disclosure is explicitly new.",
+   "category_ok": true
   },
   {
-   "change_id": "ri37",
+   "change_id": "ri10",
    "material": true,
    "category": "NEW_RISK",
    "severity": 3,
-   "headline": "Increased geopolitical risks regarding potential export control changes",
-   "takeaway": "Nvidia added a new warning about the risk of sudden export control rule changes and potential unsellable inventory.",
-   "evidence_quote": "Given the increasing strategic importance of AI and rising geopolitical tensions, the USG has changed and may again change the export control rules at any time",
+   "impact": "OPERATIONS_SUPPLY",
+   "headline": "Customer AI infrastructure buildout limited by data center resources",
+   "takeaway": "NVIDIA added a risk factor warning that data center, energy, and capital constraints could limit customer AI adoption.",
+   "evidence_quote": "The availability of data centers, energy, and capital to support the buildout of NVIDIA AI infrastructure by our customers and partners is crucial,",
    "evidence_side": "new",
+   "old_quote": "",
    "section": "risk_factors",
    "kind": "added",
+   "flags": [],
    "old": "",
-   "new": "Given the increasing strategic importance of AI and rising geopolitical tensions, the USG has changed and may again change the export control rules at any time and further subject a wider range of our products to export restrictions and licensing requirements, negatively impacting our business and financial results. In the event of such change, we may be unable to sell our inventory of such products and may be unable to develop replacement products not subject to the licensing requirements.",
+   "new": "The availability of data centers, energy, and capital to support the buildout of NVIDIA AI infrastructure by our customers and partners is crucial, and any shortage of these and other necessary resources could impact our future revenue and financial performance. Expanding energy capacity to meet demand is a complex, multi-year process involving significant regulatory, technical, and construction challenges. In addition, access to capital can be particularly constrained for less-capitalized companies, which may face difficulties securing financing for large-scale infrastructure projects. These limitations could delay customer and partner deployments or reduce the scale of accelerated computing and AI adoption.",
    "diff_ops": [],
-   "verified": true
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Added risk factor explicitly discusses data center, energy, and capital constraints.",
+   "category_ok": true
   },
   {
-   "change_id": "ri9",
+   "change_id": "ri29",
    "material": true,
-   "category": "ESCALATED",
+   "category": "NEW_RISK",
    "severity": 3,
-   "headline": "Geopolitical and non-binding demand announcement risks highlighted",
-   "takeaway": "The company added specific commentary regarding risks from non-binding public purchase announcements complicating demand estimation alongside supply chain geopolitical concerns.",
-   "evidence_quote": "Publicly announced intentions by governments or other companies to purchase our products can further complicate our demand estimates, as such announcements are often non-binding and may not result in committed volumes.",
+   "impact": "BALANCE_SHEET",
+   "headline": "Counterparty and capacity purchase obligations exposure",
+   "takeaway": "NVIDIA highlights risks from long-term capacity purchase obligations and potential customer financing arrangements.",
+   "evidence_quote": "We have entered and may in the future enter into commercial arrangements, including long-term capacity purchase obligations and financial guarantees,",
    "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [
+    "red_flag"
+   ],
+   "old": "",
+   "new": "We have entered and may in the future enter into commercial arrangements, including long-term capacity purchase obligations and financial guarantees, and have been asked to offer financing arrangements to support our customers' and partners' buildout of datacenter infrastructure. We have not entered into any financing arrangements. Commercial arrangements expose us to counterparty risk, including customers' or partners' inability to fulfill their financial commitments and secure necessary financing or infrastructure, the occurrence of significant project delays, and counterparty financial distress or insolvency, all of which may negatively impact our business, financial condition, or results of operations. Financing arrangements, if undertaken, may in some circumstances result in lower upfront cash flows associated with extended payment terms or payment terms made over a multi-year term and may increase credit risk.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Text confirms new disclosures regarding capacity purchase obligations and commercial arrangements.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri72",
+   "material": true,
+   "category": "REMOVED_RISK",
+   "severity": 3,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "Specific details on China export licensing risks removed",
+   "takeaway": "NVIDIA removed a detailed paragraph discussing specific operational transitions out of China and difficulties with the NAC export licensing process.",
+   "evidence_quote": "Following these 2022 export controls, we transitioned some operations, including certain testing, validation, and supply and distribution operations out of China and Hong Kong.",
+   "evidence_side": "old",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "removed",
+   "flags": [],
+   "old": "Following these 2022 export controls, we transitioned some operations, including certain testing, validation, and supply and distribution operations out of China and Hong Kong. Any future transitions could be costly and time consuming, and adversely affect our research and development and supply and distribution operations, as well as our revenue, during any such transition period. We expanded our Data Center product portfolio to offer new solutions, including those for which the USG does not require a license or advance notice before each shipment. To the extent that a customer requires products covered by the licensing requirements, we may seek a license for the customer. However, the licensing process is time-consuming. We have no assurance that the USG will grant such a license or that the USG will act on the license application in a timely manner or at all. Even if a license is approved, it may impose burdensome conditions that we or our customer or end users cannot or decide not to accept. The USG evaluates license requests in a closed process that does not have clear standards or an opportunity for review. For example, the Notified Advanced Computing, or \"NAC,\" process has not resulted in approvals for exports of products to customers in China. The license process for exports to D1 and D4 countries has been time-consuming and resulted in license conditions that are onerous, even for small-sized systems that are not able to train frontier AI models. The requirements have a disproportionate impact on NVIDIA and already have disadvantaged and may in the future disadvantage NVIDIA against certain of our competitors who sell products that are not subject to the new restrictions or may be able to acquire licenses for their products.",
+   "new": "",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "OLD has a paragraph about export controls that is entirely absent in NEW.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri24",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 3,
+   "impact": "BALANCE_SHEET",
+   "headline": "New risk factor added regarding volatility of investments in ecosystem",
+   "takeaway": "Nvidia added a risk factor concerning potential financial volatility, impairments, and illiquidity associated with strategic ecosystem and private company investments.",
+   "evidence_quote": "Our investments in companies could create volatility and fluctuations in our results. These investments may generate realized and unrealized gains or losses and we could realize losses up to the value of the investments.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "Our investments in companies could create volatility and fluctuations in our results. These investments may generate realized and unrealized gains or losses and we could realize losses up to the value of the investments. We have invested and may continue to invest in our ecosystem. Many of these companies may not achieve profitability in the near term, or at all, and there is no guarantee that we will realize a return on our investment. We may continue to invest in companies to further our strategic objectives and to support certain key business initiatives, which could be subject to delays and challenges in obtaining regulatory approvals. Our investments in private companies include early-stage companies still defining their strategic direction. Many of the securities in which we invest are non-marketable and illiquid at the time of our initial investment. To the extent any of the companies in which we invest are not successful, we could recognize an impairment and/or lose all or part of our investment.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "New paragraph details risks and volatility regarding investments in ecosystem companies.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri41",
+   "material": true,
+   "category": "BUSINESS_UPDATE",
+   "severity": 3,
+   "impact": "MARGINS",
+   "headline": "H200 shipments to China subject to U.S. inspection and 25% tariff",
+   "takeaway": "Nvidia disclosed that any H200 products shipped to China under a newly granted license will require U.S. inspection and incur a 25% U.S. import tariff.",
+   "evidence_quote": "The license requires that the H200s go through an inspection process in the United States prior to any shipment to the customer. As a result, any H200 shipped under the new licensing program will be subject to a 25% tariff upon importation into the United States.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "In February 2026, the USG granted a license that would allow us to ship small amounts of H200 products to specific China-based customers. To date, we have not generated any revenue under the H200 licensing program, and do not yet know whether any imports will be allowed into China. The license requires that the H200s go through an inspection process in the United States prior to any shipment to the customer. As a result, any H200 shipped under the new licensing program will be subject to a 25% tariff upon importation into the United States.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Excerpt details February 2026 U.S. license allowing H200 shipments with 25% tariff.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri13",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 3,
+   "impact": "OPERATIONS_SUPPLY",
+   "headline": "New risk disclosed regarding scaling U.S. domestic manufacturing capacity",
+   "takeaway": "Nvidia warns of potential delays and supply shortfalls as it scales up its U.S.-based manufacturing operations and relies on the domestic ecosystem.",
+   "evidence_quote": "We are increasing our U.S.-based manufacturing and investing in specialized equipment and processes to support domestic production.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "We are increasing our U.S.-based manufacturing and investing in specialized equipment and processes to support domestic production. We may experience delays or difficulties in scaling production as planned. Our ability to increase manufacturing capabilities will depend on the domestic manufacturing ecosystem's capacity to ramp production supply to the required volume timely. Delays or shortfalls could impact our ability to meet demand.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Added text discusses increasing U.S. manufacturing and potential scaling delays.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri63",
+   "material": true,
+   "category": "REMOVED_RISK",
+   "severity": 3,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "Removal of outdated AI Diffusion IFR risk description",
+   "takeaway": "Nvidia removed an older, highly detailed risk factor describing the pending 120-day compliance period of the AI Diffusion IFR.",
+   "evidence_quote": "On January 15, 2025, the USG published the \"AI Diffusion\" IFR in the Federal Register.",
+   "evidence_side": "old",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "removed",
+   "flags": [],
+   "old": "On January 15, 2025, the USG published the \"AI Diffusion\" IFR in the Federal Register. After a 120-day delayed compliance period, the IFR will, unless modified, impose a worldwide licensing requirement on all products classified under Export Control Classification Numbers, or ECCNs, 3A090.a, 4A090.a, or corresponding .z ECCNs, including all related software and technology. Any system that incorporates one or more of the covered integrated circuits, or ICs, (including but not limited to NVIDIA DGX, HGX, and MGX systems) will be covered by the new licensing requirement. The licensing requirement will include future NVIDIA ICs, boards, or systems classified with ECCN 3A090.a or 4A090.a, or corresponding .z ECCNs, achieving certain total processing performance and/or performance density.",
+   "new": "",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Excerpts confirm the removal of the AI Diffusion IFR risk paragraph.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri23",
+   "material": true,
+   "category": "BUSINESS_UPDATE",
+   "severity": 3,
+   "impact": "BALANCE_SHEET",
+   "headline": "Removal of investment portfolio and public equity risk disclosures",
+   "takeaway": "Nvidia trimmed extensive disclosures concerning the volatility, illiquidity, and impairment risks of its public and private equity investment portfolio.",
+   "evidence_quote": "In addition, to the extent that our perceived ability to consummate acquisitions is harmed, future acquisitions may be more difficult, complex or expensive.",
+   "evidence_side": "new",
+   "old_quote": "Further, our investments in publicly traded companies could create volatility in our results and may generate losses up to the value of the investment.",
    "section": "risk_factors",
    "kind": "modified",
+   "flags": [],
+   "old": "We acquire and invest in businesses that offer products, services and technologies that we believe will help expand or enhance our strategic objectives. Acquisitions or investments involve significant challenges and risks and could impair our ability to grow our business, develop new products or sell our products and ultimately could have a negative impact on our financial results. If we pursue a particular transaction, we may limit our ability to enter into other transactions that could help us achieve our other strategic objectives. If we are unable to timely complete acquisitions, including due to delays and challenges in obtaining regulatory approvals, we may be unable to pursue other transactions, we may not be able to retain critical talent from the target company, technology may evolve and make the acquisition less attractive, and other changes can take place, which could reduce the anticipated benefits of the transaction and negatively impact our business. Regulators could also impose conditions that reduce the ultimate value of our acquisitions. In addition, to the extent that our perceived ability to consummate acquisitions has been harmed, future acquisitions may be more difficult, complex or expensive. Further, our investments in publicly traded companies could create volatility in our results and may generate losses up to the value of the investment. In addition, we have invested and may continue to invest in private companies to further our strategic objectives and to support certain key business initiatives. These companies can include early-stage companies still defining their strategic direction. Many of the instruments in which we invest are non-marketable and illiquid at the time of our initial investment, and we are not always able to achieve a return. To the extent any of the companies in which we invest are not successful, we could recognize an impairment and/or lose all or part of our investment. Our investment portfolio contains industry sector concentration risks, and a decline in any one or multiple industry sectors could increase our impairment losses.",
+   "new": "We acquire and invest in businesses that offer products, services and technologies that we believe will help expand or enhance our strategic objectives. Acquisitions or investments involve significant challenges and risks and could impair our ability to grow our business, develop new products or sell our products and ultimately could have a negative impact on our financial results. If we pursue a particular transaction, we may limit our ability to enter into other transactions that could help us achieve our other strategic objectives. If we are unable to timely complete acquisitions, including due to delays and challenges in obtaining regulatory approvals, we may be unable to pursue other transactions, we may not be able to retain critical talent from the target company, technology may evolve and make the acquisition less attractive, and other changes can take place, which could reduce the anticipated benefits of the transaction and negatively impact our business. Regulators could also impose conditions that reduce the ultimate value of our acquisitions. In addition, to the extent that our perceived ability to consummate acquisitions is harmed, future acquisitions may be more difficult, complex or expensive.",
+   "diff_ops": [
+    [
+     "=",
+     "We acquire and invest in businesses that offer products, services and technologies that we believe will help expand or enhance our strategic objectives. Acquisitions or investments involve significant challenges and risks and could impair our ability to grow our business, develop new products or sell our products and ultimately could have a negative impact on our financial results. If we pursue a particular transaction, we may limit our ability to enter into other transactions that could help us achieve our other strategic objectives. If we are unable to timely complete acquisitions, including due to delays and challenges in obtaining regulatory approvals, we may be unable to pursue other transactions, we may not be able to retain critical talent from the target company, technology may evolve and make the acquisition less attractive, and other changes can take place, which could reduce the anticipated benefits of the transaction and negatively impact our business. Regulators could also impose conditions that reduce the ultimate value of our acquisitions. In addition, to the extent that our perceived ability to consummate acquisitions"
+    ],
+    [
+     "-",
+     "has been"
+    ],
+    [
+     "+",
+     "is"
+    ],
+    [
+     "=",
+     "harmed, future acquisitions may be more difficult, complex or expensive."
+    ],
+    [
+     "-",
+     "Further, our investments in publicly traded companies could create volatility in our results and may generate losses up to the value of the investment. In addition, we have invested and may continue to invest in private companies to further our strategic objectives and to support certain key business initiatives. These companies can include early-stage companies still defining their strategic direction. Many of the instruments in which we invest are non-marketable and illiquid at the time of our initial investment, and we are not always able to achieve a return. To the extent any of the companies in which we invest are not successful, we could recognize an impairment and/or lose all or part of our investment. Our investment portfolio contains industry sector concentration risks, and a decline in any one or multiple industry sectors could increase our impairment losses."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "The text concerning public equity and private company investments was removed from the new excerpt.",
+   "category_ok": true
+  },
+  {
+   "change_id": "md4",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 3,
+   "impact": "OPERATIONS_SUPPLY",
+   "headline": "New risk factors regarding annual product cadence and Blackwell Ultra rollout",
+   "takeaway": "Nvidia added disclosures on the operational and financial risks associated with maintaining a strict one-year product transition cadence.",
+   "evidence_quote": "We continue to execute Data Center compute product introductions, bringing new advanced architectures on a one-year product cadence,",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "mdna",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "We continue to execute Data Center compute product introductions, bringing new advanced architectures on a one-year product cadence, including our Rubin platform. We began shipping production units of our new Blackwell Ultra platforms including GB300 in the second quarter of fiscal year 2026. The complexity of our product transitions and sophisticated system configurations has and may in the future cause delays in production and create challenges in managing supply and demand. This could further result in revenue volatility, quality issues, increased inventory provisions, decreases in product yields and higher material costs, and/or increased warranty costs. Customers may postpone purchasing new architectures or may adopt new technologies more gradually than anticipated, affecting our revenue timing and supply chain expenses.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "New text details risks of annual product cadences and Blackwell Ultra introductions.",
+   "category_ok": true
+  },
+  {
+   "change_id": "md46",
+   "material": true,
+   "category": "GUIDANCE_CHANGE",
+   "severity": 3,
+   "impact": "CASH_FLOW_CAPEX",
+   "headline": "Discloses post-period share repurchases under pre-established plan",
+   "takeaway": "The company repurchased 8 million shares for $1.5 billion between January 26 and February 20, 2026.",
+   "evidence_quote": "From January 26, 2026 through February 20, 2026, we repurchased 8 million shares for $1.5 billion pursuant to a pre-established trading plan.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "mdna",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "From January 26, 2026 through February 20, 2026, we repurchased 8 million shares for $1.5 billion pursuant to a pre-established trading plan. We may execute repurchases from time to time, subject to market conditions, operating requirements, and other investment opportunities, in the open market, in privately negotiated transactions, pursuant to a Rule 10b5-1 trading plan or in structured share repurchase agreements in compliance with Rule 10b-18 of the Exchange Act. Our share repurchase program may be suspended at any time at our discretion.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Category should be BUSINESS_UPDATE or similar; GUIDANCE_CHANGE is inaccurate for historical share repurchases.",
+   "category_ok": false
+  },
+  {
+   "change_id": "md8",
+   "material": true,
+   "category": "BUSINESS_UPDATE",
+   "severity": 3,
+   "impact": "OPERATIONS_SUPPLY",
+   "headline": "Company expanding supply chain footprint into U.S. and Latin America",
+   "takeaway": "Nvidia is diversifying its manufacturing footprint beyond Asia to add resiliency for AI infrastructure demand.",
+   "evidence_quote": "While currently our supply chain is mainly concentrated in Asia, we are expanding into the U.S. and Latin America.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "mdna",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "While currently our supply chain is mainly concentrated in Asia, we are expanding into the U.S. and Latin America. These moves are expected to strengthen our supply chain, add resiliency and redundancy, and meet the growing demand for AI infrastructure. Our ability to increase manufacturing capabilities will depend on the local region's manufacturing ecosystem's capacity to ramp production supply to the required volume and on a timely basis.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "New excerpt discusses expanding the supply chain into the U.S. and Latin America.",
+   "category_ok": true
+  },
+  {
+   "change_id": "md58",
+   "material": true,
+   "category": "REMOVED_RISK",
+   "severity": 3,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "Removed discussion of China-specific product portfolio and export licenses",
+   "takeaway": "The company dropped descriptive commentary regarding China-specific products and ongoing export control compliance disclosures from this section.",
+   "evidence_quote": "We expanded our Data Center product portfolio to offer new solutions, including those for which the USG does not require a license or advance notice before each shipment.",
+   "evidence_side": "old",
+   "old_quote": "",
+   "section": "mdna",
+   "kind": "removed",
+   "flags": [],
+   "old": "We expanded our Data Center product portfolio to offer new solutions, including those for which the USG does not require a license or advance notice before each shipment. We ramped new products designed specifically for China that do not require an export control license. Our Data Center revenue in China grew in fiscal year 2025. As a percentage of total Data Center revenue, it remains well below levels seen prior to the onset of export controls in October 2023. The market in China for datacenter solutions remains competitive. We will continue to comply with export controls while serving our customers. To the extent that a customer requires products covered by the licensing requirements, we may seek a license for the customer but have no assurance that the USG will grant such a license, or that the USG will act on the license application in a timely manner or at all.",
+   "new": "",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Excerpts confirm the China-specific portfolio and export license paragraph was removed.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri11",
+   "material": true,
+   "category": "BUSINESS_UPDATE",
+   "severity": 2,
+   "impact": "OPERATIONS_SUPPLY",
+   "headline": "Demand estimation risk updated to include non-binding customer announcements",
+   "takeaway": "Nvidia added disclosure about the complication of non-binding public purchase announcements by governments and companies affecting demand estimation.",
+   "evidence_quote": "Publicly announced intentions by governments or other companies to purchase our products can further complicate our demand estimates, as such announcements are often non-binding and may not result in committed volumes.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
    "old": "Challenges in estimating demand could become more pronounced or volatile in the future on both a global and regional basis. Extended lead times may occur if we experience other supply constraints caused by natural disasters, pandemics or other events. In addition, geopolitical tensions, such as those involving Taiwan and China, which comprise a significant portion of our revenue and where we have suppliers, contract manufacturers, and assembly partners who are critical to our supply continuity, could have a material adverse impact on us.",
    "new": "Challenges in estimating demand could become more pronounced or volatile in the future on both a global and regional basis. Extended lead times may occur if we experience other supply constraints caused by natural disasters, pandemics or other events. Geopolitical tensions in regions where we rely on suppliers, contract manufacturers, and assembly partners that are critical to our supply continuity, could have a material adverse impact on us. Publicly announced intentions by governments or other companies to purchase our products can further complicate our demand estimates, as such announcements are often non-binding and may not result in committed volumes.",
    "diff_ops": [
@@ -1220,202 +2250,26 @@
      "Publicly announced intentions by governments or other companies to purchase our products can further complicate our demand estimates, as such announcements are often non-binding and may not result in committed volumes."
     ]
    ],
-   "verified": true
-  },
-  {
-   "change_id": "ri11",
-   "material": true,
-   "category": "NEW_RISK",
-   "severity": 3,
-   "headline": "Domestic U.S. manufacturing scaling and ecosystem risks disclosed",
-   "takeaway": "NVIDIA is building out U.S.-based manufacturing capacity and highlights potential execution delays or domestic ecosystem limitations as new risk factors.",
-   "evidence_quote": "We are increasing our U.S.-based manufacturing and investing in specialized equipment and processes to support domestic production.",
-   "evidence_side": "new",
-   "section": "risk_factors",
-   "kind": "added",
-   "old": "",
-   "new": "We are increasing our U.S.-based manufacturing and investing in specialized equipment and processes to support domestic production. We may experience delays or difficulties in scaling production as planned. Our ability to increase manufacturing capabilities will depend on the domestic manufacturing ecosystem's capacity to ramp production supply to the required volume timely. Delays or shortfalls could impact our ability to meet demand.",
-   "diff_ops": [],
-   "verified": true
-  },
-  {
-   "change_id": "ri29",
-   "material": true,
-   "category": "BUSINESS_UPDATE",
-   "severity": 3,
-   "headline": "H20 licenses granted for China and uncodified revenue share expectations",
-   "takeaway": "USG granted licenses allowing certain H20 shipments to China generating minimal revenue, though uncodified revenue sharing expectations create regulatory uncertainty.",
-   "evidence_quote": "In August 2025, the USG granted licenses that would allow us to ship certain H20 products to certain China-based customers.",
-   "evidence_side": "new",
-   "section": "risk_factors",
-   "kind": "added",
-   "old": "",
-   "new": "In August 2025, the USG granted licenses that would allow us to ship certain H20 products to certain China-based customers. We generated approximately $60 million in H20 revenue under those licenses. USG officials expressed an expectation that the USG will receive 15% or more of the revenue generated from licensed sales of our products, but the USG did not publish a regulation codifying such requirement.",
-   "diff_ops": [],
-   "verified": true
-  },
-  {
-   "change_id": "md3",
-   "material": true,
-   "category": "NEW_RISK",
-   "severity": 3,
-   "headline": "Data center energy and capital constraints highlighted as risk",
-   "takeaway": "The company added a new risk factor highlighting that customer shortages of data centers, energy, or capital could constrain AI infrastructure buildouts and revenue growth.",
-   "evidence_quote": "The availability of data centers, energy, and capital to support the buildout of NVIDIA AI infrastructure by our customers and partners is crucial, and any shortage of these or other necessary resources could impact our future revenue and financial performance.",
-   "evidence_side": "new",
-   "section": "mdna",
-   "kind": "added",
-   "old": "",
-   "new": "The availability of data centers, energy, and capital to support the buildout of NVIDIA AI infrastructure by our customers and partners is crucial, and any shortage of these or other necessary resources could impact our future revenue and financial performance. Expanding energy capacity to meet demand is a complex, multi-year process that involves significant regulatory, technical, and construction challenges. In addition, access to capital can be particularly constrained for less-capitalized companies, which may face difficulties securing financing for large-scale infrastructure projects. These limitations could delay customer and partner deployments or reduce the scale of accelerated computing and AI adoption.",
-   "diff_ops": [],
-   "verified": true
-  },
-  {
-   "change_id": "md6",
-   "material": true,
-   "category": "BUSINESS_UPDATE",
-   "severity": 3,
-   "headline": "USG grants license for small shipments of H200 to China",
-   "takeaway": "NVIDIA received a license to ship limited H200 products to China subject to US inspection and a 25% import tariff, though no revenue has been generated yet.",
-   "evidence_quote": "In February 2026, the USG granted a license that would allow us to ship small amounts of H200 products to specific China-based customers.",
-   "evidence_side": "new",
-   "section": "mdna",
-   "kind": "added",
-   "old": "",
-   "new": "In February 2026, the USG granted a license that would allow us to ship small amounts of H200 products to specific China-based customers. To date, we have not generated any revenue under the H200 licensing program, and do not yet know whether any imports will be allowed into China. The license requires that the H200s go through an inspection process in the United States prior to any shipment to the customer. As a result, any H200 shipped under the new licensing program will be subject to a 25% tariff upon importation into the United States.",
-   "diff_ops": [],
-   "verified": true
-  },
-  {
-   "change_id": "md56",
-   "material": true,
-   "category": "REMOVED_RISK",
-   "severity": 3,
-   "headline": "Removal of upcoming AI Diffusion IFR licensing requirements",
-   "takeaway": "The company removed discussion regarding the anticipated 'AI Diffusion' Interim Final Rule and its pending worldwide licensing requirements for ECCN-classified products.",
-   "evidence_quote": "On January 15, 2025, the USG published the \"AI Diffusion\" IFR in the Federal Register.",
-   "evidence_side": "old",
-   "section": "mdna",
-   "kind": "removed",
-   "old": "On January 15, 2025, the USG published the \"AI Diffusion\" IFR in the Federal Register. After a 120-day delayed compliance period, the IFR will, unless modified, impose a worldwide licensing requirement on all products classified under Export Control Classification Numbers, or ECCNs, 3A090.a, 4A090.a, or corresponding .z ECCNs, including all related software and technology. Any system that incorporates one or more of the covered integrated circuits, or ICs, (including but not limited to NVIDIA DGX, HGX, and MGX systems) will be covered by the new licensing requirement. The licensing requirement will include future NVIDIA ICs, boards, or systems classified with ECCN 3A090.a or 4A090.a, or corresponding .z ECCNs, achieving certain total processing performance and/or performance density.",
-   "new": "",
-   "diff_ops": [],
-   "verified": true
-  },
-  {
-   "change_id": "ri51",
-   "material": true,
-   "category": "REMOVED_RISK",
-   "severity": 2,
-   "headline": "Removal of outdated AI Diffusion IFR risk disclosure",
-   "takeaway": "References to the January 2025 AI Diffusion IFR delayed compliance period were removed as the rules took effect or evolved.",
-   "evidence_quote": "On January 15, 2025, the USG published the \"AI Diffusion\" IFR in the Federal Register.",
-   "evidence_side": "old",
-   "section": "risk_factors",
-   "kind": "removed",
-   "old": "On January 15, 2025, the USG published the \"AI Diffusion\" IFR in the Federal Register. After a 120-day delayed compliance period, the IFR will, unless modified, impose a worldwide licensing requirement on all products classified under Export Control Classification Numbers, or ECCNs, 3A090.a, 4A090.a, or corresponding .z ECCNs, including all related software and technology. Any system that incorporates one or more of the covered integrated circuits, or ICs, (including but not limited to NVIDIA DGX, HGX, and MGX systems) will be covered by the new licensing requirement. The licensing requirement will include future NVIDIA ICs, boards, or systems classified with ECCN 3A090.a or 4A090.a, or corresponding .z ECCNs, achieving certain total processing performance and/or performance density.",
-   "new": "",
-   "diff_ops": [],
-   "verified": true
-  },
-  {
-   "change_id": "ri12",
-   "material": true,
-   "category": "REMOVED_RISK",
-   "severity": 2,
-   "headline": "Removal of historical fiscal 2023 component defect disclosure",
-   "takeaway": "Discussion of a specific product defect from fiscal year 2023 was removed as it is no longer current.",
-   "evidence_quote": "For example, in fiscal year 2023, a defect was identified in a third-party component embedded in certain Data Center products.",
-   "evidence_side": "old",
-   "section": "risk_factors",
-   "kind": "modified",
-   "old": "For example, in fiscal year 2023, a defect was identified in a third-party component embedded in certain Data Center products. This defect has had, and other defects may in the future have, an adverse effect on our cost and supply of components and finished goods. These costs could be significant in future periods. We recorded a net warranty liability during fiscal year 2023 primarily in connection with this defect. While we believe we have accurately recorded for warranty obligations, we may need to record additional amounts in the future if our estimate proves to be incorrect. In general, if a product liability claim regarding any of our products is brought against us, even if the alleged damage is due to the actions or inactions of a third party, such as within our supply chain, the cost of defending the claim could be significant and would divert the efforts of our technical and management personnel and harm our business. Further, our business liability insurance may be inadequate or future coverage may be unavailable on acceptable terms, which could adversely impact our financial results.",
-   "new": "In general, if a product liability claim regarding any of our products is brought against us, even if the alleged damage is due to the actions or inactions of a third party, such as within our supply chain, the cost of defending the claim could be significant and would divert the efforts of our technical and management personnel and harm our business. Further, our business liability insurance may be inadequate or future coverage may be unavailable on acceptable terms, which could adversely impact our financial results.",
-   "diff_ops": [
-    [
-     "-",
-     "For example, in fiscal year 2023, a defect was identified in a third-party component embedded in certain Data Center products. This defect has had, and other defects may in the future have, an adverse effect on our cost and supply of components and finished goods. These costs could be significant in future periods. We recorded a net warranty liability during fiscal year 2023 primarily in connection with this defect. While we believe we have accurately recorded for warranty obligations, we may need to record additional amounts in the future if our estimate proves to be incorrect."
-    ],
-    [
-     "=",
-     "In general, if a product liability claim regarding any of our products is brought against us, even if the alleged damage is due to the actions or inactions of a third party, such as within our supply chain, the cost of defending the claim could be significant and would divert the efforts of our technical and management personnel and harm our business. Further, our business liability insurance may be inadequate or future coverage may be unavailable on acceptable terms, which could adversely impact our financial results."
-    ]
-   ],
-   "verified": true
-  },
-  {
-   "change_id": "ri50",
-   "material": true,
-   "category": "REMOVED_RISK",
-   "severity": 2,
-   "headline": "Removal of legacy October 2023 export control immediate effective date disclosures",
-   "takeaway": "The company removed obsolete historical descriptions regarding the immediate implementation of October 2023 export rules for older chips and early Blackwell systems.",
-   "evidence_quote": "On October 23, 2023, the USG informed us that the licensing requirements were effective immediately for shipments of our A100, A800, H100, H800, and L40S products",
-   "evidence_side": "old",
-   "section": "risk_factors",
-   "kind": "removed",
-   "old": "On October 23, 2023, the USG informed us that the licensing requirements were effective immediately for shipments of our A100, A800, H100, H800, and L40S products (removing the grace period granted by the official rule). Blackwell systems, such as GB200 NVL 72 and NVL 36 as well as B200 are also subject to these requirements and therefore require a license for any shipment to certain entities and to China and Country Groups D1, D4, and D5, excluding Israel. To date, we have not received licenses to ship these restricted products to China.",
-   "new": "",
-   "diff_ops": [],
-   "verified": true
-  },
-  {
-   "change_id": "md49",
-   "material": true,
-   "category": "REMOVED_RISK",
-   "severity": 2,
-   "headline": "Removal of supply chain complexity and inventory impairment risk",
-   "takeaway": "The company removed a risk disclosure regarding prepaid manufacturing commitments and potential inventory impairments from excess supply, signaling potential stabilization in supply chain management.",
-   "evidence_quote": "We continue to increase our supply and capacity purchases with existing and new suppliers to support our demand projections and increasing complexity of our data center products.",
-   "evidence_side": "old",
-   "section": "mdna",
-   "kind": "removed",
-   "old": "We continue to increase our supply and capacity purchases with existing and new suppliers to support our demand projections and increasing complexity of our data center products. With these additions, we have also entered and may continue to enter into prepaid manufacturing and capacity agreements to supply both current and future products. The increased purchase volumes and integration of new suppliers and contract manufacturers into our supply chain creates more complexity in managing multiple suppliers with variations in production planning, execution and logistics. Our expanding product portfolio and varying component compatibility and quality may lead to increased inventory levels. We have incurred and may in the future incur inventory provisions or impairments if our inventory or supply or capacity commitments exceed demand for our products or demand declines.",
-   "new": "",
-   "diff_ops": [],
-   "verified": true
-  },
-  {
-   "change_id": "md60",
-   "material": true,
-   "category": "REMOVED_RISK",
-   "severity": 2,
-   "headline": "Removal of geopolitical risk disclosure regarding Israel conflict",
-   "takeaway": "The company dropped specific commentary monitoring the conflict in Israel and potential disruptions to networking product development and regional employees.",
-   "evidence_quote": "We are monitoring the impact of the geopolitical conflict in and around Israel on our operations, including the health and safety of our approximately 4,700 employees in the region who primarily support the research and development, operations, and sales and marketing of our networking products.",
-   "evidence_side": "old",
-   "section": "mdna",
-   "kind": "removed",
-   "old": "We are monitoring the impact of the geopolitical conflict in and around Israel on our operations, including the health and safety of our approximately 4,700 employees in the region who primarily support the research and development, operations, and sales and marketing of our networking products. Our global supply chain for our networking products has not experienced any significant impact. Some of our employees in the region have been on active military duty for an extended period and may continue to be absent, which may cause disruption to our product development or operations. We have not experienced significant impact or expense to our business; however, if the conflict is further extended or expanded, it could impact future product development, operations, and revenue or create other uncertainty for our business.",
-   "new": "",
-   "diff_ops": [],
-   "verified": true
-  },
-  {
-   "change_id": "md43",
-   "material": true,
-   "category": "GUIDANCE_CHANGE",
-   "severity": 2,
-   "headline": "Disclosed post-period share repurchases of $1.5 billion",
-   "takeaway": "The company disclosed repurchasing 8 million shares for $1.5 billion between late January and February 2026 under a pre-established trading plan.",
-   "evidence_quote": "From January 26, 2026 through February 20, 2026, we repurchased 8 million shares for $1.5 billion pursuant to a pre-established trading plan.",
-   "evidence_side": "new",
-   "section": "mdna",
-   "kind": "added",
-   "old": "",
-   "new": "From January 26, 2026 through February 20, 2026, we repurchased 8 million shares for $1.5 billion pursuant to a pre-established trading plan. We may execute repurchases from time to time, subject to market conditions, operating requirements, and other investment opportunities, in the open market, in privately negotiated transactions, pursuant to a Rule 10b5-1 trading plan or in structured share repurchase agreements in compliance with Rule 10b-18 of the Exchange Act. Our share repurchase program may be suspended at any time at our discretion.",
-   "diff_ops": [],
-   "verified": true
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "New excerpt adds mention of publicly announced intentions by governments or other companies complicating demand.",
+   "category_ok": true
   }
  ],
- "generated_at": "2026-12-01 21:11:33 UTC",
+ "complete": true,
+ "tokens": {
+  "input": 25033,
+  "output": 8082,
+  "llm_calls": 11
+ },
+ "generated_at": "2026-12-01 21:55:22 UTC",
  "trace": [
   {
    "agent": "Fetcher",
    "action": "Resolve ticker to SEC CIK",
    "status": "ok",
-   "started": 1796159479.6472383,
-   "ms": 26,
+   "started": 1796162105.237163,
+   "ms": 37,
    "detail": "NVIDIA CORP (CIK 0001045810)",
    "meta": {},
    "t_offset_ms": 0
@@ -1424,142 +2278,192 @@
    "agent": "Fetcher",
    "action": "Locate the two latest 10-K filings",
    "status": "ok",
-   "started": 1796159479.6732934,
-   "ms": 4,
+   "started": 1796162105.2753336,
+   "ms": 15,
    "detail": "10-K filed 2026-02-25 vs 10-K filed 2025-02-26",
    "meta": {},
-   "t_offset_ms": 26
+   "t_offset_ms": 38
   },
   {
    "agent": "Fetcher",
    "action": "Download filings from EDGAR (rate-limited, cached)",
    "status": "ok",
-   "started": 1796159479.6776354,
-   "ms": 18,
+   "started": 1796162105.291269,
+   "ms": 26,
    "detail": "1921 KB + 2019 KB",
    "meta": {},
-   "t_offset_ms": 30
+   "t_offset_ms": 54
   },
   {
    "agent": "Extractor",
    "action": "Isolate Item 1A Risk Factors and Item 7 MD&A",
    "status": "ok",
-   "started": 1796159479.6962993,
-   "ms": 4225,
+   "started": 1796162105.3191788,
+   "ms": 3579,
    "detail": "Risk Factors 205->220 paragraphs, MD&A 89->87 paragraphs",
    "meta": {},
-   "t_offset_ms": 49
+   "t_offset_ms": 82
   },
   {
    "agent": "Differ",
-   "action": "Align paragraphs year over year (fuzzy similarity matrix)",
+   "action": "Align paragraphs, find edits incl. small high-signal ones",
    "status": "ok",
-   "started": 1796159483.9222405,
-   "ms": 217,
-   "detail": "Risk Factors: +29 / -14 / ~18; MD&A: +26 / -28 / ~21; top 42 sent to Analyst",
+   "started": 1796162108.8987808,
+   "ms": 1086,
+   "detail": "Risk Factors: +29 / -14 / ~30; MD&A: +26 / -28 / ~24; top 42 sent to Analyst (9 via high-signal triggers)",
    "meta": {},
-   "t_offset_ms": 4275
+   "t_offset_ms": 3661
   },
   {
    "agent": "Analyst",
    "action": "Classify 42 changes with Gemini (structured JSON)",
    "status": "ok",
-   "started": 1796159484.139725,
-   "ms": 9715,
-   "detail": "42 raw findings from 7 batches; models: gemini-3.5-flash-lite x7",
+   "started": 1796162109.9854352,
+   "ms": 8584,
+   "detail": "42 raw findings from 7 batches; models: gemini-3.5-flash-lite x7; 21,719 tokens",
    "meta": {},
-   "t_offset_ms": 4492
+   "t_offset_ms": 4748
   },
   {
    "agent": "Analyst",
-   "action": "batch ri61..ri17: 6 findings via gemini-3.5-flash-lite",
+   "action": "batch ri43..ri51: 6 findings",
    "status": "ok",
-   "started": 1796159488.1357782,
+   "started": 1796162113.3790047,
    "ms": 0,
    "detail": "",
    "meta": {},
-   "t_offset_ms": 8488
+   "t_offset_ms": 8141
   },
   {
    "agent": "Analyst",
-   "action": "batch ri46..ri44: 6 findings via gemini-3.5-flash-lite",
+   "action": "batch ri48..ri41: 6 findings",
    "status": "ok",
-   "started": 1796159488.2340572,
+   "started": 1796162114.0886261,
    "ms": 0,
    "detail": "",
    "meta": {},
-   "t_offset_ms": 8586
+   "t_offset_ms": 8851
   },
   {
    "agent": "Analyst",
-   "action": "batch ri43..ri30: 6 findings via gemini-3.5-flash-lite",
+   "action": "batch ri55..ri54: 6 findings",
    "status": "ok",
-   "started": 1796159488.3696845,
+   "started": 1796162114.1307569,
    "ms": 0,
    "detail": "",
    "meta": {},
-   "t_offset_ms": 8722
+   "t_offset_ms": 8893
   },
   {
    "agent": "Analyst",
-   "action": "batch ri20..ri12: 6 findings via gemini-3.5-flash-lite",
+   "action": "batch ri46..ri13: 6 findings",
    "status": "ok",
-   "started": 1796159490.4825962,
+   "started": 1796162115.2688963,
    "ms": 0,
    "detail": "",
    "meta": {},
-   "t_offset_ms": 10835
+   "t_offset_ms": 10031
   },
   {
    "agent": "Analyst",
-   "action": "batch ri9..ri25: 6 findings via gemini-3.5-flash-lite",
+   "action": "batch md3..md54: 6 findings",
    "status": "ok",
-   "started": 1796159490.671115,
+   "started": 1796162115.9880764,
    "ms": 0,
    "detail": "",
    "meta": {},
-   "t_offset_ms": 11023
+   "t_offset_ms": 10750
   },
   {
    "agent": "Analyst",
-   "action": "batch md51..md3: 6 findings via gemini-3.5-flash-lite",
+   "action": "batch ri52..ri23: 6 findings",
    "status": "ok",
-   "started": 1796159490.8749368,
+   "started": 1796162116.5199094,
    "ms": 0,
    "detail": "",
    "meta": {},
-   "t_offset_ms": 11227
+   "t_offset_ms": 11282
   },
   {
    "agent": "Analyst",
-   "action": "batch md49..md5: 6 findings via gemini-3.5-flash-lite",
+   "action": "batch md46..md5: 6 findings",
    "status": "ok",
-   "started": 1796159493.7831583,
+   "started": 1796162118.5562096,
    "ms": 0,
    "detail": "",
    "meta": {},
-   "t_offset_ms": 14135
+   "t_offset_ms": 13319
   },
   {
    "agent": "Verifier",
    "action": "Ground every claim in verbatim filing text",
    "status": "ok",
-   "started": 1796159493.8557205,
-   "ms": 40,
-   "detail": "kept 33 of 42; dropped 9 (quote not found verbatim (hallucination guard): 1, immaterial (analyst): 8)",
+   "started": 1796162118.5694869,
+   "ms": 11,
+   "detail": "kept 31 of 42; dropped 11 (immaterial (analyst): 10, quote cites unchanged text: 1)",
    "meta": {},
-   "t_offset_ms": 14208
+   "t_offset_ms": 13332
+  },
+  {
+   "agent": "Checker",
+   "action": "Second Gemini pass: does the evidence support each takeaway?",
+   "status": "ok",
+   "started": 1796162118.5813959,
+   "ms": 3703,
+   "detail": "supported 31, partly 0, unsupported 0 (dropped)",
+   "meta": {},
+   "t_offset_ms": 13344
+  },
+  {
+   "agent": "Checker",
+   "action": "checked 8 takeaways via gemini-3.5-flash-lite",
+   "status": "ok",
+   "started": 1796162120.8771076,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 15639
+  },
+  {
+   "agent": "Checker",
+   "action": "checked 8 takeaways via gemini-3.5-flash-lite",
+   "status": "ok",
+   "started": 1796162120.953994,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 15716
+  },
+  {
+   "agent": "Checker",
+   "action": "checked 8 takeaways via gemini-3.5-flash-lite",
+   "status": "ok",
+   "started": 1796162121.1718283,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 15934
+  },
+  {
+   "agent": "Checker",
+   "action": "checked 7 takeaways via gemini-3.5-flash-lite",
+   "status": "ok",
+   "started": 1796162122.2718453,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 17034
   },
   {
    "agent": "Reporter",
    "action": "Assemble report and cache it",
    "status": "ok",
-   "started": 1796159493.8964767,
+   "started": 1796162122.2850797,
    "ms": 0,
-   "detail": "33 verified findings",
+   "detail": "31 findings",
    "meta": {},
-   "t_offset_ms": 14249
+   "t_offset_ms": 17047
   }
  ],
- "elapsed_s": 14.2
+ "elapsed_s": 17.0
 }

@@ -1,0 +1,11 @@
+<html><head></head><body><h2>Architecture: 7 stages, 2 Gemini agents, every LLM output checked</h2>
+<div class="legend"><i style="background:#8b9bab"></i>deterministic tool <i style="background:#d2a8ff"></i>Gemini agent <i style="background:#3fb950"></i>deterministic check</div>
+<div class="row">
+<div class="ag tool"><b>1 Fetcher</b><span>SEC EDGAR APIs<br>8 req/s limiter, retries<br>paged history<br>disk cache</span></div><div class="arr">&#8594;</div>
+<div class="ag tool"><b>2 Extractor</b><span>Item 1A Risk Factors<br>Item 7 MD&amp;A<br>skips table of contents<br>flags missing sections</span></div><div class="arr">&#8594;</div>
+<div class="ag tool"><b>3 Differ</b><span>1-to-1 paragraph alignment<br>small high-signal triggers<br>forward-looking numbers<br>top 42 under budget</span></div><div class="arr">&#8594;</div>
+<div class="ag llm"><b>4 Analyst</b><span>JSON schema, validated<br>windows around edits<br>missing ids retried<br>fallback + breaker</span></div><div class="arr">&#8594;</div>
+<div class="ag ver"><b>5 Verifier</b><span>quote span must overlap<br>the changed words<br>category vs diff<br>exact text recovered</span></div><div class="arr">&#8594;</div>
+<div class="ag llm"><b>6 Checker</b><span>second Gemini pass<br>does the evidence<br>support the takeaway?<br>unsupported = dropped</span></div><div class="arr">&#8594;</div>
+<div class="ag tool"><b>7 Reporter</b><span>coverage + audit list<br>trace, tokens<br>caches complete runs</span></div></div>
+<div class="note">FastAPI &middot; vanilla JS &middot; Vercel &middot; google-genai (Gemini 3.5 / 3.1 flash-lite) &middot; rapidfuzz &middot; 22 offline tests</div></body></html>

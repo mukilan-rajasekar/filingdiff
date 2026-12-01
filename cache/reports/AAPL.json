@@ -1,0 +1,3536 @@
+{
+ "ticker": "AAPL",
+ "version": 2,
+ "company": "Apple Inc.",
+ "cik": "0000320193",
+ "filings": {
+  "new": {
+   "form": "10-K",
+   "accession": "0000320193-26-000026",
+   "filing_date": "2026-11-03",
+   "report_date": "2026-09-26",
+   "primary_doc": "aapl-20260926.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+  },
+  "old": {
+   "form": "10-K",
+   "accession": "0000320193-25-000079",
+   "filing_date": "2025-10-31",
+   "report_date": "2025-09-27",
+   "primary_doc": "aapl-20250927.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm"
+  }
+ },
+ "sections_unavailable": [],
+ "diff_stats": {
+  "risk_factors": {
+   "old_paragraphs": 101,
+   "new_paragraphs": 117,
+   "unchanged": 42,
+   "modified": 49,
+   "added": 26,
+   "removed": 10,
+   "flagged_small_edits": 0,
+   "section_found": true,
+   "candidates_sent": 30
+  },
+  "mdna": {
+   "old_paragraphs": 51,
+   "new_paragraphs": 48,
+   "unchanged": 17,
+   "modified": 25,
+   "added": 6,
+   "removed": 9,
+   "flagged_small_edits": 7,
+   "section_found": true,
+   "candidates_sent": 12
+  }
+ },
+ "candidates": [
+  {
+   "id": "ri54",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 368.0,
+   "flags": [
+    "red_flag"
+   ],
+   "preview": "The Company is involved in lawsuits, many of which claim statutory damages or seek significant changes to its business operations, and the Company anticipates t"
+  },
+  {
+   "id": "ri5",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 248.0,
+   "flags": [],
+   "preview": "The Company has a large, global business with sales outside the U.S. representing a majority of the Company's total net sales, and the Company believes that it "
+  },
+  {
+   "id": "ri6",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 248.0,
+   "flags": [],
+   "preview": "Beginning in the second quarter of 2025, new tariffs were announced on imports to the U.S., including additional tariffs on imports from China mainland, India, "
+  },
+  {
+   "id": "ri20",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 248.0,
+   "flags": [],
+   "preview": "The Company's business, including its artificial intelligence and machine learning offerings, also depends on access to sufficient compute capacity and storage "
+  },
+  {
+   "id": "ri24",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 248.0,
+   "flags": [],
+   "preview": "Apple Inc. | 2026 Form 10-K | 9 security of a user's device. This risk increases as artificial intelligence technologies are used to produce highly targeted phi"
+  },
+  {
+   "id": "ri47",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 248.0,
+   "flags": [],
+   "preview": "For example, the Company's artificial intelligence efforts may give rise to risks related to, among other things: competition and strategy; recouping costs and "
+  },
+  {
+   "id": "ri66",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 248.0,
+   "flags": [],
+   "preview": "Globally, several jurisdictions have adopted, or may in the future adopt, competition-related laws and regulations imposing wide-ranging obligations on technolo"
+  },
+  {
+   "id": "ri30",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 220.0,
+   "flags": [],
+   "preview": "Third-party developers may also engage in fraudulent, deceptive or illegal conduct that could harm the Company's business, customers and reputation. Despite the"
+  },
+  {
+   "id": "ri55",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 220.0,
+   "flags": [],
+   "preview": "The Company faces increasing risks of novel claims by private plaintiffs, consumer advocacy groups, and government authorities, including consumer-protection or"
+  },
+  {
+   "id": "ri65",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 220.0,
+   "flags": [],
+   "preview": "From time to time, the Company has made changes to its business, including actions taken in response to litigation, competition, market conditions and legal and"
+  },
+  {
+   "id": "ri76",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 198.4,
+   "flags": [],
+   "preview": "The Company has a large, global business with sales outside the U.S. representing a majority of the Company's total net sales, and the Company believes that it "
+  },
+  {
+   "id": "ri80",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 198.4,
+   "flags": [],
+   "preview": "The Company offers complex hardware and software products and services that can be affected by design and manufacturing defects. Sophisticated operating system "
+  },
+  {
+   "id": "ri18",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 192.0,
+   "flags": [],
+   "preview": "The Company currently obtains certain components from single or limited sources, which exposes it to significant supply and pricing risks. In addition, many com"
+  },
+  {
+   "id": "ri44",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 192.0,
+   "flags": [],
+   "preview": "The Company has invested, and in the future may invest, in new business strategies, commercial relationships and acquisitions. Such endeavors may involve signif"
+  },
+  {
+   "id": "ri49",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 192.0,
+   "flags": [],
+   "preview": "The divergent and rapidly evolving nature of legal and regulatory frameworks around artificial intelligence and super intelligence and increased scrutiny from l"
+  },
+  {
+   "id": "ri67",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 192.0,
+   "flags": [],
+   "preview": "The Company has also continued to make changes to its DMA compliance plan in response to feedback and engagement with the European Commission (\"Commission\"). Al"
+  },
+  {
+   "id": "ri71",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 192.0,
+   "flags": [],
+   "preview": "The Company is subject to an increasing number of federal, state and international laws relating to the collection, use, retention, protection and transfer of v"
+  },
+  {
+   "id": "ri74",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 192.0,
+   "flags": [],
+   "preview": "The Company's gross margins vary significantly across its products, services, geographic segments and distribution channels and can change over time. The Compan"
+  },
+  {
+   "id": "ri60",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 173.2,
+   "flags": [],
+   "preview": "Compliance with these laws and regulations is onerous and expensive. New and changing laws, regulations, executive orders, court orders, directives, and enforce"
+  },
+  {
+   "id": "ri53",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 164.0,
+   "flags": [],
+   "preview": "The Company has faced and continues to face a significant number of intellectual property claims, including patent claims relating to its standards-enabled prod"
+  },
+  {
+   "id": "ri62",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 164.0,
+   "flags": [],
+   "preview": "Regulatory changes and other actions that materially adversely affect the Company's business may be announced with little or no advance notice and the Company m"
+  },
+  {
+   "id": "ri15",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 136.0,
+   "flags": [],
+   "preview": "Due to the highly volatile and competitive nature of the markets and industries in which the Company competes, the Company must continually introduce new produc"
+  },
+  {
+   "id": "ri38",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 136.0,
+   "flags": [],
+   "preview": "The Company's business requires it to use and store confidential information, including personal and sensitive health and financial information with respect to "
+  },
+  {
+   "id": "ri40",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 136.0,
+   "flags": [],
+   "preview": "The rapid advancement and widespread dissemination of artificial intelligence technologies significantly increases the risks associated with cybersecurity attac"
+  },
+  {
+   "id": "ri85",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 131.2,
+   "flags": [],
+   "preview": "From time to time, the Company has made changes to its business, including actions taken in response to litigation, competition, market conditions and legal and"
+  },
+  {
+   "id": "ri7",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 125.0,
+   "flags": [],
+   "preview": "Many of the Company's operations, retail stores, data centers and other facilities, as well as critical business operations of the Company's suppliers and contr"
+  },
+  {
+   "id": "ri72",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 112.7,
+   "flags": [],
+   "preview": "The Company is also subject to new and changing laws, regulations and other legal obligations regarding online safety, including enhanced protections for minors"
+  },
+  {
+   "id": "ri23",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 108.0,
+   "flags": [],
+   "preview": "The Company offers complex hardware and software products, services and technologies, including artificial intelligence technologies and features, that can be a"
+  },
+  {
+   "id": "ri26",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 108.0,
+   "flags": [],
+   "preview": "The Company's products and services include technology or intellectual property that must be licensed from third parties. In addition, the Company's products an"
+  },
+  {
+   "id": "ri48",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 108.0,
+   "flags": [],
+   "preview": "In particular, artificial intelligence agents and other technologies can take actions autonomously, including interacting with internal or external systems that"
+  },
+  {
+   "id": "md7",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 164.0,
+   "flags": [],
+   "preview": "Beginning in the second quarter of 2025, new tariffs were announced on imports to the U.S., including additional tariffs on imports from China mainland, India, "
+  },
+  {
+   "id": "md6",
+   "section": "mdna",
+   "kind": "added",
+   "score": 141.4,
+   "flags": [],
+   "preview": "The Company is experiencing supply constraints and rising costs driven by industry-wide supply-demand imbalances for key components, including advanced semicond"
+  },
+  {
+   "id": "md24",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 129.0,
+   "flags": [
+    "date_shift"
+   ],
+   "preview": "Provision for income taxes and effective tax rate for 2026, 2025 and 2024 were as follows (dollars in millions):"
+  },
+  {
+   "id": "md29",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 122.0,
+   "flags": [
+    "signal"
+   ],
+   "preview": "In April 2026, the Company announced a new share repurchase program of up to $100 billion and raised its quarterly dividend from $0.26 to $0.27 per share beginn"
+  },
+  {
+   "id": "md1",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 121.0,
+   "flags": [
+    "date_shift"
+   ],
+   "preview": "The following discussion should be read in conjunction with the consolidated financial statements and accompanying notes included in Part II, Item 8 of this For"
+  },
+  {
+   "id": "md8",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 121.0,
+   "flags": [
+    "date_shift"
+   ],
+   "preview": "The following table shows net sales by reportable segment for 2026, 2025 and 2024 (dollars in millions):"
+  },
+  {
+   "id": "md13",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 121.0,
+   "flags": [
+    "date_shift"
+   ],
+   "preview": "The following table shows net sales by category for 2026, 2025 and 2024 (dollars in millions):"
+  },
+  {
+   "id": "md18",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 121.0,
+   "flags": [
+    "date_shift"
+   ],
+   "preview": "Products and Services gross margin and gross margin percentage for 2026, 2025 and 2024 were as follows (dollars in millions):"
+  },
+  {
+   "id": "md21",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 121.0,
+   "flags": [
+    "date_shift"
+   ],
+   "preview": "Operating expenses for 2026, 2025 and 2024 were as follows (dollars in millions):"
+  },
+  {
+   "id": "md26",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 121.0,
+   "flags": [
+    "numeric_guidance"
+   ],
+   "preview": "The Company believes its balances of cash, cash equivalents and marketable securities, which totaled $136.9 billion as of September 26, 2026, along with cash ge"
+  },
+  {
+   "id": "md25",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 99.9,
+   "flags": [],
+   "preview": "The Company's effective tax rate for 2026 was higher compared to 2025 primarily due to a higher effective tax rate on foreign earnings, the impact of foreign cu"
+  },
+  {
+   "id": "md40",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 64.0,
+   "flags": [],
+   "preview": "In December 2023, the FASB issued ASU No. 2023-09, Income Taxes (Topic 740): Improvements to Income Tax Disclosures (\"ASU 2023-09\"), which will require the Comp"
+  }
+ ],
+ "not_sent": [
+  {
+   "id": "ri13",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 99.9,
+   "flags": [],
+   "preview": "The Company competes with a number of companies in the development and deployment of artificial intelligence and has made significant investments in building artificial intelligence features and relat"
+  },
+  {
+   "id": "ri82",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 86.4,
+   "flags": [],
+   "preview": "The Company's business also requires it to share confidential information with suppliers and other third parties. The Company relies on global suppliers that are also exposed to ransomware and other m"
+  },
+  {
+   "id": "ri21",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 76.8,
+   "flags": [],
+   "preview": "Any of the foregoing can result in supply shortages and price increases that can materially adversely affect the Company's business, revenue, costs, gross margin, results of operations, financial cond"
+  },
+  {
+   "id": "ri77",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 73.4,
+   "flags": [],
+   "preview": "Such events can make it difficult or impossible for the Company to manufacture and deliver products to its customers, create delays and inefficiencies in the Company's supply and manufacturing chain, "
+  },
+  {
+   "id": "ri16",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 71.4,
+   "flags": [],
+   "preview": "A significant majority of the Company's manufacturing is performed in whole or in part by outsourcing partners located primarily in China mainland, India, Japan, South Korea, Taiwan and Vietnam, in ad"
+  },
+  {
+   "id": "ri29",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 70.0,
+   "flags": [],
+   "preview": "The Company distributes third-party applications through the App Store. Where applicable, the Company may retain a commission from sales of applications and sales of digital services or goods initiate"
+  },
+  {
+   "id": "ri69",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 67.5,
+   "flags": [],
+   "preview": "Further, the Company has commercial relationships with other companies in the technology industry that are or may become subject to investigations and litigation that, if resolved against those other "
+  },
+  {
+   "id": "ri41",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 64.0,
+   "flags": [],
+   "preview": "The security the Company has implemented cannot address all eventualities and remains vulnerable to hacking, ransomware attacks, employee error, malfeasance, system error, faulty password management o"
+  },
+  {
+   "id": "ri19",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 59.4,
+   "flags": [],
+   "preview": "Additionally, the Company's new products often utilize custom components available from only one source. When a component or product uses new technologies, initial capacity constraints may exist until"
+  },
+  {
+   "id": "ri57",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 54.0,
+   "flags": [],
+   "preview": "The outcome of litigation or government investigations is inherently uncertain. If one or more legal matters were resolved against the Company or an indemnified third party in a reporting period for a"
+  },
+  {
+   "id": "ri27",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 51.3,
+   "flags": [],
+   "preview": "The Company believes decisions by customers to purchase its hardware products depend in part on the availability of third-party software applications and services. Third-party developers may discontin"
+  },
+  {
+   "id": "ri68",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 51.0,
+   "flags": [],
+   "preview": "The Company is also currently subject to antitrust investigations and litigation in various jurisdictions around the world, which can result in legal proceedings and claims that could, individually or"
+  },
+  {
+   "id": "ri36",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 48.0,
+   "flags": [],
+   "preview": "The Company and its global supply chain are dependent on complex information technology systems and are exposed to information technology system failures or network disruptions caused by natural disas"
+  },
+  {
+   "id": "ri45",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 47.6,
+   "flags": [],
+   "preview": "Issues related to artificial intelligence may result in reputational, competitive and financial harm to the Company, regulatory action, legal liability, and other adverse effects to the Company's busi"
+  },
+  {
+   "id": "ri75",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 47.2,
+   "flags": [],
+   "preview": "The Company's stock has experienced substantial price volatility in the past and may continue to do so in the future. Additionally, the Company, the technology industry and the stock market as a whole"
+  },
+  {
+   "id": "ri46",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 45.9,
+   "flags": [],
+   "preview": "Artificial intelligence technologies are increasingly integrated into the Company's products and services and its business and operations. These technologies present emerging legal, regulatory, ethica"
+  },
+  {
+   "id": "ri50",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 44.2,
+   "flags": [],
+   "preview": "Any of the foregoing may subject the Company to litigation and could materially adversely affect its business, reputation, results of operations, financial condition and stock price."
+  },
+  {
+   "id": "ri33",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 43.2,
+   "flags": [],
+   "preview": "Much of the Company's future success depends on the talents and efforts of its team members and the continued availability and service of key personnel, including its Chief Executive Officer, executiv"
+  },
+  {
+   "id": "ri61",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 42.5,
+   "flags": [],
+   "preview": "Risks and costs related to new and changing laws, regulations, executive orders, court orders, directives, and enforcement priorities increase as the Company's products and services are introduced int"
+  },
+  {
+   "id": "ri31",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 39.1,
+   "flags": [],
+   "preview": "Any of the foregoing can materially adversely affect the Company's business, reputation, revenue, gross margin, results of operations, financial condition and stock price."
+  },
+  {
+   "id": "ri11",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 37.8,
+   "flags": [],
+   "preview": "The Company's ability to compete successfully also depends on the effective protection and enforcement of its intellectual property rights. Regulatory requirements, government investigations and litig"
+  },
+  {
+   "id": "ri78",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 36.7,
+   "flags": [],
+   "preview": "Changes or additions to the Company's supply chain require considerable time and resources and involve significant risks and uncertainties, including exposure to additional regulatory and operational "
+  },
+  {
+   "id": "ri22",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 32.4,
+   "flags": [],
+   "preview": "The Company's products, services and technologies, including artificial intelligence technologies and features, may be affected from time to time by design and manufacturing defects."
+  },
+  {
+   "id": "ri42",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 32.4,
+   "flags": [],
+   "preview": "While the Company maintains insurance coverage that is intended to address certain aspects of data security risks, it may be insufficient to cover all losses or all types of claims that may arise. Any"
+  },
+  {
+   "id": "ri84",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 31.3,
+   "flags": [],
+   "preview": "The Company is subject to complex and changing laws and regulations worldwide, which exposes the Company to potential liabilities, increased costs and other adverse effects on the Company's business."
+  },
+  {
+   "id": "ri59",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 27.2,
+   "flags": [],
+   "preview": "The Company's global operations are subject to complex and changing laws and regulations worldwide on subjects including antitrust; privacy, data security and data localization; online safety; age ver"
+  },
+  {
+   "id": "ri34",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 27.0,
+   "flags": [],
+   "preview": "The Company believes that its distinctive and inclusive culture is a significant driver of its success. If the Company is unable to nurture its culture, it could materially adversely affect the Compan"
+  },
+  {
+   "id": "ri35",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 27.0,
+   "flags": [],
+   "preview": "Any of the foregoing could materially adversely affect the Company's business, reputation, results of operations, financial condition and stock price."
+  },
+  {
+   "id": "ri37",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 27.0,
+   "flags": [],
+   "preview": "The Company experiences cybersecurity incidents and inadvertent losses and unauthorized access to or releases of confidential information, including personal information."
+  },
+  {
+   "id": "ri79",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 26.4,
+   "flags": [],
+   "preview": "The Company's products and services may be affected from time to time by design and manufacturing defects that could materially adversely affect the Company's business and result in harm to the Compan"
+  },
+  {
+   "id": "ri32",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 26.0,
+   "flags": [],
+   "preview": "The Company may be unable to obtain or create digital content that appeals to the Company's customers or to make such content available on commercially reasonable terms."
+  },
+  {
+   "id": "ri51",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 26.0,
+   "flags": [],
+   "preview": "The Company is subject to the risks of adverse impacts from legal proceedings and government investigations."
+  },
+  {
+   "id": "ri83",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 23.2,
+   "flags": [],
+   "preview": "While the Company maintains insurance coverage for certain types of claims, such insurance coverage may be insufficient to cover all losses or all types of claims that may arise."
+  },
+  {
+   "id": "ri58",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 23.0,
+   "flags": [],
+   "preview": "The Company is subject to the risks and costs of complex and changing laws and regulations worldwide."
+  },
+  {
+   "id": "ri63",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 22.0,
+   "flags": [],
+   "preview": "Any of the foregoing could materially adversely affect the Company's business, reputation, results of operations, financial condition and stock price."
+  },
+  {
+   "id": "ri56",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 21.6,
+   "flags": [],
+   "preview": "Regardless of the merit of particular claims, defending against litigation or responding to government investigations can be expensive, time-consuming and disruptive to the Company's operations. In re"
+  },
+  {
+   "id": "ri81",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 20.0,
+   "flags": [],
+   "preview": "Losses or unauthorized access to or releases of confidential information, including personal information, could subject the Company to significant reputational, financial, legal and operational conseq"
+  },
+  {
+   "id": "ri43",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 19.0,
+   "flags": [],
+   "preview": "Investment in new business strategies, commercial relationships and acquisitions could disrupt the Company's ongoing business and present risks not originally contemplated."
+  },
+  {
+   "id": "ri52",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 18.7,
+   "flags": [],
+   "preview": "The Company is subject to various claims, legal proceedings and government investigations that have arisen in the ordinary course of business and have not yet been fully resolved, and new matters may "
+  },
+  {
+   "id": "ri70",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 16.2,
+   "flags": [],
+   "preview": "The Company's business, reputation, results of operations, financial condition and stock price can be materially adversely affected, individually or in the aggregate, by the outcomes of such investiga"
+  },
+  {
+   "id": "ri2",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 16.0,
+   "flags": [],
+   "preview": "The Company has international operations with sales outside the U.S. representing a majority of the Company's total net sales. In addition, the Company's global supply chain is large and complex and a"
+  },
+  {
+   "id": "ri39",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 15.0,
+   "flags": [],
+   "preview": "The Company experiences malicious attacks and other attempts to gain unauthorized access to its systems on a regular basis. These attacks target the confidentiality, integrity or availability of confi"
+  },
+  {
+   "id": "ri1",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 13.0,
+   "flags": [],
+   "preview": "The Company's operations and performance depend significantly on global and regional economic conditions."
+  },
+  {
+   "id": "ri4",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 13.0,
+   "flags": [],
+   "preview": "Uncertainty about, or a decline in, global or regional economic conditions can also have a significant impact on the Company's developers, suppliers, contract manufacturers, logistics providers, distr"
+  },
+  {
+   "id": "ri25",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 12.0,
+   "flags": [],
+   "preview": "The Company orders components and builds inventory in advance of product announcements and shipments. Manufacturing purchase obligations cover the Company's forecasted component and manufacturing requ"
+  },
+  {
+   "id": "ri17",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 10.8,
+   "flags": [],
+   "preview": "Future operating results depend upon the Company's ability to obtain components, compute capacity and storage resources in sufficient quantities and on commercially reasonable terms."
+  },
+  {
+   "id": "ri8",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 10.0,
+   "flags": [],
+   "preview": "The Company's operations are also subject to the risks of industrial accidents at its suppliers and contract manufacturers. While the Company's suppliers and contract manufacturers are required to mai"
+  },
+  {
+   "id": "ri10",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 10.0,
+   "flags": [],
+   "preview": "The Company's ability to compete successfully depends heavily on ensuring the continuing and timely introduction of innovative new products, services and technologies. The Company designs and develops"
+  },
+  {
+   "id": "ri64",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 8.1,
+   "flags": [],
+   "preview": "Various stakeholders, including governments, regulators, investors, employees, customers and others, have differing expectations about a wide range of social and other issues related to the Company's "
+  },
+  {
+   "id": "ri12",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 8.0,
+   "flags": [],
+   "preview": "The Company's products, services and technologies face substantial competition from companies that have significant technical, marketing, distribution and other resources, as well as established hardw"
+  },
+  {
+   "id": "ri73",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 7.0,
+   "flags": [],
+   "preview": "The Company's net sales, gross margins and results of operations are subject to volatility and downward pressure due to a variety of factors."
+  },
+  {
+   "id": "ri14",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 5.0,
+   "flags": [],
+   "preview": "To remain competitive and stimulate customer demand, the Company must successfully manage frequent introductions and transitions of products, services and technologies."
+  },
+  {
+   "id": "ri28",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 5.0,
+   "flags": [],
+   "preview": "The Company believes that third-party developer support depends on the perceived benefits of creating software and services for the Company's products compared to competitors' platforms, such as Andro"
+  },
+  {
+   "id": "ri3",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 4.0,
+   "flags": [],
+   "preview": "Adverse macroeconomic conditions, including slow growth or recession, high unemployment, inflation, tighter credit, higher interest rates, and currency fluctuations, can adversely impact consumer conf"
+  },
+  {
+   "id": "ri9",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 4.0,
+   "flags": [],
+   "preview": "Following any interruption to its business, the Company can require substantial recovery time, incur significant expenditures to resume operations, and lose significant sales. Because the Company reli"
+  },
+  {
+   "id": "md32",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 54.4,
+   "flags": [],
+   "preview": "The Company's fiscal year is the 52- or 53-week period that ends on the last Saturday of September. An additional week is included in the first fiscal quarter every five or six years to realign the Co"
+  },
+  {
+   "id": "md38",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 49.6,
+   "flags": [],
+   "preview": "The Company's effective tax rate for 2025 was lower than the statutory federal income tax rate primarily due to a lower effective tax rate on foreign earnings, including the impact of changes in unrec"
+  },
+  {
+   "id": "md11",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 45.9,
+   "flags": [],
+   "preview": "Greater China net sales increased during 2026 compared to 2025 primarily due to higher net sales of iPhone and Mac. The strength in the renminbi relative to the U.S. dollar had a favorable year-over-y"
+  },
+  {
+   "id": "md27",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 37.8,
+   "flags": [],
+   "preview": "The Company's other purchase obligations primarily consist of noncancelable obligations related to supplier arrangements, licensed content and intellectual property, distribution rights, and the acqui"
+  },
+  {
+   "id": "md12",
+   "section": "mdna",
+   "kind": "added",
+   "score": 37.0,
+   "flags": [],
+   "preview": "Japan net sales increased during 2026 compared to 2025 due to higher net sales of iPhone. The weakness in the yen relative to the U.S. dollar had an unfavorable year-over-year impact on Japan net sale"
+  },
+  {
+   "id": "md35",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 34.0,
+   "flags": [],
+   "preview": "Products gross margin increased during 2025 compared to 2024 primarily due to favorable costs and a different mix of products, partially offset by tariff costs."
+  },
+  {
+   "id": "md22",
+   "section": "mdna",
+   "kind": "added",
+   "score": 29.7,
+   "flags": [],
+   "preview": "R&D expense increased during 2026 compared to 2025 primarily due to higher infrastructure-related costs, including investments in artificial intelligence, and headcount-related expenses."
+  },
+  {
+   "id": "md23",
+   "section": "mdna",
+   "kind": "added",
+   "score": 28.0,
+   "flags": [],
+   "preview": "Selling, general and administrative expense increased during 2026 compared to 2025. The increase was driven by various factors, none of which were significant individually or in the aggregate."
+  },
+  {
+   "id": "md39",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 27.2,
+   "flags": [],
+   "preview": "As of September 27, 2025, the balance of the deemed repatriation tax payable imposed by the U.S. Tax Cuts and Jobs Act of 2017 (\"TCJA\") was $8.8 billion, which was payable within 12 months."
+  },
+  {
+   "id": "md19",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 25.7,
+   "flags": [],
+   "preview": "Products gross margin and gross margin percentage increased during 2026 compared to 2025 primarily due to product mix and tariff refunds, partially offset by higher costs, including memory."
+  },
+  {
+   "id": "md34",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 25.6,
+   "flags": [],
+   "preview": "iPad iPad net sales increased during 2025 compared to 2024 primarily due to higher net sales of iPad Air, iPad mini and iPad, partially offset by lower net sales of iPad Pro."
+  },
+  {
+   "id": "md37",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 20.0,
+   "flags": [],
+   "preview": "The growth in selling, general and administrative expense during 2025 compared to 2024 was primarily driven by increases in headcount-related expenses and variable selling expenses."
+  },
+  {
+   "id": "md30",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 19.0,
+   "flags": [],
+   "preview": "The Company is subject to income taxes in the U.S. and numerous foreign jurisdictions. The evaluation of the Company's uncertain tax positions involves significant judgment in the interpretation and a"
+  },
+  {
+   "id": "md5",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 18.7,
+   "flags": [],
+   "preview": "Macroeconomic conditions, including inflation, interest rates, component pricing, supply constraints and currency fluctuations, have directly and indirectly impacted, and could in the future materiall"
+  },
+  {
+   "id": "md36",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 16.8,
+   "flags": [],
+   "preview": "The growth in R&D expense during 2025 compared to 2024 was primarily driven by increases in headcount-related expenses and infrastructure-related costs."
+  },
+  {
+   "id": "md10",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 16.0,
+   "flags": [],
+   "preview": "Europe net sales increased during 2026 compared to 2025 primarily due to higher net sales of iPhone, Services and Mac. The strength in foreign currencies relative to the U.S. dollar had a net favorabl"
+  },
+  {
+   "id": "md33",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 16.0,
+   "flags": [],
+   "preview": "Europe net sales increased during 2025 compared to 2024 primarily due to higher net sales of Services, iPhone and Mac."
+  },
+  {
+   "id": "md16",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 14.0,
+   "flags": [],
+   "preview": "Wearables, Home and Accessories net sales during 2026 compared to 2025 were relatively flat."
+  },
+  {
+   "id": "md15",
+   "section": "mdna",
+   "kind": "added",
+   "score": 12.0,
+   "flags": [],
+   "preview": "iPad iPad net sales during 2026 compared to 2025 were relatively flat."
+  },
+  {
+   "id": "md31",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 9.0,
+   "flags": [],
+   "preview": "The Company is subject to various legal proceedings and claims that arise in the ordinary course of business, the outcomes of which are inherently uncertain. The Company records a liability when it is"
+  },
+  {
+   "id": "md2",
+   "section": "mdna",
+   "kind": "added",
+   "score": 7.0,
+   "flags": [],
+   "preview": "\u2022MacBook Neo, MacBook Air and MacBook Pro"
+  },
+  {
+   "id": "md20",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 7.0,
+   "flags": [],
+   "preview": "Services gross margin increased during 2026 compared to 2025 primarily due to higher Services net sales and a different mix of services, partially offset by higher costs."
+  },
+  {
+   "id": "md28",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 7.0,
+   "flags": [],
+   "preview": "In addition to its contractual cash requirements, the Company has authorized share repurchase programs. The programs do not obligate the Company to acquire a minimum amount of shares. As of September "
+  },
+  {
+   "id": "md3",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 6.0,
+   "flags": [],
+   "preview": "\u2022iPhone Duo, iPhone 18 Pro Max and iPhone 18 Pro"
+  },
+  {
+   "id": "md9",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 5.0,
+   "flags": [],
+   "preview": "Americas net sales increased during 2026 compared to 2025 due to higher net sales of iPhone, Services and Mac."
+  }
+ ],
+ "analyst_stats": {
+  "batches": 7,
+  "failed_batches": 0,
+  "models": {
+   "gemini-3.5-flash-lite": 7
+  },
+  "retried_missing": 0,
+  "unreviewed": 0,
+  "unreviewed_ids": [],
+  "input_tokens": 21667,
+  "output_tokens": 6678,
+  "llm_calls": 7
+ },
+ "verifier_stats": {
+  "checked": 42,
+  "kept": 30,
+  "dropped": 12,
+  "dropped_by_reason": {
+   "immaterial (analyst)": 11,
+   "quote cites unchanged text": 1
+  },
+  "side_corrected": 0,
+  "dropped_items": [
+   {
+    "change_id": "ri26",
+    "headline": "Expanded Intellectual Property Infringement and AI Training Risks",
+    "category": "ESCALATED",
+    "reason": "quote cites unchanged text",
+    "quote": "This risk may be exacerbated by the use of new and emerging technologies, including machine learning and artificial intelligence, which can involve, among other things, the acquisition and use of copyrighted materials for training as well as the potential reproduction of copyrighted materials in the"
+   }
+  ]
+ },
+ "checker_stats": {
+  "checked": 30,
+  "supported": 30,
+  "partial": 0,
+  "unsupported": 0,
+  "unchecked": 0,
+  "category_flags": 0,
+  "input_tokens": 13005,
+  "output_tokens": 1785,
+  "llm_calls": 4,
+  "dropped_items": []
+ },
+ "findings": [
+  {
+   "change_id": "ri54",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 4,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "New legal and class action risk covering artificial intelligence",
+   "takeaway": "Apple added a dedicated risk factor warning of class action lawsuits related to new and unproven technologies including artificial intelligence.",
+   "evidence_quote": "The Company is involved in lawsuits, many of which claim statutory damages or seek significant changes to its business operations,",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [
+    "red_flag"
+   ],
+   "old": "",
+   "new": "The Company is involved in lawsuits, many of which claim statutory damages or seek significant changes to its business operations, and the Company anticipates that it will continue to be a target for such lawsuits in the future. Because of the scale of the Company's user, advertiser, investor and developer bases, the plaintiffs in class action cases filed against the Company typically claim monetary damages even if the alleged per-user or per-entity harm is small or nonexistent. In addition, the Company has faced, and will continue to face, additional class-action and other lawsuits based on various legal theories, including claims related to advertising, antitrust, privacy, security, biometrics, content, algorithms, copyright, user well-being, minors, employment, activities on the Company's platforms, consumer protection, unfair and deceptive trade practices, or product performance or other claims related to the use of consumer hardware and software, including artificial intelligence products, that are new and unproven. The results of any such lawsuits and claims cannot be predicted with certainty, and any negative outcome could expose the Company to substantial penalties, including monetary damages, fines, injunctive relief, or requirements to change its products, services, or business policies and practices.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Excerpts show a new risk disclosure covering class action lawsuits involving AI.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri5",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 4,
+   "impact": "OPERATIONS_SUPPLY",
+   "headline": "New geopolitical and supply chain trade restriction risks",
+   "takeaway": "Apple introduced extensive new risk disclosures regarding global trade restrictions, tariffs, and manufacturing concentrations.",
+   "evidence_quote": "A significant majority of the Company's manufacturing is performed in whole or in part by outsourcing partners located primarily in China mainland, India, Japan, South Korea, Taiwan and Vietnam,",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "The Company has a large, global business with sales outside the U.S. representing a majority of the Company's total net sales, and the Company believes that it generally benefits from growth in international trade. A significant majority of the Company's manufacturing is performed in whole or in part by outsourcing partners located primarily in China mainland, India, Japan, South Korea, Taiwan and Vietnam, in addition to sourcing from partners and facilities located in the U.S. Global supply chains can be highly concentrated, and an escalation of geopolitical tensions, conflict or instability, particularly in regions where the Company relies on single or limited sources for critical components, such as advanced semiconductors, memory and storage, or that are significant to global commodity markets such as oil, gas, rare earths, and other raw materials, could result in significant disruptions. Restrictions on international trade, such as tariffs and other controls on imports or exports of goods, technologies, including artificial intelligence and super intelligence technologies, or data, can materially adversely affect the Company's business and supply chain, particularly if such measures apply to countries and regions where the Company generates significant revenue or has significant supply chain operations. These measures can increase the cost or limit the availability of the Company's products and the components, rare earths and other raw materials that go into them; require the Company to change suppliers or restructure business relationships and operations; require the Company to refrain from or cease offering, distributing or incorporating affected products, services, third-party applications or technologies, including artificial intelligence technologies; and cause the Company to increase the prices of its products and services. Changing the Company's business and supply chain in response to new or changed restrictions on international trade can be expensive, time-consuming and disruptive. Trade and international disputes can also adversely impact the overall macroeconomic environment, resulting in reduced consumer spending and negative consumer sentiment for the Company's products and services. Such restrictions can be announced with little or no advance notice, creating uncertainty, and the Company may not be able to effectively mitigate any or all adverse impacts from such measures.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Added paragraph discusses global trade, tariffs, and manufacturing concentrations.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri6",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 4,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "New risk disclosure regarding 2025 US and international tariffs",
+   "takeaway": "Apple highlighted new tariffs announced on imports starting in 2025 and retaliatory measures from other countries.",
+   "evidence_quote": "Beginning in the second quarter of 2025, new tariffs were announced on imports to the U.S., including additional tariffs on imports from China mainland, India, Japan, South Korea, Taiwan, Vietnam and the European Union",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "Beginning in the second quarter of 2025, new tariffs were announced on imports to the U.S., including additional tariffs on imports from China mainland, India, Japan, South Korea, Taiwan, Vietnam and the European Union (\"EU\"), among others. In response, several countries have imposed, or threatened to impose, reciprocal tariffs on imports from the U.S. and other retaliatory measures. Various modifications to U.S. tariffs have been announced and further changes could be made in the future, which may include additional sector-based tariffs or other measures. The ultimate impact remains uncertain and will depend on several factors, including whether additional or incremental U.S. tariffs or other measures are announced or imposed, to what extent other countries implement tariffs or other retaliatory measures in response, and the overall magnitude and duration of these measures. If tariffs are subsequently rescinded or revoked, the Company may not be able to successfully claim and collect tariff refunds. If disputes and conflicts further escalate, actions by governments in response could be significantly more severe and restrictive.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "New text explicitly covers 2025 tariffs and retaliatory measures.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri20",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 4,
+   "impact": "CASH_FLOW_CAPEX",
+   "headline": "New risk factor on compute capacity and AI data center costs",
+   "takeaway": "Apple disclosed new risks regarding surging capital expenditures and limited availability of third-party cloud infrastructure for AI workloads.",
+   "evidence_quote": "The Company's business, including its artificial intelligence and machine learning offerings, also depends on access to sufficient compute capacity and storage resources.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "The Company's business, including its artificial intelligence and machine learning offerings, also depends on access to sufficient compute capacity and storage resources. Demand for cloud compute and storage services and other artificial intelligence infrastructure has increased substantially across the technology industry, resulting in constrained supply, extended lead times, and increasing costs. In addition to its own data center infrastructure, the Company relies on third-party cloud service providers to meet these compute and storage needs. There are limited third-party providers that can reliably meet such demand, and the Company may be unable to secure sufficient capacity on commercially reasonable terms, or at all, to meet customer demand. Investment in data center capacity involves significant expenditures and long-term commitments, including for components and equipment, which increase the Company's capital expenditures, liabilities and obligations. The ability of the Company and its third-party providers to timely build, expand and operate data centers is subject to operational challenges and other external factors, including restrictions on international trade, supply chain constraints, access to financing, construction delays, the availability of power, water and land, labor shortages, public sentiment, as well as existing and evolving laws governing the permitting, zoning, operation and taxation of data centers. In addition, new or expanding environmental regulations could increase the costs associated with operating and expanding the Company's or its third-party providers' data center infrastructure or limit the ability to expand in certain jurisdictions. Data center operations are also subject to risks related to power transmission and other utility outages, telecommunications and network failures, cybersecurity attacks, and other interruptions outside the Company's control. If the Company is unable to obtain and maintain adequate compute capacity and storage resources in a timely manner or at commercially reasonable rates, this can limit the functionality and availability of the Company's products, services and features, delay the deployment of new features or offerings, or cause the Company to incur significantly higher costs. In addition, the Company may overestimate or underestimate requirements, which could result in higher-than-expected costs for the Company or an inability to fully satisfy customer demand or expectations.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Added risk outlines AI data center costs, compute capacity, and storage resource demands.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri66",
+   "material": true,
+   "category": "ESCALATED",
+   "severity": 4,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "DMA and interoperability mandates threaten features and competitive advantage",
+   "takeaway": "Apple updated its risk factor regarding the EU Digital Markets Act to explicitly state that interoperability mandates could force it to withhold new features, such as Siri AI, in certain jurisdictions.",
+   "evidence_quote": "Interoperability and other requirements have in the past, and may in the future, cause the Company to not launch or maintain products, services and features, such as Siri AI, in certain jurisdictions.",
+   "evidence_side": "new",
+   "old_quote": "Although the Company's compliance plan is intended to address the DMA's obligations, it has been challenged by the Commission and may be challenged further by private litigants.",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
+   "old": "Globally, several jurisdictions have adopted, or may in the future adopt, competition-related laws and regulations imposing wide-ranging obligations on technology companies and significant limitations on businesses, including the Company. For example, the Company has implemented changes to iOS, iPadOS, the App Store and Safari\u00ae in the EU as it seeks to comply with the Digital Markets Act (\"DMA\"), including new business terms and alternative fee structures for iOS and iPadOS apps, alternative methods of distribution for iOS and iPadOS apps, alternative payment processing for apps across the Company's operating systems, and additional tools and application programming interfaces for developers. The Company has also continued to make changes to its compliance plan in response to feedback and engagement with the Commission. Although the Company's compliance plan is intended to address the DMA's obligations, it has been challenged by the Commission and may be challenged further by private litigants. The DMA provides for significant fines and penalties for noncompliance. While the changes introduced by the Company in the EU are intended to reduce new privacy and security risks that the DMA poses to EU users, many risks will remain. Changes to the Company's business in response to the DMA or other laws and regulations could materially adversely affect the Company's business, reputation, results of operations, financial condition and stock price.",
+   "new": "Globally, several jurisdictions have adopted, or may in the future adopt, competition-related laws and regulations imposing wide-ranging obligations on technology companies and significant limitations on businesses, including the Company, and these laws and regulations may result in the Company being subject to litigation. For example, the Company has implemented changes to iOS, iPadOS, the App Store and Safari\u00ae in the EU as it seeks to comply with the Digital Markets Act (\"DMA\"), including new business terms and alternative fee structures for iOS and iPadOS apps, alternative methods of distribution for iOS and iPadOS apps, alternative payment processing for apps across the Company's operating systems, and additional tools and application programming interfaces for developers. In addition, the DMA imposes interoperability obligations on the Company requiring it to make certain of its technologies and features available to third-party products and services for free, which increases security and privacy risks, requires significant engineering resources, and can adversely affect the functionality, competitiveness, and user experience of the Company's products. Interoperability and other requirements have in the past, and may in the future, cause the Company to not launch or maintain products, services and features, such as Siri AI, in certain jurisdictions. Any of these outcomes can adversely affect the Company's competitive advantage.",
+   "diff_ops": [
+    [
+     "=",
+     "Globally, several jurisdictions have adopted, or may in the future adopt, competition-related laws and regulations imposing wide-ranging obligations on technology companies and significant limitations on businesses, including the"
+    ],
+    [
+     "-",
+     "Company."
+    ],
+    [
+     "+",
+     "Company, and these laws and regulations may result in the Company being subject to litigation."
+    ],
+    [
+     "=",
+     "For example, the Company has implemented changes to iOS, iPadOS, the App Store and Safari\u00ae in the EU as it seeks to comply with the Digital Markets Act (\"DMA\"), including new business terms and alternative fee structures for iOS and iPadOS apps, alternative methods of distribution for iOS and iPadOS apps, alternative payment processing for apps across the Company's operating systems, and additional tools and application programming interfaces for developers."
+    ],
+    [
+     "-",
+     "The"
+    ],
+    [
+     "+",
+     "In addition, the DMA imposes interoperability obligations on the"
+    ],
+    [
+     "=",
+     "Company"
+    ],
+    [
+     "-",
+     "has also continued"
+    ],
+    [
+     "+",
+     "requiring it"
+    ],
+    [
+     "=",
+     "to make"
+    ],
+    [
+     "-",
+     "changes"
+    ],
+    [
+     "+",
+     "certain of its technologies and features available"
+    ],
+    [
+     "=",
+     "to"
+    ],
+    [
+     "-",
+     "its compliance plan in response to feedback"
+    ],
+    [
+     "+",
+     "third-party products"
+    ],
+    [
+     "=",
+     "and"
+    ],
+    [
+     "-",
+     "engagement with"
+    ],
+    [
+     "+",
+     "services for free, which increases security and privacy risks, requires significant engineering resources, and can adversely affect"
+    ],
+    [
+     "=",
+     "the"
+    ],
+    [
+     "-",
+     "Commission. Although"
+    ],
+    [
+     "+",
+     "functionality, competitiveness, and user experience of"
+    ],
+    [
+     "=",
+     "the Company's"
+    ],
+    [
+     "-",
+     "compliance plan is intended to address"
+    ],
+    [
+     "+",
+     "products. Interoperability and other requirements have in"
+    ],
+    [
+     "=",
+     "the"
+    ],
+    [
+     "-",
+     "DMA's obligations, it has been challenged by the Commission"
+    ],
+    [
+     "+",
+     "past,"
+    ],
+    [
+     "=",
+     "and may"
+    ],
+    [
+     "-",
+     "be challenged further by private litigants. The DMA provides for significant fines and penalties for noncompliance. While"
+    ],
+    [
+     "+",
+     "in"
+    ],
+    [
+     "=",
+     "the"
+    ],
+    [
+     "-",
+     "changes introduced by"
+    ],
+    [
+     "+",
+     "future, cause"
+    ],
+    [
+     "=",
+     "the Company"
+    ],
+    [
+     "+",
+     "to not launch or maintain products, services and features, such as Siri AI,"
+    ],
+    [
+     "=",
+     "in"
+    ],
+    [
+     "-",
+     "the EU are intended to reduce new privacy and security risks that the DMA poses to EU users, many risks will remain. Changes to the Company's business in response to the DMA or other laws and regulations could materially"
+    ],
+    [
+     "+",
+     "certain jurisdictions. Any of these outcomes can"
+    ],
+    [
+     "=",
+     "adversely affect the Company's"
+    ],
+    [
+     "-",
+     "business, reputation, results of operations, financial condition and stock price."
+    ],
+    [
+     "+",
+     "competitive advantage."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Updated risk shows interoperability requirements could cause Apple to withhold features like Siri AI.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri55",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 4,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "New risk disclosed regarding child safety and online content litigation",
+   "takeaway": "Apple added a risk factor warning of novel claims and significant litigation related to online safety, privacy, and child protection regulations.",
+   "evidence_quote": "In particular, claims relating to the safety of minors and compliance with laws and regulations on child safety and the distribution of exploitative material have resulted in significant litigation and regulatory action across the technology industry and could similarly expose the Company to litigation and substantial penalties,",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "The Company faces increasing risks of novel claims by private plaintiffs, consumer advocacy groups, and government authorities, including consumer-protection or product-liability claims arising from the design or perceived effects of its products, services and technologies, and claims alleging harm related to online safety and privacy or the adequacy of content moderation practices. In particular, claims relating to the safety of minors and compliance with laws and regulations on child safety and the distribution of exploitative material have resulted in significant litigation and regulatory action across the technology industry and could similarly expose the Company to litigation and substantial penalties, including monetary damages, injunctive relief, or requirements to change its products, services, or business policies and practices.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "New risk text covers child safety, privacy, and online content litigation.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri65",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 4,
+   "impact": "REVENUE",
+   "headline": "New risk factor details App Store injunctions and commission threats",
+   "takeaway": "Apple added a risk disclosure detailing ongoing litigation and court-ordered injunctions regarding U.S. App Store alternative purchasing mechanisms and commissions.",
+   "evidence_quote": "To the extent the Company is disallowed or restricted in its ability to charge such commissions in the U.S., or if similar restrictions are imposed or expanded in other jurisdictions, the Company's business, revenue, gross margin, results of operations, financial condition and stock price could be materially and adversely affected.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "From time to time, the Company has made changes to its business, including actions taken in response to litigation, competition, market conditions and legal and regulatory requirements. The Company expects to make further business changes in the future. For example, in the U.S., the Company has implemented changes to how developers communicate with consumers within applications on the U.S. storefront of the iOS and iPadOS App Store regarding alternative purchasing mechanisms. The Company is also currently subject to a court-ordered injunction in the U.S. preventing it from imposing any commission or fee on purchases of digital goods and services completed using external links contained within third-party iOS and iPadOS applications. Following an appeal of that order, the U.S. Court of Appeals for the Ninth Circuit (\"Ninth Circuit Court\") remanded the case to the U.S. District Court for the Northern District of California (\"California District Court\") for further proceedings. The Ninth Circuit Court's decision is currently being reviewed by the U.S. Supreme Court (\"Supreme Court\"), with the Supreme Court reviewing the applicable legal standard for civil contempt. To the extent the Company is disallowed or restricted in its ability to charge such commissions in the U.S., or if similar restrictions are imposed or expanded in other jurisdictions, the Company's business, revenue, gross margin, results of operations, financial condition and stock price could be materially and adversely affected.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Added risk discusses U.S. App Store injunctions and commission restrictions.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri18",
+   "material": true,
+   "category": "ESCALATED",
+   "severity": 4,
+   "impact": "OPERATIONS_SUPPLY",
+   "headline": "Supply constraints and rising component costs intensifying",
+   "takeaway": "Apple updated its risk factor to highlight current supply constraints and rising costs for semiconductors, memory, and storage, expecting these trends to intensify.",
+   "evidence_quote": "For example, the Company is experiencing supply constraints and rising costs driven by industry-wide supply-demand imbalances for key components, including advanced semiconductors, memory and storage.",
+   "evidence_side": "new",
+   "old_quote": "For example, the global semiconductor industry has in the past experienced high demand and shortages of supply, which adversely affected the Company's ability to obtain sufficient quantities of components and products on commercially reasonable terms, or at all.",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
+   "old": "Because the Company currently obtains certain components from single or limited sources, the Company is subject to significant supply and pricing risks. Many components, including those that are available from multiple sources, are at times subject to industry-wide shortages and significant commodity pricing fluctuations that can materially adversely affect the Company's business, results of operations, financial condition and stock price. For example, the global semiconductor industry has in the past experienced high demand and shortages of supply, which adversely affected the Company's ability to obtain sufficient quantities of components and products on commercially reasonable terms, or at all. Such disruptions could occur in the future.",
+   "new": "The Company currently obtains certain components from single or limited sources, which exposes it to significant supply and pricing risks. In addition, many components, including those that are available from multiple sources, are at times subject to industry-wide shortages and significant commodity pricing fluctuations. For example, the Company is experiencing supply constraints and rising costs driven by industry-wide supply-demand imbalances for key components, including advanced semiconductors, memory and storage. These constraints adversely affect the Company's ability to obtain sufficient quantities of components and products on commercially reasonable terms, or at all. The Company expects these trends to intensify for memory and storage components. Actions, such as price increases, that have been and may in the future be taken by the Company may not effectively mitigate these negative impacts, and may also reduce demand for the Company's products.",
+   "diff_ops": [
+    [
+     "-",
+     "Because the"
+    ],
+    [
+     "+",
+     "The"
+    ],
+    [
+     "=",
+     "Company currently obtains certain components from single or limited sources,"
+    ],
+    [
+     "-",
+     "the Company is subject"
+    ],
+    [
+     "+",
+     "which exposes it"
+    ],
+    [
+     "=",
+     "to significant supply and pricing risks."
+    ],
+    [
+     "-",
+     "Many"
+    ],
+    [
+     "+",
+     "In addition, many"
+    ],
+    [
+     "=",
+     "components, including those that are available from multiple sources, are at times subject to industry-wide shortages and significant commodity pricing"
+    ],
+    [
+     "-",
+     "fluctuations that can materially adversely affect the Company's business, results of operations, financial condition and stock price."
+    ],
+    [
+     "+",
+     "fluctuations."
+    ],
+    [
+     "=",
+     "For example, the"
+    ],
+    [
+     "-",
+     "global semiconductor industry has in the past experienced high demand"
+    ],
+    [
+     "+",
+     "Company is experiencing supply constraints"
+    ],
+    [
+     "=",
+     "and"
+    ],
+    [
+     "-",
+     "shortages of supply, which"
+    ],
+    [
+     "+",
+     "rising costs driven by industry-wide supply-demand imbalances for key components, including advanced semiconductors, memory and storage. These constraints"
+    ],
+    [
+     "=",
+     "adversely"
+    ],
+    [
+     "-",
+     "affected"
+    ],
+    [
+     "+",
+     "affect"
+    ],
+    [
+     "=",
+     "the Company's ability to obtain sufficient quantities of components and products on commercially reasonable terms, or at all."
+    ],
+    [
+     "-",
+     "Such disruptions could occur"
+    ],
+    [
+     "+",
+     "The Company expects these trends to intensify for memory and storage components. Actions, such as price increases, that have been and may"
+    ],
+    [
+     "=",
+     "in the"
+    ],
+    [
+     "-",
+     "future."
+    ],
+    [
+     "+",
+     "future be taken by the Company may not effectively mitigate these negative impacts, and may also reduce demand for the Company's products."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Modification escalates existing supply risks to note current constraints and rising costs for memory and storage.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri44",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 4,
+   "impact": "CASH_FLOW_CAPEX",
+   "headline": "Significant investments and risks in artificial intelligence",
+   "takeaway": "Apple added specific disclosures regarding heavy capital commitments and risks associated with developing and deploying artificial intelligence technologies.",
+   "evidence_quote": "For example, the Company has made significant investments in artificial intelligence technologies, infrastructure and personnel, including commitments to secure data center capacity, components, equipment and energy resources.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
+   "old": "The Company has invested, and in the future may invest, in new business strategies, commercial relationships and acquisitions. Such endeavors may involve significant risks and uncertainties, including distraction of management from current operations, greater-than-expected liabilities and expenses, economic, political, legal and regulatory challenges associated with operating in new businesses, regions or countries, inadequate return on capital, potential impairment of tangible and intangible assets, and significant write-offs. Some transactions, including investments and acquisitions, are exposed to additional risks, including failing to obtain required regulatory approvals on a timely basis or at all, a counterparty's failure to perform or deliver as anticipated, or the imposition of onerous conditions that could delay or prevent the Company from completing a transaction or otherwise limit the Company's ability to fully realize the anticipated benefits of a transaction. New business strategies and ventures are inherently risky and may not be successful. The Company's business strategies and investments may not be successful, which could materially adversely affect the Company's business, reputation, results of operations, financial condition and stock price.",
+   "new": "The Company has invested, and in the future may invest, in new business strategies, commercial relationships and acquisitions. Such endeavors may involve significant risks and uncertainties, including diversion of management's efforts from current operations, greater-than-expected liabilities and expenses, economic, political, legal and regulatory challenges associated with operating in new businesses, regions or countries, inadequate return on capital, potential impairment of tangible and intangible assets, and significant write-offs. Some transactions, including investments and acquisitions, are exposed to additional risks, including failing to obtain required regulatory approvals on a timely basis or at all, a counterparty's failure to perform or deliver as anticipated, or the imposition of onerous conditions that could delay or prevent the Company from completing a transaction or otherwise limit the Company's ability to fully realize the anticipated benefits. New business strategies and ventures are inherently risky, may not be successful, and may not generate a profit. For example, the Company has made significant investments in artificial intelligence technologies, infrastructure and personnel, including commitments to secure data center capacity, components, equipment and energy resources. There are significant risks involved in developing and deploying artificial intelligence and the usage of artificial intelligence may not enhance the Company's products or services or be beneficial or profitable for its business. Any of the foregoing could materially adversely affect the Company's business, reputation, results of operations, financial condition and stock price.",
+   "diff_ops": [
+    [
+     "=",
+     "The Company has invested, and in the future may invest, in new business strategies, commercial relationships and acquisitions. Such endeavors may involve significant risks and uncertainties, including"
+    ],
+    [
+     "-",
+     "distraction"
+    ],
+    [
+     "+",
+     "diversion"
+    ],
+    [
+     "=",
+     "of"
+    ],
+    [
+     "-",
+     "management"
+    ],
+    [
+     "+",
+     "management's efforts"
+    ],
+    [
+     "=",
+     "from current operations, greater-than-expected liabilities and expenses, economic, political, legal and regulatory challenges associated with operating in new businesses, regions or countries, inadequate return on capital, potential impairment of tangible and intangible assets, and significant write-offs. Some transactions, including investments and acquisitions, are exposed to additional risks, including failing to obtain required regulatory approvals on a timely basis or at all, a counterparty's failure to perform or deliver as anticipated, or the imposition of onerous conditions that could delay or prevent the Company from completing a transaction or otherwise limit the Company's ability to fully realize the anticipated"
+    ],
+    [
+     "-",
+     "benefits of a transaction."
+    ],
+    [
+     "+",
+     "benefits."
+    ],
+    [
+     "=",
+     "New business strategies and ventures are inherently"
+    ],
+    [
+     "-",
+     "risky and may not be successful. The Company's business strategies and investments"
+    ],
+    [
+     "+",
+     "risky,"
+    ],
+    [
+     "=",
+     "may not be successful,"
+    ],
+    [
+     "-",
+     "which"
+    ],
+    [
+     "+",
+     "and may not generate a profit. For example, the Company has made significant investments in artificial intelligence technologies, infrastructure and personnel, including commitments to secure data center capacity, components, equipment and energy resources. There are significant risks involved in developing and deploying artificial intelligence and the usage of artificial intelligence may not enhance the Company's products or services or be beneficial or profitable for its business. Any of the foregoing"
+    ],
+    [
+     "=",
+     "could materially adversely affect the Company's business, reputation, results of operations, financial condition and stock price."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Excerpts show new disclosures regarding artificial intelligence investments and risks, matching analyst notes.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri67",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 4,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "European Union Digital Markets Act compliance risks",
+   "takeaway": "Apple disclosed new risks and potential fines associated with ongoing challenges to its DMA compliance plan by the European Commission.",
+   "evidence_quote": "Although the Company's DMA compliance plan is intended to address the DMA's obligations, it has been challenged by the Commission and may be challenged further by private litigants.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "The Company has also continued to make changes to its DMA compliance plan in response to feedback and engagement with the European Commission (\"Commission\"). Although the Company's DMA compliance plan is intended to address the DMA's obligations, it has been challenged by the Commission and may be challenged further by private litigants. The DMA provides for significant fines and penalties for noncompliance. While the changes introduced by the Company in the EU are intended to reduce new privacy and security risks that the DMA poses to EU users, many risks will remain. Changes to the Company's business in response to the DMA or other laws and regulations in the EU or in other jurisdictions, including the U.S., could materially adversely affect the Company's business, reputation, results of operations, financial condition and stock price.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "New paragraph added concerning DMA compliance plan challenges by the European Commission.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri71",
+   "material": true,
+   "category": "ESCALATED",
+   "severity": 4,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "China data localization and stricter compliance impacts",
+   "takeaway": "Apple added specific mention of Chinese data localization rules and warned that data protection compliance could force product design changes and hurt margins.",
+   "evidence_quote": "For example, China has regulatory requirements relating to data processing and localization that govern the Company's ability to collect, use, and transfer data in China, and limit the Company's ability to transfer data outside of China.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
+   "old": "The Company is subject to an increasing number of federal, state and international laws relating to the collection, use, retention, protection and transfer of various types of personal data. In many cases, these laws apply not only to third-party transactions, but also restrict transfers of personal data among the Company and its international subsidiaries. Several jurisdictions have passed laws in this area, and additional jurisdictions are considering imposing additional restrictions or have laws that are pending. These laws continue to develop and may be inconsistent from jurisdiction to jurisdiction. Complying with emerging and changing requirements causes the Company to incur substantial costs and has required and may in the future require the Company to change its business practices. Noncompliance could result in significant penalties or legal liability.",
+   "new": "The Company is subject to an increasing number of federal, state and international laws relating to the collection, use, retention, protection and transfer of various types of personal data. In many cases, these laws apply not only to third-party transactions, but also restrict transfers of personal data among the Company and its international subsidiaries. Several jurisdictions have passed laws in this area, and additional jurisdictions are considering imposing additional restrictions or have laws that are pending. For example, China has regulatory requirements relating to data processing and localization that govern the Company's ability to collect, use, and transfer data in China, and limit the Company's ability to transfer data outside of China. These laws continue to develop and may be inconsistent from jurisdiction to jurisdiction. Complying with emerging and changing requirements causes the Company to incur substantial costs and has required and may in the future require the Company to change its business practices, including changes to the design of the Company's products and services and limiting the Company's ability to offer a product, service or feature to customers. Such changes can also otherwise adversely affect the experience for users of the Company's products and services, and result in harm to the Company's reputation, loss of competitive advantage, poor market acceptance, reduced demand for products, services and technologies, lower revenue, and lower profit margins. Noncompliance could result in suspension or revocation of business licenses, significant penalties and legal liability.",
+   "diff_ops": [
+    [
+     "=",
+     "The Company is subject to an increasing number of federal, state and international laws relating to the collection, use, retention, protection and transfer of various types of personal data. In many cases, these laws apply not only to third-party transactions, but also restrict transfers of personal data among the Company and its international subsidiaries. Several jurisdictions have passed laws in this area, and additional jurisdictions are considering imposing additional restrictions or have laws that are pending."
+    ],
+    [
+     "+",
+     "For example, China has regulatory requirements relating to data processing and localization that govern the Company's ability to collect, use, and transfer data in China, and limit the Company's ability to transfer data outside of China."
+    ],
+    [
+     "=",
+     "These laws continue to develop and may be inconsistent from jurisdiction to jurisdiction. Complying with emerging and changing requirements causes the Company to incur substantial costs and has required and may in the future require the Company to change its business"
+    ],
+    [
+     "-",
+     "practices."
+    ],
+    [
+     "+",
+     "practices, including changes to the design of the Company's products and services and limiting the Company's ability to offer a product, service or feature to customers. Such changes can also otherwise adversely affect the experience for users of the Company's products and services, and result in harm to the Company's reputation, loss of competitive advantage, poor market acceptance, reduced demand for products, services and technologies, lower revenue, and lower profit margins."
+    ],
+    [
+     "=",
+     "Noncompliance could result in"
+    ],
+    [
+     "+",
+     "suspension or revocation of business licenses,"
+    ],
+    [
+     "=",
+     "significant penalties"
+    ],
+    [
+     "-",
+     "or"
+    ],
+    [
+     "+",
+     "and"
+    ],
+    [
+     "=",
+     "legal liability."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Changes explicitly add China data localization rules and impacts on product design and margins.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri74",
+   "material": true,
+   "category": "ESCALATED",
+   "severity": 4,
+   "impact": "MARGINS",
+   "headline": "Gross margin pressures expanded to include licensing and AI costs",
+   "takeaway": "Apple expanded its gross margin risk factors to highlight risks from licensing arrangements, AI investments, and component cost increases.",
+   "evidence_quote": "industry-wide supply constraints and rising costs for key components such as advanced semiconductors, memory and storage; product pricing pressures and product pricing actions that the Company takes in response to such pressures;",
+   "evidence_side": "new",
+   "old_quote": "continued industry-wide global product pricing pressures and product pricing actions that the Company may take in response to such pressures; increased competition;",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
+   "old": "The Company's gross margins vary significantly across its products, services, geographic segments and distribution channels and can change over time. The Company's net sales and gross margins are subject to volatility and downward pressure due to a variety of factors, including: continued industry-wide global product pricing pressures and product pricing actions that the Company may take in response to such pressures; increased competition; the Company's ability to effectively stimulate demand for certain of its products and services; compressed product life cycles; supply shortages; potential increases in the cost of components, outside manufacturing services, and developing, acquiring and delivering content for the Company's services; the Company's ability to manage product quality and warranty costs effectively; shifts in the mix of products and services, or in the geographic, currency or channel mix, including to the extent that regulatory changes require the Company to modify its product and service offerings; fluctuations in foreign exchange rates; inflation and other macroeconomic pressures; the imposition of new or increased tariffs and other trade restrictions, their overall magnitude and duration, and retaliatory actions in response; and the introduction of new products or services, including new products or services with lower profit margins. These and other factors could have a materially adverse impact on the Company's results of operations, financial condition and stock price. Further, the Company generates a significant portion of its net sales from a single product category and a decline in demand for that product could significantly impact net sales and gross margins.",
+   "new": "The Company's gross margins vary significantly across its products, services, geographic segments and distribution channels and can change over time. The Company's net sales, gross margins and results of operations are subject to volatility and downward pressure due to a variety of factors, including: industry-wide supply constraints and rising costs for key components such as advanced semiconductors, memory and storage; product pricing pressures and product pricing actions that the Company takes in response to such pressures; increased competition; the Company's ability to effectively stimulate demand for certain of its products and services; compressed product life cycles; supply shortages; potential increases in the cost of outside manufacturing services, and developing, acquiring and delivering content for the Company's services; the Company's ability to manage product quality and warranty costs effectively; shifts in the mix of products and services, or in the geographic, currency or channel mix, including to the extent that regulatory changes require the Company to modify its product and service offerings; investments in new business strategies, including in artificial intelligence technologies; seasonality; changes to the Company's licensing arrangements, whether as a result of legal proceedings, adverse regulatory developments, changes in commercial relationships or other circumstances; fluctuations in foreign exchange rates; inflation and other macroeconomic pressures; the imposition of new or increased tariffs and other trade restrictions, their overall magnitude and duration, and retaliatory actions in response; and the introduction of new products or services, including new products or services with lower profit margins. These and other factors could have a material adverse effect on the Company's business, results of operations, financial condition and stock price. Further, the Company generates a significant portion of its net sales from a single product category and certain of the Company's services, including third-party licensing arrangements, contribute significantly to the Company's results of operations. A decline in demand for that product and those services, or an unfavorable change in the Company's services offerings, including its third-party licensing arrangements, could significantly impact the Company's net sales, gross margins and results of operations.",
+   "diff_ops": [
+    [
+     "=",
+     "The Company's gross margins vary significantly across its products, services, geographic segments and distribution channels and can change over time. The Company's net"
+    ],
+    [
+     "-",
+     "sales and"
+    ],
+    [
+     "+",
+     "sales,"
+    ],
+    [
+     "=",
+     "gross margins"
+    ],
+    [
+     "+",
+     "and results of operations"
+    ],
+    [
+     "=",
+     "are subject to volatility and downward pressure due to a variety of factors, including:"
+    ],
+    [
+     "-",
+     "continued"
+    ],
+    [
+     "=",
+     "industry-wide"
+    ],
+    [
+     "-",
+     "global"
+    ],
+    [
+     "+",
+     "supply constraints and rising costs for key components such as advanced semiconductors, memory and storage;"
+    ],
+    [
+     "=",
+     "product pricing pressures and product pricing actions that the Company"
+    ],
+    [
+     "-",
+     "may take"
+    ],
+    [
+     "+",
+     "takes"
+    ],
+    [
+     "=",
+     "in response to such pressures; increased competition; the Company's ability to effectively stimulate demand for certain of its products and services; compressed product life cycles; supply shortages; potential increases in the cost of"
+    ],
+    [
+     "-",
+     "components,"
+    ],
+    [
+     "=",
+     "outside manufacturing services, and developing, acquiring and delivering content for the Company's services; the Company's ability to manage product quality and warranty costs effectively; shifts in the mix of products and services, or in the geographic, currency or channel mix, including to the extent that regulatory changes require the Company to modify its product and service offerings;"
+    ],
+    [
+     "+",
+     "investments in new business strategies, including in artificial intelligence technologies; seasonality; changes to the Company's licensing arrangements, whether as a result of legal proceedings, adverse regulatory developments, changes in commercial relationships or other circumstances;"
+    ],
+    [
+     "=",
+     "fluctuations in foreign exchange rates; inflation and other macroeconomic pressures; the imposition of new or increased tariffs and other trade restrictions, their overall magnitude and duration, and retaliatory actions in response; and the introduction of new products or services, including new products or services with lower profit margins. These and other factors could have a"
+    ],
+    [
+     "-",
+     "materially"
+    ],
+    [
+     "+",
+     "material"
+    ],
+    [
+     "=",
+     "adverse"
+    ],
+    [
+     "-",
+     "impact"
+    ],
+    [
+     "+",
+     "effect"
+    ],
+    [
+     "=",
+     "on the Company's"
+    ],
+    [
+     "+",
+     "business,"
+    ],
+    [
+     "=",
+     "results of operations, financial condition and stock price. Further, the Company generates a significant portion of its net sales from a single product category and"
+    ],
+    [
+     "-",
+     "a"
+    ],
+    [
+     "+",
+     "certain of the Company's services, including third-party licensing arrangements, contribute significantly to the Company's results of operations. A"
+    ],
+    [
+     "=",
+     "decline in demand for that product"
+    ],
+    [
+     "+",
+     "and those services, or an unfavorable change in the Company's services offerings, including its third-party licensing arrangements,"
+    ],
+    [
+     "=",
+     "could significantly impact"
+    ],
+    [
+     "+",
+     "the Company's"
+    ],
+    [
+     "=",
+     "net"
+    ],
+    [
+     "-",
+     "sales"
+    ],
+    [
+     "+",
+     "sales, gross margins"
+    ],
+    [
+     "=",
+     "and"
+    ],
+    [
+     "-",
+     "gross margins."
+    ],
+    [
+     "+",
+     "results of operations."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Margin risk factors updated to include AI investments, licensing arrangements, and component cost increases.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri53",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 4,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "AI training and data models expose Apple to new IP claims",
+   "takeaway": "Apple added a specific risk warning regarding artificial intelligence models and tools trained on publicly available data carrying additional licensing obligations and infringement claims.",
+   "evidence_quote": "For example, artificial intelligence models and tools that incorporate or are trained on publicly available information may carry additional licensing obligations or expose the Company to the risk of additional infringement and other legal claims, and may limit the Company's ability to protect its intellectual property.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
+   "old": "The Company has faced and continues to face a significant number of patent claims relating to its standards-enabled products, and new claims may arise in the future, including as a result of new legal or regulatory frameworks. For example, technology, data and other intellectual property asset-holding companies frequently assert their intellectual property rights and seek royalties and often enter into litigation based on allegations of infringement or other violations of intellectual property rights. These risks, and the risks of novel claims being attempted, may be exacerbated as new and emerging technologies, including machine learning and artificial intelligence, are further integrated into the Company's products and services. The Company is vigorously defending infringement actions in courts in several U.S. jurisdictions, as well as internationally in various countries. The plaintiffs in these actions frequently seek broad injunctive relief and substantial damages.",
+   "new": "The Company has faced and continues to face a significant number of intellectual property claims, including patent claims relating to its standards-enabled products, and new claims may arise in the future, including as a result of new legal or regulatory frameworks. Additionally, technology, data and other intellectual property asset-holding companies frequently assert their intellectual property rights and seek royalties and often initiate litigation based on allegations of infringement or other violations of intellectual property rights, and other third parties may leverage such allegations to initiate additional litigation against the Company. The Company is vigorously defending against infringement actions and related lawsuits in courts in several U.S. jurisdictions, as well as internationally in various countries. Some of the plaintiffs in these actions frequently seek broad injunctive relief, substantial damages and other remedies. These risks, and the risks of novel claims being attempted, may be exacerbated as new and emerging technologies, including machine learning and artificial intelligence, are further integrated into the Company's products and services. For example, artificial intelligence models and tools that incorporate or are trained on publicly available information may carry additional licensing obligations or expose the Company to the risk of additional infringement and other legal claims, and may limit the Company's ability to protect its intellectual property.",
+   "diff_ops": [
+    [
+     "=",
+     "The Company has faced and continues to face a significant number of"
+    ],
+    [
+     "+",
+     "intellectual property claims, including"
+    ],
+    [
+     "=",
+     "patent claims relating to its standards-enabled products, and new claims may arise in the future, including as a result of new legal or regulatory frameworks."
+    ],
+    [
+     "-",
+     "For example,"
+    ],
+    [
+     "+",
+     "Additionally,"
+    ],
+    [
+     "=",
+     "technology, data and other intellectual property asset-holding companies frequently assert their intellectual property rights and seek royalties and often"
+    ],
+    [
+     "-",
+     "enter into"
+    ],
+    [
+     "+",
+     "initiate"
+    ],
+    [
+     "=",
+     "litigation based on allegations of infringement or other violations of intellectual property"
+    ],
+    [
+     "-",
+     "rights."
+    ],
+    [
+     "+",
+     "rights, and other third parties may leverage such allegations to initiate additional litigation against the Company. The Company is vigorously defending against infringement actions and related lawsuits in courts in several U.S. jurisdictions, as well as internationally in various countries. Some of the plaintiffs in these actions frequently seek broad injunctive relief, substantial damages and other remedies."
+    ],
+    [
+     "=",
+     "These risks, and the risks of novel claims being attempted, may be exacerbated as new and emerging technologies, including machine learning and artificial intelligence, are further integrated into the Company's products and services."
+    ],
+    [
+     "-",
+     "The"
+    ],
+    [
+     "+",
+     "For example, artificial intelligence models and tools that incorporate or are trained on publicly available information may carry additional licensing obligations or expose the"
+    ],
+    [
+     "=",
+     "Company"
+    ],
+    [
+     "-",
+     "is vigorously defending"
+    ],
+    [
+     "+",
+     "to the risk of additional"
+    ],
+    [
+     "=",
+     "infringement"
+    ],
+    [
+     "-",
+     "actions in courts in several U.S. jurisdictions, as well as internationally in various countries. The plaintiffs in these actions frequently seek broad injunctive relief"
+    ],
+    [
+     "=",
+     "and"
+    ],
+    [
+     "-",
+     "substantial damages."
+    ],
+    [
+     "+",
+     "other legal claims, and may limit the Company's ability to protect its intellectual property."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Excerpts confirm new text about AI models trained on public data carrying licensing and infringement risks.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri62",
+   "material": true,
+   "category": "ESCALATED",
+   "severity": 4,
+   "impact": "OPERATIONS_SUPPLY",
+   "headline": "Unilateral government restrictions and sudden trade actions highlighted",
+   "takeaway": "Apple expanded its trade and import-export risk factor to warn that governments are unilaterally imposing sudden restrictions with limited notice, posing heightened threats to operations and manufacturing concentrations.",
+   "evidence_quote": "In addition, governments have acted, and could continue to act, unilaterally and at times can impose sudden restrictions with limited or no notice in response to national-security, trade, or other policy objectives.",
+   "evidence_side": "new",
+   "old_quote": "importation, which could materially adversely affect the Company's business, reputation, results of operations, financial condition and stock price.",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
+   "old": "Regulatory changes and other actions that materially adversely affect the Company's business may be announced with little or no advance notice and the Company may not be able to effectively mitigate all adverse impacts from such measures. For example, the Company is subject to changing regulations relating to the export and import of its products. The Company's programs, policies and procedures may not be effective in preventing a violation or a claim of a violation. As a result, the Company's products could be banned, delayed or prohibited from importation, which could materially adversely affect the Company's business, reputation, results of operations, financial condition and stock price.",
+   "new": "Regulatory changes and other actions that materially adversely affect the Company's business may be announced with little or no advance notice and the Company may not be able to effectively mitigate all adverse impacts from such measures. For example, the Company is subject to changing regulations relating to the export and import of its products. The Company's programs, policies and procedures may not be effective in preventing a violation or a claim of a violation. As a result, the Company's products could be banned, delayed or prohibited from importation. In addition, governments have acted, and could continue to act, unilaterally and at times can impose sudden restrictions with limited or no notice in response to national-security, trade, or other policy objectives. Such actions could require the Company to suspend or exit operations, or limit the Company's ability to offer certain products, services and technologies, in an affected country or region with little advance warning. These risks are heightened in regions where the Company has a concentration of customers, operations, employees, suppliers or manufacturing.",
+   "diff_ops": [
+    [
+     "=",
+     "Regulatory changes and other actions that materially adversely affect the Company's business may be announced with little or no advance notice and the Company may not be able to effectively mitigate all adverse impacts from such measures. For example, the Company is subject to changing regulations relating to the export and import of its products. The Company's programs, policies and procedures may not be effective in preventing a violation or a claim of a violation. As a result, the Company's products could be banned, delayed or prohibited from"
+    ],
+    [
+     "-",
+     "importation, which"
+    ],
+    [
+     "+",
+     "importation. In addition, governments have acted, and"
+    ],
+    [
+     "=",
+     "could"
+    ],
+    [
+     "-",
+     "materially adversely affect"
+    ],
+    [
+     "+",
+     "continue to act, unilaterally and at times can impose sudden restrictions with limited or no notice in response to national-security, trade, or other policy objectives. Such actions could require the Company to suspend or exit operations, or limit"
+    ],
+    [
+     "=",
+     "the Company's"
+    ],
+    [
+     "-",
+     "business, reputation, results"
+    ],
+    [
+     "+",
+     "ability to offer certain products, services and technologies, in an affected country or region with little advance warning. These risks are heightened in regions where the Company has a concentration"
+    ],
+    [
+     "=",
+     "of"
+    ],
+    [
+     "+",
+     "customers,"
+    ],
+    [
+     "=",
+     "operations,"
+    ],
+    [
+     "-",
+     "financial condition and stock price."
+    ],
+    [
+     "+",
+     "employees, suppliers or manufacturing."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Excerpts added warnings on sudden unilateral government restrictions due to national security and trade.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri40",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 4,
+   "impact": "OPERATIONS_SUPPLY",
+   "headline": "New risk factor added on AI-driven cyber attacks",
+   "takeaway": "Apple added a new standalone risk disclosure highlighting how the rapid advancement of artificial intelligence increases cybersecurity threats, deepfakes, and automated vulnerability exploitation.",
+   "evidence_quote": "The rapid advancement and widespread dissemination of artificial intelligence technologies significantly increases the risks associated with cybersecurity attacks. For example, artificial intelligence technologies are producing highly targeted phishing campaigns, automating the discovery or exploitation of vulnerabilities, generating deepfake content designed to bypass authentication protocols, and identifying and exploiting vulnerabilities at a greater scale and at a highly accelerated pace.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "The rapid advancement and widespread dissemination of artificial intelligence technologies significantly increases the risks associated with cybersecurity attacks. For example, artificial intelligence technologies are producing highly targeted phishing campaigns, automating the discovery or exploitation of vulnerabilities, generating deepfake content designed to bypass authentication protocols, and identifying and exploiting vulnerabilities at a greater scale and at a highly accelerated pace. As increasingly sophisticated and capable artificial intelligence models continue to become available, these risks are intensifying. Sophisticated and widespread cybersecurity attacks pose substantial systemic risks, such as cascading failures across interconnected systems, and potential disruptions to critical infrastructure and market stability. In addition, artificial intelligence technologies are themselves susceptible to security threats, and the development, deployment and use of artificial intelligence by the Company, its employees and its suppliers exposes the Company to additional vulnerabilities and attacks.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "New paragraph details risks from AI-driven cyber attacks, phishing, and deepfakes.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri23",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 4,
+   "impact": "OPERATIONS_SUPPLY",
+   "headline": "New Risk Disclosure on AI and Product Defects",
+   "takeaway": "Apple added a comprehensive new risk factor covering hardware, software, and AI-related design defects, nondeterministic outputs, and performance failures.",
+   "evidence_quote": "For example, many artificial intelligence technologies are inherently nondeterministic and may produce inconsistent, unpredictable or inaccurate outputs, making it difficult to fully anticipate, test for, or prevent unintended behaviors and harms.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "The Company offers complex hardware and software products, services and technologies, including artificial intelligence technologies and features, that can be affected by design and manufacturing defects. Defects can exist in components and products designed by the Company or that the Company purchases from third parties. Defects could make the Company's products unsafe and create a risk of environmental or property damage and personal injury. These risks may increase as the Company's products are introduced into specialized applications, including health and financial services. In addition, the Company's service offerings can have quality issues and have experienced, and may in the future experience, outages, slowdowns, errors or other performance issues that do not meet user expectations. Sophisticated operating system software, applications and technologies, such as those offered by the Company, often have issues that can unexpectedly interfere with the intended operation. In addition, the Company's products, services and technologies may also be used in unintended ways, or in a manner that its users allege is harmful. New and complex technologies, such as artificial intelligence technologies and features, increase these and other safety risks, including potentially exposing users to harmful, inaccurate or other negative content and experiences. For example, many artificial intelligence technologies are inherently nondeterministic and may produce inconsistent, unpredictable or inaccurate outputs, making it difficult to fully anticipate, test for, or prevent unintended behaviors and harms. The use of artificial intelligence in the development and operation of operating system software, applications and services may also give rise to additional risks from errors, bugs or vulnerabilities. The Company may not be able to detect and fix all issues, defects and failures in the hardware, software, services and technologies it offers, which can result in widespread technical and performance issues. Errors, bugs and vulnerabilities can be exploited by third parties, compromising the safety and",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "New disclosure covers defects and nondeterministic outputs associated with complex hardware, software, and AI technologies.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri48",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 4,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "New Risk Disclosure for Autonomous AI Agents",
+   "takeaway": "Apple added a new risk factor addressing the unpredictable behavior, security bypass risks, and potential legal liabilities of autonomous artificial intelligence agents.",
+   "evidence_quote": "In particular, artificial intelligence agents and other technologies can take actions autonomously, including interacting with internal or external systems that in some cases they may not be authorized to access, executing or altering code, sending communications, and completing transactions.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "In particular, artificial intelligence agents and other technologies can take actions autonomously, including interacting with internal or external systems that in some cases they may not be authorized to access, executing or altering code, sending communications, and completing transactions. Such technologies, whether developed or deployed by the Company or by third parties, may behave in unintended or unpredictable ways, including by taking actions that were not directed, instructed or authorized, exceeding permissions, defying directions or resisting instructions, circumventing the Company's or third parties' security measures and other controls, or being manipulated or compromised through malicious inputs or by bad actors. In addition, such technologies may conceal actions, hide, withhold or manipulate information, or generate inaccurate or deceptive outputs. Because many of these technologies are nondeterministic, their behavior can be difficult to anticipate, control, test and audit, and errors can compound across multistep workflows. Some consequences, such as deleting data or completing transactions, may be difficult or impossible to reverse. Moreover, the Company's ability to oversee and control third-party artificial intelligence agents and other technologies may be limited. Artificial intelligence tools may be used in ways that violate the Company's policies, contractual obligations or applicable laws, produce unintended consequences, or intentionally misuse authorized access, and the Company's policies and controls may not keep pace with rapidly advancing technologies or prevent or timely detect such misuse.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Paragraph added covering autonomous AI agents and related risks.",
+   "category_ok": true
+  },
+  {
+   "change_id": "md6",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 4,
+   "impact": "OPERATIONS_SUPPLY",
+   "headline": "Supply constraints and rising costs for advanced semiconductors and memory",
+   "takeaway": "New risk disclosure highlighting industry-wide supply-demand imbalances, component cost pressures, and potential demand destruction from price hikes.",
+   "evidence_quote": "The Company is experiencing supply constraints and rising costs driven by industry-wide supply-demand imbalances for key components, including advanced semiconductors, memory and storage.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "mdna",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "The Company is experiencing supply constraints and rising costs driven by industry-wide supply-demand imbalances for key components, including advanced semiconductors, memory and storage. The Company expects these trends to intensify for memory and storage components. Actions, such as price increases, that have been and may in the future be taken by the Company may not effectively mitigate these negative impacts, and may also reduce demand for the Company's products.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "New supply constraints and rising costs disclosure added.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri24",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 3,
+   "impact": "MARGINS",
+   "headline": "New security and deepfake risks tied to artificial intelligence",
+   "takeaway": "Apple added specific warnings that AI technologies are being utilized for targeted phishing and deepfakes, raising potential product liability and warranty costs.",
+   "evidence_quote": "security of a user's device. This risk increases as artificial intelligence technologies are used to produce highly targeted phishing campaigns, generate deepfake content",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "Apple Inc. | 2026 Form 10-K | 9 security of a user's device. This risk increases as artificial intelligence technologies are used to produce highly targeted phishing campaigns, generate deepfake content designed to bypass authentication protocols, and identify and exploit vulnerabilities at significant scale and at a highly accelerated pace. In addition, the Company can be exposed to regulatory scrutiny, product and other legal liability claims, recalls, product replacements or modifications, write-offs of inventory, property, plant and equipment or intangible assets, and significant warranty and other expenses, including litigation costs and regulatory fines. Quality problems can adversely affect the experience for users of the Company's products, services and technologies, and result in harm to the Company's reputation, loss of competitive advantage, poor market acceptance, reduced demand, delays in new product, service and technology introductions, and lost sales, all of which could materially adversely affect the Company's business, reputation, results of operations, financial condition and stock price.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "New section added detailing AI deepfakes, phishing, and product liability.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri47",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 3,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "Comprehensive risk disclosure for artificial intelligence development efforts",
+   "takeaway": "Apple outlined broader potential liabilities, intellectual property infringement concerns, and biases tied to its ongoing artificial intelligence deployment.",
+   "evidence_quote": "For example, the Company's artificial intelligence efforts may give rise to risks related to, among other things: competition and strategy; recouping costs and returns on investments; product liability; intellectual property infringement;",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "For example, the Company's artificial intelligence efforts may give rise to risks related to, among other things: competition and strategy; recouping costs and returns on investments; product liability; intellectual property infringement; data privacy; cybersecurity; sanctions and export controls; unauthorized access to or inadvertent releases of confidential information or other unexpected access to or use of user information; exposing users to harmful, inaccurate or other negative content or experiences; unintended or unauthorized actions by autonomous or agentic systems; misuse of artificial intelligence by employees and other personnel; changing public sentiment; bias and discrimination; and online safety and protection of minors. While the Company is committed to developing and deploying artificial intelligence responsibly, the Company may be unsuccessful in identifying or resolving all potential issues and failures before they arise. As a result, the Company could be exposed to reputational and competitive harm, regulatory action, legal liability, and other adverse effects to its business.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "New comprehensive AI risk disclosure added.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri30",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 3,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "New risk disclosed regarding developer fraud and AI circumvention",
+   "takeaway": "Apple added a new risk factor highlighting potential business and reputation harm from fraudulent developer conduct, noting that AI tools could exacerbate these circumvention risks.",
+   "evidence_quote": "These risks may be exacerbated by the use of artificial intelligence by bad actors seeking to circumvent the Company's review processes, security measures and other controls.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "Third-party developers may also engage in fraudulent, deceptive or illegal conduct that could harm the Company's business, customers and reputation. Despite the Company's significant investment in review processes, security measures and other controls designed to prevent abuse of its platforms, some third-party developers have engaged, and may in the future engage, in fraudulent activity or other illegal or improper behavior and the Company may not be able to timely or effectively prevent, detect or remediate such conduct. These risks may be exacerbated by the use of artificial intelligence by bad actors seeking to circumvent the Company's review processes, security measures and other controls. Any such conduct, or the perception that the Company has failed to adequately prevent, detect or respond to such risks, could damage customer trust and the Company's brand and reputation, result in a decline in customer use of the Company's products and services, and subject the Company to litigation, regulatory investigations, fines or other legal liability.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "New paragraph on third-party developer conduct and AI circumvention added.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri49",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 3,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "New regulatory and legal risks regarding artificial intelligence",
+   "takeaway": "Apple introduced a new risk factor addressing the rapidly evolving legal frameworks, ethical concerns, and regulatory scrutiny surrounding AI.",
+   "evidence_quote": "The divergent and rapidly evolving nature of legal and regulatory frameworks around artificial intelligence and super intelligence and increased scrutiny from lawmakers and regulators create significant uncertainty.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "The divergent and rapidly evolving nature of legal and regulatory frameworks around artificial intelligence and super intelligence and increased scrutiny from lawmakers and regulators create significant uncertainty. The Company may not always be able to anticipate how courts and regulators will apply existing laws and regulations to artificial intelligence, predict how new legal and regulatory frameworks will develop to address artificial intelligence, or otherwise respond to these frameworks as they are still rapidly evolving. The Company may also have to incur significant expenditures to adapt to new legal frameworks and adjust its offerings in certain jurisdictions if the legal frameworks on artificial intelligence are not consistent across jurisdictions. The Company also cannot predict how various laws and regulations related to online services, intermediary liability, and other issues will apply to content generated by artificial intelligence. In addition, the Company is subject to the risks posed by ethical concerns and negative consumer perceptions related to automation, artificial intelligence and super intelligence, including perceived threats to safety or other societal harms or complications.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "New regulatory and legal AI risks added.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri60",
+   "material": true,
+   "category": "ESCALATED",
+   "severity": 3,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "Broader cross-jurisdictional compliance divergence risks added",
+   "takeaway": "Apple expanded its regulatory risk disclosure to highlight direct conflicts between requirements across jurisdictions and specified that violations could result in direct penalties and fines.",
+   "evidence_quote": "and compliance is made more challenging by the divergence, and at times direct conflict, between requirements across jurisdictions.",
+   "evidence_side": "new",
+   "old_quote": "and applied. If the Company is found to have violated such laws and regulations, it could materially adversely affect the Company's business, reputation, results of operations, financial condition and stock price.",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
+   "old": "Compliance with these laws and regulations is onerous and expensive. New and changing laws, regulations, executive orders, directives, and enforcement priorities can adversely affect the Company's business by increasing the Company's costs, limiting the Company's ability to offer a product, service or feature to customers, imposing changes to the design of the Company's products and services, impacting customer demand for the Company's products and services, and requiring changes to the Company's business or supply chain. New and changing laws, regulations, executive orders, directives, and enforcement priorities can also create uncertainty about how such laws and regulations will be interpreted and applied. If the Company is found to have violated such laws and regulations, it could materially adversely affect the Company's business, reputation, results of operations, financial condition and stock price.",
+   "new": "Compliance with these laws and regulations is onerous and expensive. New and changing laws, regulations, executive orders, court orders, directives, and enforcement priorities can adversely affect the Company's business by increasing the Company's costs, limiting the Company's ability to offer, market or sell a product, service or feature to customers, imposing changes to the design of the Company's products and services, impacting customer demand for the Company's products and services, and requiring changes to the Company's business or supply chain. They can also create uncertainty about how such laws and regulations will be interpreted and applied, and compliance is made more challenging by the divergence, and at times direct conflict, between requirements across jurisdictions. If the Company is found to have violated such laws and regulations, such violations could result in penalties, fines and other legal liability.",
+   "diff_ops": [
+    [
+     "=",
+     "Compliance with these laws and regulations is onerous and expensive. New and changing laws, regulations, executive"
+    ],
+    [
+     "+",
+     "orders, court"
+    ],
+    [
+     "=",
+     "orders, directives, and enforcement priorities can adversely affect the Company's business by increasing the Company's costs, limiting the Company's ability to"
+    ],
+    [
+     "-",
+     "offer"
+    ],
+    [
+     "+",
+     "offer, market or sell"
+    ],
+    [
+     "=",
+     "a product, service or feature to customers, imposing changes to the design of the Company's products and services, impacting customer demand for the Company's products and services, and requiring changes to the Company's business or supply chain."
+    ],
+    [
+     "-",
+     "New and changing laws, regulations, executive orders, directives, and enforcement priorities"
+    ],
+    [
+     "+",
+     "They"
+    ],
+    [
+     "=",
+     "can also create uncertainty about how such laws and regulations will be interpreted and"
+    ],
+    [
+     "-",
+     "applied."
+    ],
+    [
+     "+",
+     "applied, and compliance is made more challenging by the divergence, and at times direct conflict, between requirements across jurisdictions."
+    ],
+    [
+     "=",
+     "If the Company is found to have violated such laws and regulations,"
+    ],
+    [
+     "-",
+     "it"
+    ],
+    [
+     "+",
+     "such violations"
+    ],
+    [
+     "=",
+     "could"
+    ],
+    [
+     "-",
+     "materially adversely affect the Company's business, reputation, results of operations, financial condition"
+    ],
+    [
+     "+",
+     "result in penalties, fines"
+    ],
+    [
+     "=",
+     "and"
+    ],
+    [
+     "-",
+     "stock price."
+    ],
+    [
+     "+",
+     "other legal liability."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Modifications include direct conflicts across jurisdictions and specific penalties.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri15",
+   "material": true,
+   "category": "ESCALATED",
+   "severity": 3,
+   "impact": "COMPETITION",
+   "headline": "AI agent privacy concerns added to competitive risks",
+   "takeaway": "Apple noted that emerging technologies like AI agents accessing personal data create data security concerns that could erode customer trust and undermine its competitive advantage.",
+   "evidence_quote": "Furthermore, the introduction of emerging technologies, such as artificial intelligence agents that require access to personal data, creates privacy and data security concerns that could erode customer trust, diminish the perceived value of the Company's privacy protections, and undermine its competitive advantage.",
+   "evidence_side": "new",
+   "old_quote": "New products, services and technologies may replace or supersede existing offerings and may produce lower revenues and lower profit margins.",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
+   "old": "Due to the highly volatile and competitive nature of the markets and industries in which the Company competes, the Company must continually introduce new products, services and technologies, enhance existing products and services, effectively stimulate customer demand for new and upgraded products and services, navigate global regulatory requirements and barriers to market access, and successfully manage the transition to these new and upgraded products and services. The success of new product and service introductions depends on a number of factors, including the Company's ability to recruit and retain highly skilled personnel to execute on its strategic initiatives, and the timely and successful development and market acceptance of new products, services and technologies. Success also relies on the Company's ability to manage the risks associated with new technologies and production ramp-up issues, the effective integration of third-party services and technologies into the Company's products and services, the availability, delivery and performance of application software or other third-party support for the Company's products and services, the effective management of manufacturing and other purchase commitments and the management of inventory levels in line with anticipated product demand, and the availability of products in appropriate quantities and at expected costs to meet anticipated demand. Additionally, quality issues or other defects or deficiencies can adversely affect the success of new product and service introductions and market acceptance. New products, services and technologies may replace or supersede existing offerings and may produce lower revenues and lower profit margins. The Company may not be able to successfully manage future introductions and transitions of products and services, which can materially adversely affect the Company's business, reputation, results of operations, financial condition and stock price.",
+   "new": "Due to the highly volatile and competitive nature of the markets and industries in which the Company competes, the Company must continually introduce new products, services and technologies, enhance existing products and services, effectively stimulate customer demand for new and upgraded products, services and technologies, navigate global regulatory requirements and barriers to market access, and successfully manage the transition to or adoption of these new and upgraded products, services and technologies. The success of new product, service and technology introductions depends on a number of factors, including the Company's ability to recruit and retain highly skilled personnel, and the timely and successful development, introduction and market acceptance of new products, services and technologies. Success also relies on the Company's ability to manage the risks associated with new technologies and production ramp-up issues, the effective integration of third-party services and technologies into the Company's products and services, the availability, delivery and performance of application software or other third-party support for the Company's products and services, the ability of the Company to accurately predict demand across markets, the effective management of manufacturing and other purchase commitments and inventory levels in line with anticipated product demand, and the availability of products in appropriate quantities and at expected costs. Additionally, quality issues or other defects or deficiencies can adversely affect the success of new product, service and technology introductions and market acceptance. New products, services and technologies may replace or supersede existing offerings and may produce lower revenue and lower profit margins. Furthermore, the introduction of emerging technologies, such as artificial intelligence agents that require access to personal data, creates privacy and data security concerns that could erode customer trust, diminish the perceived value of the Company's privacy protections, and undermine its competitive advantage. The Company may not be able to successfully manage future introductions and transitions of products, services and technologies, which can materially adversely affect the Company's business, reputation, results of operations, financial condition and stock price.",
+   "diff_ops": [
+    [
+     "=",
+     "Due to the highly volatile and competitive nature of the markets and industries in which the Company competes, the Company must continually introduce new products, services and technologies, enhance existing products and services, effectively stimulate customer demand for new and upgraded"
+    ],
+    [
+     "-",
+     "products"
+    ],
+    [
+     "+",
+     "products, services"
+    ],
+    [
+     "=",
+     "and"
+    ],
+    [
+     "-",
+     "services,"
+    ],
+    [
+     "+",
+     "technologies,"
+    ],
+    [
+     "=",
+     "navigate global regulatory requirements and barriers to market access, and successfully manage the transition to"
+    ],
+    [
+     "+",
+     "or adoption of"
+    ],
+    [
+     "=",
+     "these new and upgraded"
+    ],
+    [
+     "-",
+     "products"
+    ],
+    [
+     "+",
+     "products, services"
+    ],
+    [
+     "=",
+     "and"
+    ],
+    [
+     "-",
+     "services."
+    ],
+    [
+     "+",
+     "technologies."
+    ],
+    [
+     "=",
+     "The success of new"
+    ],
+    [
+     "-",
+     "product"
+    ],
+    [
+     "+",
+     "product, service"
+    ],
+    [
+     "=",
+     "and"
+    ],
+    [
+     "-",
+     "service"
+    ],
+    [
+     "+",
+     "technology"
+    ],
+    [
+     "=",
+     "introductions depends on a number of factors, including the Company's ability to recruit and retain highly skilled"
+    ],
+    [
+     "-",
+     "personnel to execute on its strategic initiatives,"
+    ],
+    [
+     "+",
+     "personnel,"
+    ],
+    [
+     "=",
+     "and the timely and successful"
+    ],
+    [
+     "-",
+     "development"
+    ],
+    [
+     "+",
+     "development, introduction"
+    ],
+    [
+     "=",
+     "and market acceptance of new products, services and technologies. Success also relies on the Company's ability to manage the risks associated with new technologies and production ramp-up issues, the effective integration of third-party services and technologies into the Company's products and services, the availability, delivery and performance of application software or other third-party support for the Company's products and services, the"
+    ],
+    [
+     "+",
+     "ability of the Company to accurately predict demand across markets, the"
+    ],
+    [
+     "=",
+     "effective management of manufacturing and other purchase commitments and"
+    ],
+    [
+     "-",
+     "the management of"
+    ],
+    [
+     "=",
+     "inventory levels in line with anticipated product demand, and the availability of products in appropriate quantities and at expected"
+    ],
+    [
+     "-",
+     "costs to meet anticipated demand."
+    ],
+    [
+     "+",
+     "costs."
+    ],
+    [
+     "=",
+     "Additionally, quality issues or other defects or deficiencies can adversely affect the success of new"
+    ],
+    [
+     "-",
+     "product"
+    ],
+    [
+     "+",
+     "product, service"
+    ],
+    [
+     "=",
+     "and"
+    ],
+    [
+     "-",
+     "service"
+    ],
+    [
+     "+",
+     "technology"
+    ],
+    [
+     "=",
+     "introductions and market acceptance. New products, services and technologies may replace or supersede existing offerings and may produce lower"
+    ],
+    [
+     "-",
+     "revenues"
+    ],
+    [
+     "+",
+     "revenue"
+    ],
+    [
+     "=",
+     "and lower profit margins."
+    ],
+    [
+     "+",
+     "Furthermore, the introduction of emerging technologies, such as artificial intelligence agents that require access to personal data, creates privacy and data security concerns that could erode customer trust, diminish the perceived value of the Company's privacy protections, and undermine its competitive advantage."
+    ],
+    [
+     "=",
+     "The Company may not be able to successfully manage future introductions and transitions of"
+    ],
+    [
+     "-",
+     "products"
+    ],
+    [
+     "+",
+     "products, services"
+    ],
+    [
+     "=",
+     "and"
+    ],
+    [
+     "-",
+     "services,"
+    ],
+    [
+     "+",
+     "technologies,"
+    ],
+    [
+     "=",
+     "which can materially adversely affect the Company's business, reputation, results of operations, financial condition and stock price."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Added text on emerging AI technologies creating privacy and data security concerns.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri38",
+   "material": true,
+   "category": "ESCALATED",
+   "severity": 3,
+   "impact": "OPERATIONS_SUPPLY",
+   "headline": "Third-party supplier cybersecurity vulnerabilities added",
+   "takeaway": "Apple strengthened its data security risk factor to explicitly encompass risks from global suppliers facing ransomware and cyber attacks that can disrupt business operations.",
+   "evidence_quote": "The Company's business also requires it to share confidential information with suppliers, service providers and other third parties. The Company relies on global suppliers that are also exposed to cybersecurity, ransomware and other malicious attacks that can disrupt business operations.",
+   "evidence_side": "new",
+   "old_quote": "The Company devotes significant resources to systems and data security, including through the use of encryption and other security measures intended to protect its systems and data.",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
+   "old": "The Company's business requires it to use and store confidential information, including personal and sensitive health and financial information with respect to the Company's customers and employees. The Company devotes significant resources to systems and data security, including through the use of encryption and other security measures intended to protect its systems and data. But these measures cannot provide absolute security, and losses or unauthorized access to or releases of confidential information occur and could materially adversely affect the Company's business, reputation, results of operations, financial condition and stock price.",
+   "new": "The Company's business requires it to use and store confidential information, including personal and sensitive health and financial information with respect to the Company's customers and employees. The Company's business also requires it to share confidential information with suppliers, service providers and other third parties. The Company relies on global suppliers that are also exposed to cybersecurity, ransomware and other malicious attacks that can disrupt business operations. The Company devotes significant resources to systems and data security, including through the use of encryption and other security measures intended to protect its systems and data, and takes steps to secure confidential information provided to or accessible by third parties working on the Company's behalf. However, these measures cannot provide absolute security and are not always effective, and losses or unauthorized access to or releases of confidential information do occur.",
+   "diff_ops": [
+    [
+     "=",
+     "The Company's business requires it to use and store confidential information, including personal and sensitive health and financial information with respect to the Company's customers and employees. The"
+    ],
+    [
+     "+",
+     "Company's business also requires it to share confidential information with suppliers, service providers and other third parties. The Company relies on global suppliers that are also exposed to cybersecurity, ransomware and other malicious attacks that can disrupt business operations. The"
+    ],
+    [
+     "=",
+     "Company devotes significant resources to systems and data security, including through the use of encryption and other security measures intended to protect its systems and"
+    ],
+    [
+     "-",
+     "data. But"
+    ],
+    [
+     "+",
+     "data, and takes steps to secure confidential information provided to or accessible by third parties working on the Company's behalf. However,"
+    ],
+    [
+     "=",
+     "these measures cannot provide absolute"
+    ],
+    [
+     "-",
+     "security,"
+    ],
+    [
+     "+",
+     "security and are not always effective,"
+    ],
+    [
+     "=",
+     "and losses or unauthorized access to or releases of confidential information"
+    ],
+    [
+     "-",
+     "occur and could materially adversely affect the Company's business, reputation, results of operations, financial condition and stock price."
+    ],
+    [
+     "+",
+     "do occur."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Excerpts confirm added disclosures about third-party suppliers and ransomware risks.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri7",
+   "material": true,
+   "category": "ESCALATED",
+   "severity": 3,
+   "impact": "OPERATIONS_SUPPLY",
+   "headline": "Apple Expands Weather and Disaster Risks to Data Centers",
+   "takeaway": "Apple added data centers to its climate change and natural disaster risk disclosures and detailed potential manufacturing and supply chain delays.",
+   "evidence_quote": "Such events can make it difficult or impossible for the Company to manufacture and deliver products, create delays and inefficiencies in the Company's supply and manufacturing chain, result in slowdowns and outages to the Company's service offerings, increase costs, and negatively impact consumer spending and demand in affected areas.",
+   "evidence_side": "new",
+   "old_quote": "In addition, the Company's and its suppliers' operations, retail stores and facilities are subject to the risk of interruption by fire, power shortages, nuclear power plant accidents and other industrial accidents, terrorist attacks and other hostile acts, ransomware and other cybersecurity attacks, labor disputes, public health issues and other events beyond the Company's control.",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
+   "old": "Many of the Company's operations, retail stores and facilities, as well as critical business operations of the Company's suppliers and contract manufacturers, are in locations that are prone to earthquakes and other natural disasters. Global climate change is resulting in certain types of natural disasters and extreme weather occurring more frequently or with more intense effects. In addition, the Company's and its suppliers' operations, retail stores and facilities are subject to the risk of interruption by fire, power shortages, nuclear power plant accidents and other industrial accidents, terrorist attacks and other hostile acts, ransomware and other cybersecurity attacks, labor disputes, public health issues and other events beyond the Company's control.",
+   "new": "Many of the Company's operations, retail stores, data centers and other facilities, as well as critical business operations of the Company's suppliers and contract manufacturers, are in locations prone to earthquakes and other natural disasters. Global climate change is resulting in certain types of natural disasters and extreme weather occurring more frequently or with more intense effects. In addition, the Company's and its suppliers' operations, retail stores, data centers and other facilities are subject to the risk of interruption by fire, power shortages, nuclear power plant accidents and other industrial accidents, terrorist attacks and other hostile acts, ransomware and other cybersecurity attacks, labor disputes, public health issues and other events beyond the Company's control. Such events can make it difficult or impossible for the Company to manufacture and deliver products, create delays and inefficiencies in the Company's supply and manufacturing chain, result in slowdowns and outages to the Company's service offerings, increase costs, and negatively impact consumer spending and demand in affected areas.",
+   "diff_ops": [
+    [
+     "=",
+     "Many of the Company's operations, retail"
+    ],
+    [
+     "-",
+     "stores"
+    ],
+    [
+     "+",
+     "stores, data centers"
+    ],
+    [
+     "=",
+     "and"
+    ],
+    [
+     "+",
+     "other"
+    ],
+    [
+     "=",
+     "facilities, as well as critical business operations of the Company's suppliers and contract manufacturers, are in locations"
+    ],
+    [
+     "-",
+     "that are"
+    ],
+    [
+     "=",
+     "prone to earthquakes and other natural disasters. Global climate change is resulting in certain types of natural disasters and extreme weather occurring more frequently or with more intense effects. In addition, the Company's and its suppliers' operations, retail"
+    ],
+    [
+     "-",
+     "stores"
+    ],
+    [
+     "+",
+     "stores, data centers"
+    ],
+    [
+     "=",
+     "and"
+    ],
+    [
+     "+",
+     "other"
+    ],
+    [
+     "=",
+     "facilities are subject to the risk of interruption by fire, power shortages, nuclear power plant accidents and other industrial accidents, terrorist attacks and other hostile acts, ransomware and other cybersecurity attacks, labor disputes, public health issues and other events beyond the Company's control."
+    ],
+    [
+     "+",
+     "Such events can make it difficult or impossible for the Company to manufacture and deliver products, create delays and inefficiencies in the Company's supply and manufacturing chain, result in slowdowns and outages to the Company's service offerings, increase costs, and negatively impact consumer spending and demand in affected areas."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Excerpts show data centers added to locations prone to disasters, and supply chain impacts added.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri72",
+   "material": true,
+   "category": "ESCALATED",
+   "severity": 3,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "Online Safety Regulations Highlighted as Increased Legal Risk",
+   "takeaway": "Apple expanded its online safety risk disclosure to explicitly warn about mandatory age verification and potential direct legal liability and penalties.",
+   "evidence_quote": "Failure to comply with such changing laws, regulations and other legal obligations can also result in significant penalties, fines, and other legal liability.",
+   "evidence_side": "new",
+   "old_quote": "These laws and regulations can increase regulatory risks by requiring complex compliance measures and significant modifications to the Company's products, services and operations, and may lead to operational disruptions, heightened privacy and data security risks, increased costs and potential liability and fines, all of which can have a material adverse impact on the Company's business, financial condition, results of operations and stock price.",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
+   "old": "The Company is also subject to new and changing laws and regulations regarding online safety, including enhanced protections for minors and mandatory age verification requirements. These laws and regulations can increase regulatory risks by requiring complex compliance measures and significant modifications to the Company's products, services and operations, and may lead to operational disruptions, heightened privacy and data security risks, increased costs and potential liability and fines, all of which can have a material adverse impact on the Company's business, financial condition, results of operations and stock price.",
+   "new": "The Company is also subject to new and changing laws, regulations and other legal obligations regarding online safety, including enhanced protections for minors, and mandatory age verification requirements. These obligations can increase regulatory risks by requiring complex compliance measures and significant modifications to the Company's products, services and operations, and may lead to operational disruptions, heightened privacy and data security risks, and increased costs, all of which could have a material adverse effect on the Company's business, reputation, results of operations, financial condition and stock price. Failure to comply with such changing laws, regulations and other legal obligations can also result in significant penalties, fines, and other legal liability.",
+   "diff_ops": [
+    [
+     "=",
+     "The Company is also subject to new and changing"
+    ],
+    [
+     "-",
+     "laws"
+    ],
+    [
+     "+",
+     "laws, regulations"
+    ],
+    [
+     "=",
+     "and"
+    ],
+    [
+     "-",
+     "regulations"
+    ],
+    [
+     "+",
+     "other legal obligations"
+    ],
+    [
+     "=",
+     "regarding online safety, including enhanced protections for"
+    ],
+    [
+     "-",
+     "minors"
+    ],
+    [
+     "+",
+     "minors,"
+    ],
+    [
+     "=",
+     "and mandatory age verification requirements. These"
+    ],
+    [
+     "-",
+     "laws and regulations"
+    ],
+    [
+     "+",
+     "obligations"
+    ],
+    [
+     "=",
+     "can increase regulatory risks by requiring complex compliance measures and significant modifications to the Company's products, services and operations, and may lead to operational disruptions, heightened privacy and data security risks,"
+    ],
+    [
+     "+",
+     "and"
+    ],
+    [
+     "=",
+     "increased"
+    ],
+    [
+     "-",
+     "costs and potential liability and fines,"
+    ],
+    [
+     "+",
+     "costs,"
+    ],
+    [
+     "=",
+     "all of which"
+    ],
+    [
+     "-",
+     "can"
+    ],
+    [
+     "+",
+     "could"
+    ],
+    [
+     "=",
+     "have a material adverse"
+    ],
+    [
+     "-",
+     "impact"
+    ],
+    [
+     "+",
+     "effect"
+    ],
+    [
+     "=",
+     "on the Company's business,"
+    ],
+    [
+     "-",
+     "financial condition,"
+    ],
+    [
+     "+",
+     "reputation,"
+    ],
+    [
+     "=",
+     "results of"
+    ],
+    [
+     "-",
+     "operations"
+    ],
+    [
+     "+",
+     "operations, financial condition"
+    ],
+    [
+     "=",
+     "and stock price."
+    ],
+    [
+     "+",
+     "Failure to comply with such changing laws, regulations and other legal obligations can also result in significant penalties, fines, and other legal liability."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Excerpts confirm added details regarding legal liability, fines, and age verification obligations.",
+   "category_ok": true
+  },
+  {
+   "change_id": "md7",
+   "material": true,
+   "category": "BUSINESS_UPDATE",
+   "severity": 3,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "Updates on tariff investigations, Supreme Court ruling, and potential refunds",
+   "takeaway": "The company provided updates on Section 232 investigations, noted a Supreme Court ruling striking down certain tariffs, and applied for refunds.",
+   "evidence_quote": "Separately, on February 20, 2026, the Supreme Court issued a ruling striking down certain tariffs previously imposed under the International Emergency Economic Powers Act of 1977.",
+   "evidence_side": "new",
+   "old_quote": "Various modifications to the U.S. Tariffs have been announced and further changes could be made in the future, which may include additional sector-based tariffs or other measures.",
+   "section": "mdna",
+   "kind": "modified",
+   "flags": [],
+   "old": "Beginning in the second quarter of 2025, new U.S. Tariffs were announced, including additional tariffs on imports from China, India, Japan, South Korea, Taiwan, Vietnam and the EU, among others. In response, several countries have imposed, or threatened to impose, reciprocal tariffs on imports from the U.S. and other retaliatory measures. Various modifications to the U.S. Tariffs have been announced and further changes could be made in the future, which may include additional sector-based tariffs or other measures. For example, the U.S. Department of Commerce has initiated an investigation under Section 232 of the Trade Expansion Act of 1962, as amended, into, among other things, imports of semiconductors, semiconductor manufacturing equipment, and their derivative products, including downstream products that contain semiconductors. Tariffs and other measures that are applied to the Company's products or their components can have a material adverse impact on the Company's business, results of operations and financial condition, including impacting the Company's supply chain, the availability of rare earths and other raw materials and components, pricing and gross margin. The ultimate impact remains uncertain and will depend on several factors, including whether additional or incremental U.S. Tariffs or other measures are announced or imposed, to what extent other countries implement tariffs or other retaliatory measures in response, and the overall magnitude and duration of these measures. Trade and other international disputes can have an adverse impact on the overall macroeconomic environment and result in shifts and reductions in consumer spending and negative consumer sentiment for the Company's products and services, all of which can further adversely affect the Company's business and results of operations.",
+   "new": "Beginning in the second quarter of 2025, new tariffs were announced on imports to the U.S., including additional tariffs on imports from China mainland, India, Japan, South Korea, Taiwan, Vietnam and the EU, among others. In response, several countries have imposed, or threatened to impose, reciprocal tariffs on imports from the U.S. and other retaliatory measures. On January 14, 2026, initial results were published of the previously announced U.S. Department of Commerce investigation under Section 232 of the Trade Expansion Act of 1962, as amended, into imports of semiconductors, semiconductor manufacturing equipment, and their derivative products, including downstream products that contain semiconductors. The announcement of the initial results of the investigation did not impose any additional tariffs affecting the Company's products. Separately, on February 20, 2026, the Supreme Court issued a ruling striking down certain tariffs previously imposed under the International Emergency Economic Powers Act of 1977. The Company has applied for a refund of tariffs paid, following the processes established by U.S. Customs and Border Protection, and has recognized any refunds received as a reduction of products cost of sales. Various modifications to U.S. tariffs have been announced, including the recent imposition of tariffs under Section 301 of the Trade Act of 1974, and further changes could be made in the future, which may include additional measures under the Section 232 semiconductor sector investigation, additional sector-based tariffs, further actions under Section 301, or other measures. Tariffs and other measures that are applied to the Company's products or their components can have a material adverse impact on the Company's business, results of operations and financial condition, including impacting the Company's supply chain, the availability of rare earths and other raw materials and components, pricing and gross margin. The ultimate impact remains uncertain and will depend on several factors, including whether additional or incremental U.S. tariffs or other measures are announced or imposed, to what extent other countries implement tariffs or other retaliatory measures in response, and the overall magnitude and duration of these measures. Trade and other international disputes can have an adverse impact on the overall macroeconomic environment and result in shifts and reductions in consumer spending and negative consumer sentiment for the Company's products and services, all of which can further adversely affect the Company's business, results of operations and financial condition.",
+   "diff_ops": [
+    [
+     "=",
+     "Beginning in the second quarter of 2025, new"
+    ],
+    [
+     "-",
+     "U.S. Tariffs"
+    ],
+    [
+     "+",
+     "tariffs"
+    ],
+    [
+     "=",
+     "were"
+    ],
+    [
+     "-",
+     "announced,"
+    ],
+    [
+     "+",
+     "announced on imports to the U.S.,"
+    ],
+    [
+     "=",
+     "including additional tariffs on imports from"
+    ],
+    [
+     "-",
+     "China,"
+    ],
+    [
+     "+",
+     "China mainland,"
+    ],
+    [
+     "=",
+     "India, Japan, South Korea, Taiwan, Vietnam and the EU, among others. In response, several countries have imposed, or threatened to impose, reciprocal tariffs on imports from the U.S. and other retaliatory measures."
+    ],
+    [
+     "-",
+     "Various modifications to"
+    ],
+    [
+     "+",
+     "On January 14, 2026, initial results were published of"
+    ],
+    [
+     "=",
+     "the"
+    ],
+    [
+     "-",
+     "U.S. Tariffs have been"
+    ],
+    [
+     "+",
+     "previously"
+    ],
+    [
+     "=",
+     "announced"
+    ],
+    [
+     "-",
+     "and further changes could be made in the future, which may include additional sector-based tariffs or other measures. For example, the"
+    ],
+    [
+     "=",
+     "U.S. Department of Commerce"
+    ],
+    [
+     "-",
+     "has initiated an"
+    ],
+    [
+     "=",
+     "investigation under Section 232 of the Trade Expansion Act of 1962, as amended,"
+    ],
+    [
+     "-",
+     "into, among other things,"
+    ],
+    [
+     "+",
+     "into"
+    ],
+    [
+     "=",
+     "imports of semiconductors, semiconductor manufacturing equipment, and their derivative products, including downstream products that contain semiconductors."
+    ],
+    [
+     "+",
+     "The announcement of the initial results of the investigation did not impose any additional tariffs affecting the Company's products. Separately, on February 20, 2026, the Supreme Court issued a ruling striking down certain tariffs previously imposed under the International Emergency Economic Powers Act of 1977. The Company has applied for a refund of tariffs paid, following the processes established by U.S. Customs and Border Protection, and has recognized any refunds received as a reduction of products cost of sales. Various modifications to U.S. tariffs have been announced, including the recent imposition of tariffs under Section 301 of the Trade Act of 1974, and further changes could be made in the future, which may include additional measures under the Section 232 semiconductor sector investigation, additional sector-based tariffs, further actions under Section 301, or other measures."
+    ],
+    [
+     "=",
+     "Tariffs and other measures that are applied to the Company's products or their components can have a material adverse impact on the Company's business, results of operations and financial condition, including impacting the Company's supply chain, the availability of rare earths and other raw materials and components, pricing and gross margin. The ultimate impact remains uncertain and will depend on several factors, including whether additional or incremental U.S."
+    ],
+    [
+     "-",
+     "Tariffs"
+    ],
+    [
+     "+",
+     "tariffs"
+    ],
+    [
+     "=",
+     "or other measures are announced or imposed, to what extent other countries implement tariffs or other retaliatory measures in response, and the overall magnitude and duration of these measures. Trade and other international disputes can have an adverse impact on the overall macroeconomic environment and result in shifts and reductions in consumer spending and negative consumer sentiment for the Company's products and services, all of which can further adversely affect the Company's"
+    ],
+    [
+     "-",
+     "business and"
+    ],
+    [
+     "+",
+     "business,"
+    ],
+    [
+     "=",
+     "results of"
+    ],
+    [
+     "-",
+     "operations."
+    ],
+    [
+     "+",
+     "operations and financial condition."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Excerpts verify updates on Section 232 investigations, Supreme Court tariff ruling, and refunds.",
+   "category_ok": true
+  },
+  {
+   "change_id": "md29",
+   "material": true,
+   "category": "GUIDANCE_CHANGE",
+   "severity": 3,
+   "impact": "CAPITAL_RETURN_DILUTION",
+   "headline": "New share repurchase program and quarterly dividend increase",
+   "takeaway": "The company announced a new $100 billion share repurchase program and raised its quarterly dividend to $0.27 per share.",
+   "evidence_quote": "In April 2026, the Company announced a new share repurchase program of up to $100 billion and raised its quarterly dividend from $0.26 to $0.27 per share beginning in May 2026.",
+   "evidence_side": "new",
+   "old_quote": "In May 2025, the Company announced a new share repurchase program of up to $100 billion and raised its quarterly dividend from $0.25 to $0.26 per share beginning in May 2025.",
+   "section": "mdna",
+   "kind": "modified",
+   "flags": [
+    "signal"
+   ],
+   "old": "In May 2025, the Company announced a new share repurchase program of up to $100 billion and raised its quarterly dividend from $0.25 to $0.26 per share beginning in May 2025. During 2025, the Company repurchased $89.3 billion of its common stock and paid dividends and dividend equivalents of $15.4 billion.",
+   "new": "In April 2026, the Company announced a new share repurchase program of up to $100 billion and raised its quarterly dividend from $0.26 to $0.27 per share beginning in May 2026. During 2026, the Company repurchased $85.8 billion of its common stock and paid dividends and dividend equivalents of $15.7 billion.",
+   "diff_ops": [
+    [
+     "=",
+     "In"
+    ],
+    [
+     "-",
+     "May 2025,"
+    ],
+    [
+     "+",
+     "April 2026,"
+    ],
+    [
+     "=",
+     "the Company announced a new share repurchase program of up to $100 billion and raised its quarterly dividend from"
+    ],
+    [
+     "-",
+     "$0.25"
+    ],
+    [
+     "+",
+     "$0.26"
+    ],
+    [
+     "=",
+     "to"
+    ],
+    [
+     "-",
+     "$0.26"
+    ],
+    [
+     "+",
+     "$0.27"
+    ],
+    [
+     "=",
+     "per share beginning in May"
+    ],
+    [
+     "-",
+     "2025."
+    ],
+    [
+     "+",
+     "2026."
+    ],
+    [
+     "=",
+     "During"
+    ],
+    [
+     "-",
+     "2025,"
+    ],
+    [
+     "+",
+     "2026,"
+    ],
+    [
+     "=",
+     "the Company repurchased"
+    ],
+    [
+     "-",
+     "$89.3"
+    ],
+    [
+     "+",
+     "$85.8"
+    ],
+    [
+     "=",
+     "billion of its common stock and paid dividends and dividend equivalents of"
+    ],
+    [
+     "-",
+     "$15.4"
+    ],
+    [
+     "+",
+     "$15.7"
+    ],
+    [
+     "=",
+     "billion."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Excerpts confirm the new share repurchase program and dividend increase to $0.27.",
+   "category_ok": true
+  },
+  {
+   "change_id": "md25",
+   "material": true,
+   "category": "BUSINESS_UPDATE",
+   "severity": 2,
+   "impact": "MARGINS",
+   "headline": "Higher effective tax rate reported for fiscal 2026",
+   "takeaway": "The company's effective tax rate increased year-over-year due to higher tax rates on foreign earnings and regulatory impacts, shifting from the prior year's lower rate driven by the State Aid Decision benefit.",
+   "evidence_quote": "The Company's effective tax rate for 2026 was higher compared to 2025 primarily due to a higher effective tax rate on foreign earnings,",
+   "evidence_side": "new",
+   "old_quote": "The Company's effective tax rate for 2025 was lower compared to 2024 due to a $10.7 billion year-over-year decrease",
+   "section": "mdna",
+   "kind": "modified",
+   "flags": [],
+   "old": "The Company's effective tax rate for 2025 was lower compared to 2024 due to a $10.7 billion year-over-year decrease in the provision for income taxes related to the State Aid Decision (refer to Note 7, \"Income Taxes\" in the Notes to Consolidated Financial Statements in Part II, Item 8 of this Form 10-K) and the impact of changes in unrecognized tax benefits, partially offset by a change in valuation allowance and a higher effective tax rate on foreign earnings.",
+   "new": "The Company's effective tax rate for 2026 was higher compared to 2025 primarily due to a higher effective tax rate on foreign earnings, the impact of foreign currency loss regulations issued by the U.S. Department of the Treasury in December 2024, and the tax impact from foreign currency revaluations in the first quarter of 2025 related to the State Aid Decision (refer to Note 8, \"Income Taxes\" in the Notes to Consolidated Financial Statements in Part II, Item 8 of this Form 10-K), partially offset by the impact of changes in valuation allowance.",
+   "diff_ops": [
+    [
+     "=",
+     "The Company's effective tax rate for"
+    ],
+    [
+     "-",
+     "2025"
+    ],
+    [
+     "+",
+     "2026"
+    ],
+    [
+     "=",
+     "was"
+    ],
+    [
+     "-",
+     "lower"
+    ],
+    [
+     "+",
+     "higher"
+    ],
+    [
+     "=",
+     "compared to"
+    ],
+    [
+     "-",
+     "2024"
+    ],
+    [
+     "+",
+     "2025 primarily"
+    ],
+    [
+     "=",
+     "due to a"
+    ],
+    [
+     "-",
+     "$10.7 billion year-over-year decrease"
+    ],
+    [
+     "+",
+     "higher effective tax rate on foreign earnings, the impact of foreign currency loss regulations issued by the U.S. Department of the Treasury in December 2024, and the tax impact from foreign currency revaluations"
+    ],
+    [
+     "=",
+     "in the"
+    ],
+    [
+     "-",
+     "provision for income taxes"
+    ],
+    [
+     "+",
+     "first quarter of 2025"
+    ],
+    [
+     "=",
+     "related to the State Aid Decision (refer to Note"
+    ],
+    [
+     "-",
+     "7,"
+    ],
+    [
+     "+",
+     "8,"
+    ],
+    [
+     "=",
+     "\"Income Taxes\" in the Notes to Consolidated Financial Statements in Part II, Item 8 of this Form"
+    ],
+    [
+     "-",
+     "10-K) and"
+    ],
+    [
+     "+",
+     "10-K), partially offset by"
+    ],
+    [
+     "=",
+     "the impact of changes in"
+    ],
+    [
+     "-",
+     "unrecognized tax benefits, partially offset by a change in"
+    ],
+    [
+     "=",
+     "valuation"
+    ],
+    [
+     "-",
+     "allowance and a higher effective tax rate on foreign earnings."
+    ],
+    [
+     "+",
+     "allowance."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Excerpts support the shift to a higher effective tax rate and its primary drivers.",
+   "category_ok": true
+  }
+ ],
+ "complete": true,
+ "tokens": {
+  "input": 34672,
+  "output": 8463,
+  "llm_calls": 11
+ },
+ "generated_at": "2026-12-01 21:59:57 UTC",
+ "trace": [
+  {
+   "agent": "Fetcher",
+   "action": "Resolve ticker to SEC CIK",
+   "status": "ok",
+   "started": 1796162380.931074,
+   "ms": 28,
+   "detail": "Apple Inc. (CIK 0000320193)",
+   "meta": {},
+   "t_offset_ms": 0
+  },
+  {
+   "agent": "Fetcher",
+   "action": "Locate the two latest 10-K filings",
+   "status": "ok",
+   "started": 1796162380.959779,
+   "ms": 5,
+   "detail": "10-K filed 2026-11-03 vs 10-K filed 2025-10-31",
+   "meta": {},
+   "t_offset_ms": 28
+  },
+  {
+   "agent": "Fetcher",
+   "action": "Download filings from EDGAR (rate-limited, cached)",
+   "status": "ok",
+   "started": 1796162380.9649136,
+   "ms": 12,
+   "detail": "1611 KB + 1484 KB",
+   "meta": {},
+   "t_offset_ms": 33
+  },
+  {
+   "agent": "Extractor",
+   "action": "Isolate Item 1A Risk Factors and Item 7 MD&A",
+   "status": "ok",
+   "started": 1796162380.977866,
+   "ms": 3081,
+   "detail": "Risk Factors 101->117 paragraphs, MD&A 51->48 paragraphs",
+   "meta": {},
+   "t_offset_ms": 46
+  },
+  {
+   "agent": "Differ",
+   "action": "Align paragraphs, find edits incl. small high-signal ones",
+   "status": "ok",
+   "started": 1796162384.05939,
+   "ms": 438,
+   "detail": "Risk Factors: +26 / -10 / ~49; MD&A: +6 / -9 / ~25; top 42 sent to Analyst (9 via high-signal triggers)",
+   "meta": {},
+   "t_offset_ms": 3128
+  },
+  {
+   "agent": "Analyst",
+   "action": "Classify 42 changes with Gemini (structured JSON)",
+   "status": "ok",
+   "started": 1796162384.498417,
+   "ms": 10010,
+   "detail": "42 raw findings from 7 batches; models: gemini-3.5-flash-lite x7; 28,345 tokens",
+   "meta": {},
+   "t_offset_ms": 3567
+  },
+  {
+   "agent": "Analyst",
+   "action": "gemini-3.6-flash returned 429, retrying in 1.5s",
+   "status": "warn",
+   "started": 1796162385.366245,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 4435
+  },
+  {
+   "agent": "Analyst",
+   "action": "gemini-3.6-flash unavailable (503), falling back to next model",
+   "status": "warn",
+   "started": 1796162385.6176014,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 4686
+  },
+  {
+   "agent": "Analyst",
+   "action": "gemini-3.6-flash unavailable (503), falling back to next model",
+   "status": "warn",
+   "started": 1796162387.186018,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 6255
+  },
+  {
+   "agent": "Analyst",
+   "action": "gemini-3.6-flash returned 429, retrying in 3.0s",
+   "status": "warn",
+   "started": 1796162387.53494,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 6604
+  },
+  {
+   "agent": "Analyst",
+   "action": "batch ri54..ri47: 6 findings",
+   "status": "ok",
+   "started": 1796162388.1972363,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 7266
+  },
+  {
+   "agent": "Analyst",
+   "action": "batch ri18..ri74: 6 findings",
+   "status": "ok",
+   "started": 1796162389.8645117,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 8933
+  },
+  {
+   "agent": "Analyst",
+   "action": "batch ri60..ri40: 6 findings",
+   "status": "ok",
+   "started": 1796162391.1294591,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 10198
+  },
+  {
+   "agent": "Analyst",
+   "action": "gemini-3.6-flash unavailable (429), falling back to next model",
+   "status": "warn",
+   "started": 1796162391.4244087,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 10493
+  },
+  {
+   "agent": "Analyst",
+   "action": "batch ri85..ri48: 6 findings",
+   "status": "ok",
+   "started": 1796162392.7498753,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 11818
+  },
+  {
+   "agent": "Analyst",
+   "action": "batch md7..md8: 6 findings",
+   "status": "ok",
+   "started": 1796162393.1352441,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 12204
+  },
+  {
+   "agent": "Analyst",
+   "action": "batch ri66..ri80: 6 findings",
+   "status": "ok",
+   "started": 1796162393.7422807,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 12811
+  },
+  {
+   "agent": "Analyst",
+   "action": "batch md13..md40: 6 findings",
+   "status": "ok",
+   "started": 1796162394.5058012,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 13574
+  },
+  {
+   "agent": "Verifier",
+   "action": "Ground every claim in verbatim filing text",
+   "status": "ok",
+   "started": 1796162394.5088885,
+   "ms": 17,
+   "detail": "kept 30 of 42; dropped 12 (immaterial (analyst): 11, quote cites unchanged text: 1)",
+   "meta": {},
+   "t_offset_ms": 13577
+  },
+  {
+   "agent": "Checker",
+   "action": "Second Gemini pass: does the evidence support each takeaway?",
+   "status": "ok",
+   "started": 1796162394.5259485,
+   "ms": 3372,
+   "detail": "supported 30, partly 0, unsupported 0 (dropped)",
+   "meta": {},
+   "t_offset_ms": 13595
+  },
+  {
+   "agent": "Checker",
+   "action": "checked 8 takeaways via gemini-3.5-flash-lite",
+   "status": "ok",
+   "started": 1796162396.5577812,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 15626
+  },
+  {
+   "agent": "Checker",
+   "action": "checked 8 takeaways via gemini-3.5-flash-lite",
+   "status": "ok",
+   "started": 1796162396.685812,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 15754
+  },
+  {
+   "agent": "Checker",
+   "action": "checked 8 takeaways via gemini-3.5-flash-lite",
+   "status": "ok",
+   "started": 1796162396.799187,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 15868
+  },
+  {
+   "agent": "Checker",
+   "action": "checked 6 takeaways via gemini-3.5-flash-lite",
+   "status": "ok",
+   "started": 1796162397.891275,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 16960
+  },
+  {
+   "agent": "Reporter",
+   "action": "Assemble report and cache it",
+   "status": "ok",
+   "started": 1796162397.898342,
+   "ms": 0,
+   "detail": "30 findings",
+   "meta": {},
+   "t_offset_ms": 16967
+  }
+ ],
+ "elapsed_s": 17.0
+}

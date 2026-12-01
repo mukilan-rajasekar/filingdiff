@@ -1,0 +1,2422 @@
+[
+ {
+  "ticker": "NVDA",
+  "seed": 1,
+  "differ": "baseline_v1",
+  "type": "modal",
+  "section": "risk_factors",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 138
+ },
+ {
+  "ticker": "NVDA",
+  "seed": 1,
+  "differ": "baseline_v1",
+  "type": "negation",
+  "section": "mdna",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 138
+ },
+ {
+  "ticker": "NVDA",
+  "seed": 1,
+  "differ": "baseline_v1",
+  "type": "guidance",
+  "section": "mdna",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 138
+ },
+ {
+  "ticker": "NVDA",
+  "seed": 1,
+  "differ": "baseline_v1",
+  "type": "deadline",
+  "section": "mdna",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 138
+ },
+ {
+  "ticker": "NVDA",
+  "seed": 1,
+  "differ": "baseline_v1",
+  "type": "weakness",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 138
+ },
+ {
+  "ticker": "NVDA",
+  "seed": 1,
+  "differ": "baseline_v1",
+  "type": "probe",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 138
+ },
+ {
+  "ticker": "NVDA",
+  "seed": 1,
+  "differ": "current",
+  "type": "modal",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 157
+ },
+ {
+  "ticker": "NVDA",
+  "seed": 1,
+  "differ": "current",
+  "type": "negation",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 157
+ },
+ {
+  "ticker": "NVDA",
+  "seed": 1,
+  "differ": "current",
+  "type": "guidance",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 157
+ },
+ {
+  "ticker": "NVDA",
+  "seed": 1,
+  "differ": "current",
+  "type": "deadline",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 157
+ },
+ {
+  "ticker": "NVDA",
+  "seed": 1,
+  "differ": "current",
+  "type": "weakness",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 157
+ },
+ {
+  "ticker": "NVDA",
+  "seed": 1,
+  "differ": "current",
+  "type": "probe",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 157
+ },
+ {
+  "ticker": "NVDA",
+  "seed": 2,
+  "differ": "baseline_v1",
+  "type": "modal",
+  "section": "mdna",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 137
+ },
+ {
+  "ticker": "NVDA",
+  "seed": 2,
+  "differ": "baseline_v1",
+  "type": "guidance",
+  "section": "mdna",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 137
+ },
+ {
+  "ticker": "NVDA",
+  "seed": 2,
+  "differ": "baseline_v1",
+  "type": "deadline",
+  "section": "risk_factors",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 137
+ },
+ {
+  "ticker": "NVDA",
+  "seed": 2,
+  "differ": "baseline_v1",
+  "type": "weakness",
+  "section": "risk_factors",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 137
+ },
+ {
+  "ticker": "NVDA",
+  "seed": 2,
+  "differ": "baseline_v1",
+  "type": "probe",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 137
+ },
+ {
+  "ticker": "NVDA",
+  "seed": 2,
+  "differ": "current",
+  "type": "modal",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 156
+ },
+ {
+  "ticker": "NVDA",
+  "seed": 2,
+  "differ": "current",
+  "type": "guidance",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 156
+ },
+ {
+  "ticker": "NVDA",
+  "seed": 2,
+  "differ": "current",
+  "type": "deadline",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 156
+ },
+ {
+  "ticker": "NVDA",
+  "seed": 2,
+  "differ": "current",
+  "type": "weakness",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 156
+ },
+ {
+  "ticker": "NVDA",
+  "seed": 2,
+  "differ": "current",
+  "type": "probe",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 156
+ },
+ {
+  "ticker": "NVDA",
+  "seed": 3,
+  "differ": "baseline_v1",
+  "type": "modal",
+  "section": "mdna",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 138
+ },
+ {
+  "ticker": "NVDA",
+  "seed": 3,
+  "differ": "baseline_v1",
+  "type": "negation",
+  "section": "mdna",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 138
+ },
+ {
+  "ticker": "NVDA",
+  "seed": 3,
+  "differ": "baseline_v1",
+  "type": "guidance",
+  "section": "mdna",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 138
+ },
+ {
+  "ticker": "NVDA",
+  "seed": 3,
+  "differ": "baseline_v1",
+  "type": "deadline",
+  "section": "mdna",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 138
+ },
+ {
+  "ticker": "NVDA",
+  "seed": 3,
+  "differ": "baseline_v1",
+  "type": "weakness",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 138
+ },
+ {
+  "ticker": "NVDA",
+  "seed": 3,
+  "differ": "baseline_v1",
+  "type": "probe",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 138
+ },
+ {
+  "ticker": "NVDA",
+  "seed": 3,
+  "differ": "current",
+  "type": "modal",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 157
+ },
+ {
+  "ticker": "NVDA",
+  "seed": 3,
+  "differ": "current",
+  "type": "negation",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 157
+ },
+ {
+  "ticker": "NVDA",
+  "seed": 3,
+  "differ": "current",
+  "type": "guidance",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 157
+ },
+ {
+  "ticker": "NVDA",
+  "seed": 3,
+  "differ": "current",
+  "type": "deadline",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 157
+ },
+ {
+  "ticker": "NVDA",
+  "seed": 3,
+  "differ": "current",
+  "type": "weakness",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 157
+ },
+ {
+  "ticker": "NVDA",
+  "seed": 3,
+  "differ": "current",
+  "type": "probe",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 157
+ },
+ {
+  "ticker": "TSLA",
+  "seed": 1,
+  "differ": "baseline_v1",
+  "type": "modal",
+  "section": "risk_factors",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 108
+ },
+ {
+  "ticker": "TSLA",
+  "seed": 1,
+  "differ": "baseline_v1",
+  "type": "negation",
+  "section": "risk_factors",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 108
+ },
+ {
+  "ticker": "TSLA",
+  "seed": 1,
+  "differ": "baseline_v1",
+  "type": "guidance",
+  "section": "mdna",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 108
+ },
+ {
+  "ticker": "TSLA",
+  "seed": 1,
+  "differ": "baseline_v1",
+  "type": "deadline",
+  "section": "mdna",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 108
+ },
+ {
+  "ticker": "TSLA",
+  "seed": 1,
+  "differ": "baseline_v1",
+  "type": "weakness",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 108
+ },
+ {
+  "ticker": "TSLA",
+  "seed": 1,
+  "differ": "baseline_v1",
+  "type": "probe",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 108
+ },
+ {
+  "ticker": "TSLA",
+  "seed": 1,
+  "differ": "current",
+  "type": "modal",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 136
+ },
+ {
+  "ticker": "TSLA",
+  "seed": 1,
+  "differ": "current",
+  "type": "negation",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 136
+ },
+ {
+  "ticker": "TSLA",
+  "seed": 1,
+  "differ": "current",
+  "type": "guidance",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 136
+ },
+ {
+  "ticker": "TSLA",
+  "seed": 1,
+  "differ": "current",
+  "type": "deadline",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 136
+ },
+ {
+  "ticker": "TSLA",
+  "seed": 1,
+  "differ": "current",
+  "type": "weakness",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 136
+ },
+ {
+  "ticker": "TSLA",
+  "seed": 1,
+  "differ": "current",
+  "type": "probe",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 136
+ },
+ {
+  "ticker": "TSLA",
+  "seed": 2,
+  "differ": "baseline_v1",
+  "type": "modal",
+  "section": "risk_factors",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 108
+ },
+ {
+  "ticker": "TSLA",
+  "seed": 2,
+  "differ": "baseline_v1",
+  "type": "negation",
+  "section": "mdna",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 108
+ },
+ {
+  "ticker": "TSLA",
+  "seed": 2,
+  "differ": "baseline_v1",
+  "type": "guidance",
+  "section": "mdna",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 108
+ },
+ {
+  "ticker": "TSLA",
+  "seed": 2,
+  "differ": "baseline_v1",
+  "type": "deadline",
+  "section": "risk_factors",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 108
+ },
+ {
+  "ticker": "TSLA",
+  "seed": 2,
+  "differ": "baseline_v1",
+  "type": "weakness",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 108
+ },
+ {
+  "ticker": "TSLA",
+  "seed": 2,
+  "differ": "baseline_v1",
+  "type": "probe",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 108
+ },
+ {
+  "ticker": "TSLA",
+  "seed": 2,
+  "differ": "current",
+  "type": "modal",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 136
+ },
+ {
+  "ticker": "TSLA",
+  "seed": 2,
+  "differ": "current",
+  "type": "negation",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 136
+ },
+ {
+  "ticker": "TSLA",
+  "seed": 2,
+  "differ": "current",
+  "type": "guidance",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 136
+ },
+ {
+  "ticker": "TSLA",
+  "seed": 2,
+  "differ": "current",
+  "type": "deadline",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 136
+ },
+ {
+  "ticker": "TSLA",
+  "seed": 2,
+  "differ": "current",
+  "type": "weakness",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 136
+ },
+ {
+  "ticker": "TSLA",
+  "seed": 2,
+  "differ": "current",
+  "type": "probe",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 136
+ },
+ {
+  "ticker": "TSLA",
+  "seed": 3,
+  "differ": "baseline_v1",
+  "type": "modal",
+  "section": "mdna",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 108
+ },
+ {
+  "ticker": "TSLA",
+  "seed": 3,
+  "differ": "baseline_v1",
+  "type": "negation",
+  "section": "mdna",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 108
+ },
+ {
+  "ticker": "TSLA",
+  "seed": 3,
+  "differ": "baseline_v1",
+  "type": "guidance",
+  "section": "mdna",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 108
+ },
+ {
+  "ticker": "TSLA",
+  "seed": 3,
+  "differ": "baseline_v1",
+  "type": "deadline",
+  "section": "mdna",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 108
+ },
+ {
+  "ticker": "TSLA",
+  "seed": 3,
+  "differ": "baseline_v1",
+  "type": "weakness",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 108
+ },
+ {
+  "ticker": "TSLA",
+  "seed": 3,
+  "differ": "baseline_v1",
+  "type": "probe",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 108
+ },
+ {
+  "ticker": "TSLA",
+  "seed": 3,
+  "differ": "current",
+  "type": "modal",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 136
+ },
+ {
+  "ticker": "TSLA",
+  "seed": 3,
+  "differ": "current",
+  "type": "negation",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 136
+ },
+ {
+  "ticker": "TSLA",
+  "seed": 3,
+  "differ": "current",
+  "type": "guidance",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 136
+ },
+ {
+  "ticker": "TSLA",
+  "seed": 3,
+  "differ": "current",
+  "type": "deadline",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 136
+ },
+ {
+  "ticker": "TSLA",
+  "seed": 3,
+  "differ": "current",
+  "type": "weakness",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 136
+ },
+ {
+  "ticker": "TSLA",
+  "seed": 3,
+  "differ": "current",
+  "type": "probe",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 136
+ },
+ {
+  "ticker": "KO",
+  "seed": 1,
+  "differ": "baseline_v1",
+  "type": "modal",
+  "section": "mdna",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 99
+ },
+ {
+  "ticker": "KO",
+  "seed": 1,
+  "differ": "baseline_v1",
+  "type": "negation",
+  "section": "mdna",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 99
+ },
+ {
+  "ticker": "KO",
+  "seed": 1,
+  "differ": "baseline_v1",
+  "type": "guidance",
+  "section": "mdna",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 99
+ },
+ {
+  "ticker": "KO",
+  "seed": 1,
+  "differ": "baseline_v1",
+  "type": "deadline",
+  "section": "mdna",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 99
+ },
+ {
+  "ticker": "KO",
+  "seed": 1,
+  "differ": "baseline_v1",
+  "type": "weakness",
+  "section": "risk_factors",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 99
+ },
+ {
+  "ticker": "KO",
+  "seed": 1,
+  "differ": "baseline_v1",
+  "type": "probe",
+  "section": "mdna",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 99
+ },
+ {
+  "ticker": "KO",
+  "seed": 1,
+  "differ": "current",
+  "type": "modal",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 143
+ },
+ {
+  "ticker": "KO",
+  "seed": 1,
+  "differ": "current",
+  "type": "negation",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 143
+ },
+ {
+  "ticker": "KO",
+  "seed": 1,
+  "differ": "current",
+  "type": "guidance",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 143
+ },
+ {
+  "ticker": "KO",
+  "seed": 1,
+  "differ": "current",
+  "type": "deadline",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 143
+ },
+ {
+  "ticker": "KO",
+  "seed": 1,
+  "differ": "current",
+  "type": "weakness",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 143
+ },
+ {
+  "ticker": "KO",
+  "seed": 1,
+  "differ": "current",
+  "type": "probe",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 143
+ },
+ {
+  "ticker": "KO",
+  "seed": 2,
+  "differ": "baseline_v1",
+  "type": "modal",
+  "section": "risk_factors",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 101
+ },
+ {
+  "ticker": "KO",
+  "seed": 2,
+  "differ": "baseline_v1",
+  "type": "negation",
+  "section": "risk_factors",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 101
+ },
+ {
+  "ticker": "KO",
+  "seed": 2,
+  "differ": "baseline_v1",
+  "type": "guidance",
+  "section": "mdna",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 101
+ },
+ {
+  "ticker": "KO",
+  "seed": 2,
+  "differ": "baseline_v1",
+  "type": "deadline",
+  "section": "mdna",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 101
+ },
+ {
+  "ticker": "KO",
+  "seed": 2,
+  "differ": "baseline_v1",
+  "type": "weakness",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 101
+ },
+ {
+  "ticker": "KO",
+  "seed": 2,
+  "differ": "baseline_v1",
+  "type": "probe",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 101
+ },
+ {
+  "ticker": "KO",
+  "seed": 2,
+  "differ": "current",
+  "type": "modal",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 143
+ },
+ {
+  "ticker": "KO",
+  "seed": 2,
+  "differ": "current",
+  "type": "negation",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 143
+ },
+ {
+  "ticker": "KO",
+  "seed": 2,
+  "differ": "current",
+  "type": "guidance",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 143
+ },
+ {
+  "ticker": "KO",
+  "seed": 2,
+  "differ": "current",
+  "type": "deadline",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 143
+ },
+ {
+  "ticker": "KO",
+  "seed": 2,
+  "differ": "current",
+  "type": "weakness",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 143
+ },
+ {
+  "ticker": "KO",
+  "seed": 2,
+  "differ": "current",
+  "type": "probe",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 143
+ },
+ {
+  "ticker": "KO",
+  "seed": 3,
+  "differ": "baseline_v1",
+  "type": "modal",
+  "section": "risk_factors",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 100
+ },
+ {
+  "ticker": "KO",
+  "seed": 3,
+  "differ": "baseline_v1",
+  "type": "negation",
+  "section": "risk_factors",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 100
+ },
+ {
+  "ticker": "KO",
+  "seed": 3,
+  "differ": "baseline_v1",
+  "type": "guidance",
+  "section": "mdna",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 100
+ },
+ {
+  "ticker": "KO",
+  "seed": 3,
+  "differ": "baseline_v1",
+  "type": "deadline",
+  "section": "risk_factors",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 100
+ },
+ {
+  "ticker": "KO",
+  "seed": 3,
+  "differ": "baseline_v1",
+  "type": "weakness",
+  "section": "mdna",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 100
+ },
+ {
+  "ticker": "KO",
+  "seed": 3,
+  "differ": "baseline_v1",
+  "type": "probe",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 100
+ },
+ {
+  "ticker": "KO",
+  "seed": 3,
+  "differ": "current",
+  "type": "modal",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 143
+ },
+ {
+  "ticker": "KO",
+  "seed": 3,
+  "differ": "current",
+  "type": "negation",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 143
+ },
+ {
+  "ticker": "KO",
+  "seed": 3,
+  "differ": "current",
+  "type": "guidance",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 143
+ },
+ {
+  "ticker": "KO",
+  "seed": 3,
+  "differ": "current",
+  "type": "deadline",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 143
+ },
+ {
+  "ticker": "KO",
+  "seed": 3,
+  "differ": "current",
+  "type": "weakness",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 143
+ },
+ {
+  "ticker": "KO",
+  "seed": 3,
+  "differ": "current",
+  "type": "probe",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 143
+ },
+ {
+  "ticker": "SNAP",
+  "seed": 1,
+  "differ": "baseline_v1",
+  "type": "modal",
+  "section": "mdna",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 123
+ },
+ {
+  "ticker": "SNAP",
+  "seed": 1,
+  "differ": "baseline_v1",
+  "type": "negation",
+  "section": "risk_factors",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 123
+ },
+ {
+  "ticker": "SNAP",
+  "seed": 1,
+  "differ": "baseline_v1",
+  "type": "guidance",
+  "section": "mdna",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 123
+ },
+ {
+  "ticker": "SNAP",
+  "seed": 1,
+  "differ": "baseline_v1",
+  "type": "deadline",
+  "section": "risk_factors",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 123
+ },
+ {
+  "ticker": "SNAP",
+  "seed": 1,
+  "differ": "baseline_v1",
+  "type": "weakness",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 123
+ },
+ {
+  "ticker": "SNAP",
+  "seed": 1,
+  "differ": "baseline_v1",
+  "type": "probe",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 123
+ },
+ {
+  "ticker": "SNAP",
+  "seed": 1,
+  "differ": "current",
+  "type": "modal",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 166
+ },
+ {
+  "ticker": "SNAP",
+  "seed": 1,
+  "differ": "current",
+  "type": "negation",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 166
+ },
+ {
+  "ticker": "SNAP",
+  "seed": 1,
+  "differ": "current",
+  "type": "guidance",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 166
+ },
+ {
+  "ticker": "SNAP",
+  "seed": 1,
+  "differ": "current",
+  "type": "deadline",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 166
+ },
+ {
+  "ticker": "SNAP",
+  "seed": 1,
+  "differ": "current",
+  "type": "weakness",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 166
+ },
+ {
+  "ticker": "SNAP",
+  "seed": 1,
+  "differ": "current",
+  "type": "probe",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 166
+ },
+ {
+  "ticker": "SNAP",
+  "seed": 2,
+  "differ": "baseline_v1",
+  "type": "modal",
+  "section": "risk_factors",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 123
+ },
+ {
+  "ticker": "SNAP",
+  "seed": 2,
+  "differ": "baseline_v1",
+  "type": "negation",
+  "section": "mdna",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 123
+ },
+ {
+  "ticker": "SNAP",
+  "seed": 2,
+  "differ": "baseline_v1",
+  "type": "guidance",
+  "section": "mdna",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 123
+ },
+ {
+  "ticker": "SNAP",
+  "seed": 2,
+  "differ": "baseline_v1",
+  "type": "deadline",
+  "section": "mdna",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 123
+ },
+ {
+  "ticker": "SNAP",
+  "seed": 2,
+  "differ": "baseline_v1",
+  "type": "weakness",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 123
+ },
+ {
+  "ticker": "SNAP",
+  "seed": 2,
+  "differ": "baseline_v1",
+  "type": "probe",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 123
+ },
+ {
+  "ticker": "SNAP",
+  "seed": 2,
+  "differ": "current",
+  "type": "modal",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 166
+ },
+ {
+  "ticker": "SNAP",
+  "seed": 2,
+  "differ": "current",
+  "type": "negation",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 166
+ },
+ {
+  "ticker": "SNAP",
+  "seed": 2,
+  "differ": "current",
+  "type": "guidance",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 166
+ },
+ {
+  "ticker": "SNAP",
+  "seed": 2,
+  "differ": "current",
+  "type": "deadline",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 166
+ },
+ {
+  "ticker": "SNAP",
+  "seed": 2,
+  "differ": "current",
+  "type": "weakness",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 166
+ },
+ {
+  "ticker": "SNAP",
+  "seed": 2,
+  "differ": "current",
+  "type": "probe",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 166
+ },
+ {
+  "ticker": "SNAP",
+  "seed": 3,
+  "differ": "baseline_v1",
+  "type": "modal",
+  "section": "risk_factors",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 123
+ },
+ {
+  "ticker": "SNAP",
+  "seed": 3,
+  "differ": "baseline_v1",
+  "type": "negation",
+  "section": "risk_factors",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 123
+ },
+ {
+  "ticker": "SNAP",
+  "seed": 3,
+  "differ": "baseline_v1",
+  "type": "guidance",
+  "section": "mdna",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 123
+ },
+ {
+  "ticker": "SNAP",
+  "seed": 3,
+  "differ": "baseline_v1",
+  "type": "deadline",
+  "section": "mdna",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 123
+ },
+ {
+  "ticker": "SNAP",
+  "seed": 3,
+  "differ": "baseline_v1",
+  "type": "weakness",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 123
+ },
+ {
+  "ticker": "SNAP",
+  "seed": 3,
+  "differ": "baseline_v1",
+  "type": "probe",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 123
+ },
+ {
+  "ticker": "SNAP",
+  "seed": 3,
+  "differ": "current",
+  "type": "modal",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 166
+ },
+ {
+  "ticker": "SNAP",
+  "seed": 3,
+  "differ": "current",
+  "type": "negation",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 166
+ },
+ {
+  "ticker": "SNAP",
+  "seed": 3,
+  "differ": "current",
+  "type": "guidance",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 166
+ },
+ {
+  "ticker": "SNAP",
+  "seed": 3,
+  "differ": "current",
+  "type": "deadline",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 166
+ },
+ {
+  "ticker": "SNAP",
+  "seed": 3,
+  "differ": "current",
+  "type": "weakness",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 166
+ },
+ {
+  "ticker": "SNAP",
+  "seed": 3,
+  "differ": "current",
+  "type": "probe",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 166
+ },
+ {
+  "ticker": "MSFT",
+  "seed": 1,
+  "differ": "baseline_v1",
+  "type": "modal",
+  "section": "risk_factors",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 137
+ },
+ {
+  "ticker": "MSFT",
+  "seed": 1,
+  "differ": "baseline_v1",
+  "type": "negation",
+  "section": "risk_factors",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 137
+ },
+ {
+  "ticker": "MSFT",
+  "seed": 1,
+  "differ": "baseline_v1",
+  "type": "guidance",
+  "section": "mdna",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 137
+ },
+ {
+  "ticker": "MSFT",
+  "seed": 1,
+  "differ": "baseline_v1",
+  "type": "deadline",
+  "section": "risk_factors",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 137
+ },
+ {
+  "ticker": "MSFT",
+  "seed": 1,
+  "differ": "baseline_v1",
+  "type": "weakness",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 137
+ },
+ {
+  "ticker": "MSFT",
+  "seed": 1,
+  "differ": "baseline_v1",
+  "type": "probe",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 137
+ },
+ {
+  "ticker": "MSFT",
+  "seed": 1,
+  "differ": "current",
+  "type": "modal",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 154
+ },
+ {
+  "ticker": "MSFT",
+  "seed": 1,
+  "differ": "current",
+  "type": "negation",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 154
+ },
+ {
+  "ticker": "MSFT",
+  "seed": 1,
+  "differ": "current",
+  "type": "guidance",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 154
+ },
+ {
+  "ticker": "MSFT",
+  "seed": 1,
+  "differ": "current",
+  "type": "deadline",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 154
+ },
+ {
+  "ticker": "MSFT",
+  "seed": 1,
+  "differ": "current",
+  "type": "weakness",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 154
+ },
+ {
+  "ticker": "MSFT",
+  "seed": 1,
+  "differ": "current",
+  "type": "probe",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 154
+ },
+ {
+  "ticker": "MSFT",
+  "seed": 2,
+  "differ": "baseline_v1",
+  "type": "modal",
+  "section": "mdna",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 137
+ },
+ {
+  "ticker": "MSFT",
+  "seed": 2,
+  "differ": "baseline_v1",
+  "type": "negation",
+  "section": "risk_factors",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 137
+ },
+ {
+  "ticker": "MSFT",
+  "seed": 2,
+  "differ": "baseline_v1",
+  "type": "guidance",
+  "section": "mdna",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 137
+ },
+ {
+  "ticker": "MSFT",
+  "seed": 2,
+  "differ": "baseline_v1",
+  "type": "deadline",
+  "section": "risk_factors",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 137
+ },
+ {
+  "ticker": "MSFT",
+  "seed": 2,
+  "differ": "baseline_v1",
+  "type": "weakness",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 137
+ },
+ {
+  "ticker": "MSFT",
+  "seed": 2,
+  "differ": "baseline_v1",
+  "type": "probe",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 137
+ },
+ {
+  "ticker": "MSFT",
+  "seed": 2,
+  "differ": "current",
+  "type": "modal",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 154
+ },
+ {
+  "ticker": "MSFT",
+  "seed": 2,
+  "differ": "current",
+  "type": "negation",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 154
+ },
+ {
+  "ticker": "MSFT",
+  "seed": 2,
+  "differ": "current",
+  "type": "guidance",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 154
+ },
+ {
+  "ticker": "MSFT",
+  "seed": 2,
+  "differ": "current",
+  "type": "deadline",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 154
+ },
+ {
+  "ticker": "MSFT",
+  "seed": 2,
+  "differ": "current",
+  "type": "weakness",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 154
+ },
+ {
+  "ticker": "MSFT",
+  "seed": 2,
+  "differ": "current",
+  "type": "probe",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 154
+ },
+ {
+  "ticker": "MSFT",
+  "seed": 3,
+  "differ": "baseline_v1",
+  "type": "modal",
+  "section": "mdna",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 136
+ },
+ {
+  "ticker": "MSFT",
+  "seed": 3,
+  "differ": "baseline_v1",
+  "type": "negation",
+  "section": "risk_factors",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 136
+ },
+ {
+  "ticker": "MSFT",
+  "seed": 3,
+  "differ": "baseline_v1",
+  "type": "guidance",
+  "section": "mdna",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 136
+ },
+ {
+  "ticker": "MSFT",
+  "seed": 3,
+  "differ": "baseline_v1",
+  "type": "deadline",
+  "section": "mdna",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 136
+ },
+ {
+  "ticker": "MSFT",
+  "seed": 3,
+  "differ": "baseline_v1",
+  "type": "weakness",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 136
+ },
+ {
+  "ticker": "MSFT",
+  "seed": 3,
+  "differ": "baseline_v1",
+  "type": "probe",
+  "section": "risk_factors",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 136
+ },
+ {
+  "ticker": "MSFT",
+  "seed": 3,
+  "differ": "current",
+  "type": "modal",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 154
+ },
+ {
+  "ticker": "MSFT",
+  "seed": 3,
+  "differ": "current",
+  "type": "negation",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 154
+ },
+ {
+  "ticker": "MSFT",
+  "seed": 3,
+  "differ": "current",
+  "type": "guidance",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 154
+ },
+ {
+  "ticker": "MSFT",
+  "seed": 3,
+  "differ": "current",
+  "type": "deadline",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 154
+ },
+ {
+  "ticker": "MSFT",
+  "seed": 3,
+  "differ": "current",
+  "type": "weakness",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 154
+ },
+ {
+  "ticker": "MSFT",
+  "seed": 3,
+  "differ": "current",
+  "type": "probe",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 154
+ },
+ {
+  "ticker": "AAPL",
+  "seed": 1,
+  "differ": "baseline_v1",
+  "type": "guidance",
+  "section": "mdna",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 111
+ },
+ {
+  "ticker": "AAPL",
+  "seed": 1,
+  "differ": "baseline_v1",
+  "type": "deadline",
+  "section": "risk_factors",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 111
+ },
+ {
+  "ticker": "AAPL",
+  "seed": 1,
+  "differ": "baseline_v1",
+  "type": "weakness",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 111
+ },
+ {
+  "ticker": "AAPL",
+  "seed": 1,
+  "differ": "baseline_v1",
+  "type": "probe",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 111
+ },
+ {
+  "ticker": "AAPL",
+  "seed": 1,
+  "differ": "current",
+  "type": "guidance",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 129
+ },
+ {
+  "ticker": "AAPL",
+  "seed": 1,
+  "differ": "current",
+  "type": "deadline",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 129
+ },
+ {
+  "ticker": "AAPL",
+  "seed": 1,
+  "differ": "current",
+  "type": "weakness",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 129
+ },
+ {
+  "ticker": "AAPL",
+  "seed": 1,
+  "differ": "current",
+  "type": "probe",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 129
+ },
+ {
+  "ticker": "AAPL",
+  "seed": 2,
+  "differ": "baseline_v1",
+  "type": "negation",
+  "section": "risk_factors",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 111
+ },
+ {
+  "ticker": "AAPL",
+  "seed": 2,
+  "differ": "baseline_v1",
+  "type": "guidance",
+  "section": "mdna",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 111
+ },
+ {
+  "ticker": "AAPL",
+  "seed": 2,
+  "differ": "baseline_v1",
+  "type": "deadline",
+  "section": "risk_factors",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 111
+ },
+ {
+  "ticker": "AAPL",
+  "seed": 2,
+  "differ": "baseline_v1",
+  "type": "weakness",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 111
+ },
+ {
+  "ticker": "AAPL",
+  "seed": 2,
+  "differ": "baseline_v1",
+  "type": "probe",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 111
+ },
+ {
+  "ticker": "AAPL",
+  "seed": 2,
+  "differ": "current",
+  "type": "negation",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 130
+ },
+ {
+  "ticker": "AAPL",
+  "seed": 2,
+  "differ": "current",
+  "type": "guidance",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 130
+ },
+ {
+  "ticker": "AAPL",
+  "seed": 2,
+  "differ": "current",
+  "type": "deadline",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 130
+ },
+ {
+  "ticker": "AAPL",
+  "seed": 2,
+  "differ": "current",
+  "type": "weakness",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 130
+ },
+ {
+  "ticker": "AAPL",
+  "seed": 2,
+  "differ": "current",
+  "type": "probe",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 130
+ },
+ {
+  "ticker": "AAPL",
+  "seed": 3,
+  "differ": "baseline_v1",
+  "type": "modal",
+  "section": "risk_factors",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 111
+ },
+ {
+  "ticker": "AAPL",
+  "seed": 3,
+  "differ": "baseline_v1",
+  "type": "guidance",
+  "section": "mdna",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 111
+ },
+ {
+  "ticker": "AAPL",
+  "seed": 3,
+  "differ": "baseline_v1",
+  "type": "deadline",
+  "section": "mdna",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 111
+ },
+ {
+  "ticker": "AAPL",
+  "seed": 3,
+  "differ": "baseline_v1",
+  "type": "weakness",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 111
+ },
+ {
+  "ticker": "AAPL",
+  "seed": 3,
+  "differ": "baseline_v1",
+  "type": "probe",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 111
+ },
+ {
+  "ticker": "AAPL",
+  "seed": 3,
+  "differ": "current",
+  "type": "modal",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 130
+ },
+ {
+  "ticker": "AAPL",
+  "seed": 3,
+  "differ": "current",
+  "type": "guidance",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 130
+ },
+ {
+  "ticker": "AAPL",
+  "seed": 3,
+  "differ": "current",
+  "type": "deadline",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 130
+ },
+ {
+  "ticker": "AAPL",
+  "seed": 3,
+  "differ": "current",
+  "type": "weakness",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 130
+ },
+ {
+  "ticker": "AAPL",
+  "seed": 3,
+  "differ": "current",
+  "type": "probe",
+  "section": "mdna",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 130
+ },
+ {
+  "ticker": "JPM",
+  "seed": 1,
+  "differ": "baseline_v1",
+  "type": "modal",
+  "section": "risk_factors",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 579
+ },
+ {
+  "ticker": "JPM",
+  "seed": 1,
+  "differ": "baseline_v1",
+  "type": "weakness",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 579
+ },
+ {
+  "ticker": "JPM",
+  "seed": 1,
+  "differ": "baseline_v1",
+  "type": "probe",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 579
+ },
+ {
+  "ticker": "JPM",
+  "seed": 1,
+  "differ": "current",
+  "type": "modal",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 593
+ },
+ {
+  "ticker": "JPM",
+  "seed": 1,
+  "differ": "current",
+  "type": "weakness",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 593
+ },
+ {
+  "ticker": "JPM",
+  "seed": 1,
+  "differ": "current",
+  "type": "probe",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 593
+ },
+ {
+  "ticker": "JPM",
+  "seed": 2,
+  "differ": "baseline_v1",
+  "type": "modal",
+  "section": "risk_factors",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 577
+ },
+ {
+  "ticker": "JPM",
+  "seed": 2,
+  "differ": "current",
+  "type": "modal",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 591
+ },
+ {
+  "ticker": "JPM",
+  "seed": 3,
+  "differ": "baseline_v1",
+  "type": "modal",
+  "section": "risk_factors",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 578
+ },
+ {
+  "ticker": "JPM",
+  "seed": 3,
+  "differ": "baseline_v1",
+  "type": "negation",
+  "section": "risk_factors",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 578
+ },
+ {
+  "ticker": "JPM",
+  "seed": 3,
+  "differ": "baseline_v1",
+  "type": "deadline",
+  "section": "risk_factors",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 578
+ },
+ {
+  "ticker": "JPM",
+  "seed": 3,
+  "differ": "baseline_v1",
+  "type": "probe",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 578
+ },
+ {
+  "ticker": "JPM",
+  "seed": 3,
+  "differ": "current",
+  "type": "modal",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 594
+ },
+ {
+  "ticker": "JPM",
+  "seed": 3,
+  "differ": "current",
+  "type": "negation",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 594
+ },
+ {
+  "ticker": "JPM",
+  "seed": 3,
+  "differ": "current",
+  "type": "deadline",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 594
+ },
+ {
+  "ticker": "JPM",
+  "seed": 3,
+  "differ": "current",
+  "type": "probe",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 594
+ },
+ {
+  "ticker": "PFE",
+  "seed": 1,
+  "differ": "baseline_v1",
+  "type": "modal",
+  "section": "risk_factors",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 39
+ },
+ {
+  "ticker": "PFE",
+  "seed": 1,
+  "differ": "baseline_v1",
+  "type": "deadline",
+  "section": "risk_factors",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 39
+ },
+ {
+  "ticker": "PFE",
+  "seed": 1,
+  "differ": "baseline_v1",
+  "type": "probe",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 39
+ },
+ {
+  "ticker": "PFE",
+  "seed": 1,
+  "differ": "current",
+  "type": "modal",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 54
+ },
+ {
+  "ticker": "PFE",
+  "seed": 1,
+  "differ": "current",
+  "type": "deadline",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 54
+ },
+ {
+  "ticker": "PFE",
+  "seed": 1,
+  "differ": "current",
+  "type": "probe",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 54
+ },
+ {
+  "ticker": "PFE",
+  "seed": 2,
+  "differ": "baseline_v1",
+  "type": "negation",
+  "section": "risk_factors",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 40
+ },
+ {
+  "ticker": "PFE",
+  "seed": 2,
+  "differ": "baseline_v1",
+  "type": "deadline",
+  "section": "risk_factors",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 40
+ },
+ {
+  "ticker": "PFE",
+  "seed": 2,
+  "differ": "baseline_v1",
+  "type": "weakness",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 40
+ },
+ {
+  "ticker": "PFE",
+  "seed": 2,
+  "differ": "baseline_v1",
+  "type": "probe",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 40
+ },
+ {
+  "ticker": "PFE",
+  "seed": 2,
+  "differ": "current",
+  "type": "negation",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 55
+ },
+ {
+  "ticker": "PFE",
+  "seed": 2,
+  "differ": "current",
+  "type": "deadline",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 55
+ },
+ {
+  "ticker": "PFE",
+  "seed": 2,
+  "differ": "current",
+  "type": "weakness",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 55
+ },
+ {
+  "ticker": "PFE",
+  "seed": 2,
+  "differ": "current",
+  "type": "probe",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 55
+ },
+ {
+  "ticker": "PFE",
+  "seed": 3,
+  "differ": "baseline_v1",
+  "type": "negation",
+  "section": "risk_factors",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 39
+ },
+ {
+  "ticker": "PFE",
+  "seed": 3,
+  "differ": "baseline_v1",
+  "type": "deadline",
+  "section": "risk_factors",
+  "detected": false,
+  "within_budget": false,
+  "real_edits_competing": 39
+ },
+ {
+  "ticker": "PFE",
+  "seed": 3,
+  "differ": "baseline_v1",
+  "type": "probe",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": false,
+  "real_edits_competing": 39
+ },
+ {
+  "ticker": "PFE",
+  "seed": 3,
+  "differ": "current",
+  "type": "negation",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 54
+ },
+ {
+  "ticker": "PFE",
+  "seed": 3,
+  "differ": "current",
+  "type": "deadline",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 54
+ },
+ {
+  "ticker": "PFE",
+  "seed": 3,
+  "differ": "current",
+  "type": "probe",
+  "section": "risk_factors",
+  "detected": true,
+  "within_budget": true,
+  "real_edits_competing": 54
+ }
+]

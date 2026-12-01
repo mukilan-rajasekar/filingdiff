@@ -13,7 +13,7 @@ GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "")
 GEMINI_MODELS = [m.strip() for m in os.environ.get(
     "GEMINI_MODELS", "gemini-3.5-flash-lite,gemini-3.1-flash-lite,gemini-3.6-flash"
 ).split(",") if m.strip()]
-GEMINI_TIMEOUT_MS = int(os.environ.get("GEMINI_TIMEOUT_MS", "60000"))
+GEMINI_TIMEOUT_MS = int(os.environ.get("GEMINI_TIMEOUT_MS", "30000"))
 LLM_CONCURRENCY = int(os.environ.get("LLM_CONCURRENCY", "3"))
 LLM_BATCH_SIZE = int(os.environ.get("LLM_BATCH_SIZE", "6"))
 
@@ -39,3 +39,5 @@ if REPORT_DIR != BUNDLED_REPORTS and BUNDLED_REPORTS.exists():
 MAX_CANDIDATES_RISK = int(os.environ.get("MAX_CANDIDATES_RISK", "30"))
 MAX_CANDIDATES_MDA = int(os.environ.get("MAX_CANDIDATES_MDA", "12"))
 DEMO_TICKERS = ["NVDA", "TSLA", "KO", "SNAP"]
+# Whole-run budget: batches not started before this are reported as unreviewed, not silently lost.
+RUN_DEADLINE_S = float(os.environ.get("RUN_DEADLINE_S", "240"))

@@ -1,5 +1,6 @@
 {
  "ticker": "KO",
+ "version": 2,
  "company": "COCA COLA CO",
  "cik": "0000021344",
  "filings": {
@@ -20,209 +21,1126 @@
    "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000011/ko-20241231.htm"
   }
  },
+ "sections_unavailable": [],
  "diff_stats": {
   "risk_factors": {
    "old_paragraphs": 104,
    "new_paragraphs": 105,
-   "unchanged": 96,
-   "modified": 7,
+   "unchanged": 84,
+   "modified": 19,
    "added": 2,
    "removed": 1,
-   "candidates_sent": 10
+   "flagged_small_edits": 0,
+   "section_found": true,
+   "candidates_sent": 22
   },
   "mdna": {
    "old_paragraphs": 211,
    "new_paragraphs": 205,
-   "unchanged": 137,
-   "modified": 53,
-   "added": 15,
-   "removed": 21,
-   "candidates_sent": 12
+   "unchanged": 113,
+   "modified": 75,
+   "added": 17,
+   "removed": 23,
+   "flagged_small_edits": 10,
+   "section_found": true,
+   "candidates_sent": 20
   }
  },
  "candidates": [
   {
-   "id": "ri9",
+   "id": "ri11",
    "section": "risk_factors",
    "kind": "modified",
-   "score": 211.2,
-   "preview": "\"reasonable,\" \"appropriate\" or \"adequate\" technical and organizational security measures, and the interpretation and application of those laws and regulations a"
-  },
-  {
-   "id": "ri5",
-   "section": "risk_factors",
-   "kind": "modified",
-   "score": 203.0,
+   "score": 192.0,
+   "flags": [],
    "preview": "Our success depends in large part on our ability to maintain consumer confidence in the safety and quality of all of our products. We have rigorous product safe"
   },
   {
-   "id": "ri8",
+   "id": "ri16",
    "section": "risk_factors",
    "kind": "added",
-   "score": 171.6,
+   "score": 136.0,
+   "flags": [],
    "preview": "Like most major corporations, the Company's information systems are a target of attacks. In addition, third-party providers of data hosting or cloud services, a"
   },
   {
-   "id": "ri7",
+   "id": "ri17",
    "section": "risk_factors",
    "kind": "modified",
-   "score": 146.9,
+   "score": 136.0,
+   "flags": [],
+   "preview": "\"reasonable,\" \"appropriate\" or \"adequate\" technical and organizational security measures, and the interpretation and application of those laws and regulations a"
+  },
+  {
+   "id": "ri13",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 122.4,
+   "flags": [],
+   "preview": "We generate a significant portion of our net operating revenues by selling concentrates and syrups to independent bottling partners. For the year ended December"
+  },
+  {
+   "id": "ri14",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 108.0,
+   "flags": [],
    "preview": "In December 2021, the OECD issued Pillar Two model rules, which would establish a global per-country minimum tax of 15%, and the European Union has approved a d"
   },
   {
-   "id": "ri3",
+   "id": "ri9",
    "section": "risk_factors",
    "kind": "modified",
-   "score": 102.4,
+   "score": 105.4,
+   "flags": [],
    "preview": "There is ongoing concern among consumers, public health professionals and government agencies about the health problems associated with obesity and other chroni"
-  },
-  {
-   "id": "ri2",
-   "section": "risk_factors",
-   "kind": "modified",
-   "score": 100.8,
-   "preview": "The success of our business depends on our Company's and the Coca-Cola system's ability to attract, retain and inspire a global workforce of outstanding talent "
   },
   {
    "id": "ri6",
    "section": "risk_factors",
    "kind": "modified",
-   "score": 93.6,
-   "preview": "We generate a significant portion of our net operating revenues by selling concentrates and syrups to independent bottling partners. For the year ended December"
+   "score": 63.0,
+   "flags": [],
+   "preview": "The success of our business depends on our Company's and the Coca-Cola system's ability to attract, retain and inspire a global workforce of outstanding talent "
+  },
+  {
+   "id": "ri10",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 54.0,
+   "flags": [],
+   "preview": "Consumer product preferences have evolved and continue to evolve as a result of, among other things, health, wellness and nutrition considerations, including co"
+  },
+  {
+   "id": "ri2",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 49.2,
+   "flags": [],
+   "preview": "Other financial uncertainties in our major markets and unstable geopolitical conditions or events in certain markets, including international conflicts, civil u"
+  },
+  {
+   "id": "ri22",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 31.2,
+   "flags": [],
+   "preview": "If we are unable to attract or retain specialized talent or top talent with diverse perspectives, experiences and backgrounds that reflect the broad range of co"
+  },
+  {
+   "id": "ri19",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 18.0,
+   "flags": [],
+   "preview": "Increasing focus on sustainability matters has resulted in, and is expected to continue to result in, evolving legal and regulatory requirements, including mand"
+  },
+  {
+   "id": "ri8",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 17.6,
+   "flags": [],
+   "preview": "The raw materials and other supplies, including ingredients, agricultural commodities, energy, fuel, packaging materials, transportation, labor and other supply"
+  },
+  {
+   "id": "ri5",
+   "section": "risk_factors",
+   "kind": "added",
+   "score": 17.0,
+   "flags": [],
+   "preview": "If we are unable to attract, retain and inspire outstanding talent, our business could be negatively affected."
+  },
+  {
+   "id": "ri20",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 15.0,
+   "flags": [],
+   "preview": "Water is a main ingredient in substantially all of our products, is vital to the production of the agricultural ingredients on which our business relies and is "
+  },
+  {
+   "id": "ri18",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 10.8,
+   "flags": [],
+   "preview": "In the ordinary course of our business, we receive, process, transmit and store information relating to identifiable individuals (\"personal data\"), including em"
   },
   {
    "id": "ri4",
    "section": "risk_factors",
    "kind": "modified",
-   "score": 52.0,
-   "preview": "Consumer product preferences have evolved and continue to evolve as a result of, among other things, health, wellness and nutrition considerations, including co"
+   "score": 9.0,
+   "flags": [],
+   "preview": "Our industry is being affected by the trend toward consolidation in, and the blurring of the lines between, retail channels, particularly in Europe and the Unit"
   },
   {
-   "id": "ri10",
+   "id": "ri7",
    "section": "risk_factors",
-   "kind": "removed",
-   "score": 31.2,
-   "preview": "If we are unable to attract or retain specialized talent or top talent with diverse perspectives, experiences and backgrounds that reflect the broad range of co"
+   "kind": "modified",
+   "score": 9.0,
+   "flags": [],
+   "preview": "At times, we have experienced, and could continue to experience, disruptions in our manufacturing operations and supply chain. In connection with our manufactur"
+  },
+  {
+   "id": "ri12",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 6.0,
+   "flags": [],
+   "preview": "Due to the highly competitive nature of the commercial beverage industry, the Company continually introduces new products and evolves existing products to stimu"
+  },
+  {
+   "id": "ri3",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 5.0,
+   "flags": [],
+   "preview": "Achieving our business growth objectives depends in part on our ability to evolve and improve our existing beverage products through innovation and to successfu"
   },
   {
    "id": "ri1",
    "section": "risk_factors",
+   "kind": "modified",
+   "score": 4.0,
+   "flags": [],
+   "preview": "Our business, operating results, financial condition and liquidity may be adversely affected by changes in global economic conditions, including global inflatio"
+  },
+  {
+   "id": "ri15",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 4.0,
+   "flags": [],
+   "preview": "Our Company is subject to various laws and regulations in the countries and territories throughout the world in which we do business, including laws and regulat"
+  },
+  {
+   "id": "ri21",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 4.0,
+   "flags": [],
+   "preview": "There is ongoing concern that a gradual increase in global average temperatures due to increased concentration of carbon dioxide and other greenhouse gases in t"
+  },
+  {
+   "id": "md44",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 432.0,
+   "flags": [
+    "numeric_guidance",
+    "date_shift"
+   ],
+   "preview": "In 2025, the Company recorded other operating charges of $1,261 million. These charges consisted of $960 million related to the impairment of our BodyArmor trad"
+  },
+  {
+   "id": "md68",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 284.0,
+   "flags": [
+    "date_shift"
+   ],
+   "preview": "We are currently in litigation with the IRS for tax years 2007 through 2009. On November 18, 2020, the Tax Court issued the Opinion in which it predominantly si"
+  },
+  {
+   "id": "md29",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 256.0,
+   "flags": [
+    "numeric_guidance"
+   ],
+   "preview": "In Asia Pacific, unit case volume was even, which included 3% growth in water, sports, coffee and tea, 1% growth in Trademark Coca-Cola and growth in energy dri"
+  },
+  {
+   "id": "md76",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 241.0,
+   "flags": [
+    "numeric_guidance",
+    "date_shift"
+   ],
+   "preview": "Purchases of property, plant and equipment during the years ended December 31, 2025 and 2024 were $2,112 million and $2,064 million, respectively."
+  },
+  {
+   "id": "md84",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 241.0,
+   "flags": [
+    "numeric_guidance",
+    "date_shift"
+   ],
+   "preview": "During 2025, the total cash outflow for treasury stock purchases was $746 million. The Company repurchased 9.4 million shares of common stock under the 2019 Pla"
+  },
+  {
+   "id": "md21",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 228.0,
+   "flags": [
+    "date_shift"
+   ],
+   "preview": "In January, February and December 2024, as well as May 2025, the Company refranchised our bottling operations in certain territories in India, and in February 2"
+  },
+  {
+   "id": "md26",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 211.8,
+   "flags": [
+    "numeric_guidance"
+   ],
+   "preview": "Unit case volume in EMEA increased 3%, which included 2% growth in Trademark Coca-Cola, 3% growth in sparkling flavors, 2% growth in water, sports, coffee and t"
+  },
+  {
+   "id": "md46",
+   "section": "mdna",
    "kind": "added",
-   "score": 17.0,
-   "preview": "If we are unable to attract, retain and inspire outstanding talent, our business could be negatively affected."
+   "score": 192.0,
+   "flags": [],
+   "preview": "Refer to Note 2 of Notes to Consolidated Financial Statements for additional information on our divestiture activities. Refer to Note 12 of Notes to Consolidate"
+  },
+  {
+   "id": "md58",
+   "section": "mdna",
+   "kind": "added",
+   "score": 192.0,
+   "flags": [],
+   "preview": "In 2025, other income (loss) - net was income of $1,073 million. The Company recognized a gain of $1,952 million related to the sale of our ownership interest i"
+  },
+  {
+   "id": "md87",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 184.8,
+   "flags": [
+    "date_shift"
+   ],
+   "preview": "During the years ended December 31, 2025 and 2024, the total cash outflow for other financing activities was $279 million and $31 million, respectively. The act"
+  },
+  {
+   "id": "md109",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 176.0,
+   "flags": [],
+   "preview": "In 2023, other income (loss) - net was income of $570 million. The Company recorded a net gain of $439 million related to the refranchising of our bottling oper"
+  },
+  {
+   "id": "md28",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 175.3,
+   "flags": [
+    "numeric_guidance"
+   ],
+   "preview": "Unit case volume in North America decreased 1%, which included a 1% decline in Trademark Coca-Cola, a 2% decline in juice, value-added dairy and plant-based bev"
+  },
+  {
+   "id": "md80",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 172.7,
+   "flags": [
+    "date_shift"
+   ],
+   "preview": "During 2025, the Company had issuances of debt of $4,980 million, which consisted of $865 million of net payments of commercial paper and short-term debt with m"
+  },
+  {
+   "id": "md75",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 163.0,
+   "flags": [
+    "date_shift"
+   ],
+   "preview": "In 2025 and 2024, proceeds from disposals of businesses, equity method investments and nonmarketable securities totaled $3,567 million and $3,485 million, respe"
+  },
+  {
+   "id": "md51",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 161.0,
+   "flags": [
+    "date_shift"
+   ],
+   "preview": "Operating income for North America for the years ended December 31, 2025 and 2024 was $5,070 million and $4,556 million, respectively. The increase in operating"
   },
   {
    "id": "md54",
    "section": "mdna",
    "kind": "modified",
-   "score": 339.5,
-   "preview": "We are currently in litigation with the IRS for tax years 2007 through 2009. On November 18, 2020, the Tax Court issued the Opinion in which it predominantly si"
+   "score": 159.2,
+   "flags": [
+    "date_shift"
+   ],
+   "preview": "Corporate's operating loss for the years ended December 31, 2025 and 2024 was $1,816 million and $5,263 million, respectively. Operating loss in 2025 decreased "
   },
   {
-   "id": "md45",
-   "section": "mdna",
-   "kind": "added",
-   "score": 320.0,
-   "preview": "In 2025, other income (loss) - net was income of $1,073 million. The Company recognized a gain of $1,952 million related to the sale of our ownership interest i"
-  },
-  {
-   "id": "md71",
-   "section": "mdna",
-   "kind": "removed",
-   "score": 290.0,
-   "preview": "In November 2021, the Company acquired the remaining 85% ownership interest in, and now owns 100% of BA Sports Nutrition, LLC (\"BodyArmor\"), which offers a line"
-  },
-  {
-   "id": "md88",
-   "section": "mdna",
-   "kind": "removed",
-   "score": 272.6,
-   "preview": "Net cash provided by operating activities for the years ended December 31, 2024 and 2023 was $6,805 million and $11,599 million, respectively, a decrease of $4,"
-  },
-  {
-   "id": "md83",
-   "section": "mdna",
-   "kind": "removed",
-   "score": 248.3,
-   "preview": "In 2023, other income (loss) - net was income of $570 million. The Company recorded a net gain of $439 million related to the refranchising of our bottling oper"
-  },
-  {
-   "id": "md33",
+   "id": "md15",
    "section": "mdna",
    "kind": "modified",
-   "score": 201.6,
-   "preview": "In 2025, the Company recorded other operating charges of $1,261 million. These charges consisted of $960 million related to the impairment of our BodyArmor trad"
+   "score": 155.0,
+   "flags": [
+    "numeric_guidance"
+   ],
+   "preview": "In 2025, the Company's total net periodic pension cost was $121 million. In 2026, we expect our net periodic pension cost to be approximately $87 million. The d"
   },
   {
-   "id": "md9",
+   "id": "md62",
    "section": "mdna",
-   "kind": "added",
-   "score": 189.8,
-   "preview": "In November 2021, the Company acquired the remaining 85% ownership interest in, and now owns 100% of BA Sports Nutrition, LLC (\"BodyArmor\"), which offers a line"
-  },
-  {
-   "id": "md35",
-   "section": "mdna",
-   "kind": "added",
-   "score": 155.2,
-   "preview": "Refer to Note 2 of Notes to Consolidated Financial Statements for additional information on our divestiture activities. Refer to Note 12 of Notes to Consolidate"
+   "kind": "modified",
+   "score": 152.4,
+   "flags": [
+    "date_shift"
+   ],
+   "preview": "Our effective tax rate reflects the tax impact of having significant operations outside the United States, which are generally taxed at rates different than the"
   },
   {
    "id": "md52",
    "section": "mdna",
    "kind": "modified",
-   "score": 143.0,
-   "preview": "In December 2021, the OECD issued Pillar Two model rules, which would establish a global per-country minimum tax of 15%, and the European Union has approved a d"
+   "score": 151.0,
+   "flags": [
+    "date_shift"
+   ],
+   "preview": "Asia Pacific's operating income for the years ended December 31, 2025 and 2024 was $2,042 million and $2,156 million, respectively. The decrease in operating in"
+  },
+  {
+   "id": "md53",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 141.0,
+   "flags": [
+    "date_shift"
+   ],
+   "preview": "Bottling Investments' operating income for the years ended December 31, 2025 and 2024 was $426 million and $496 million, respectively. The decrease in operating"
+  }
+ ],
+ "not_sent": [
+  {
+   "id": "md1",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 139.0,
+   "flags": [
+    "date_shift"
+   ],
+   "preview": "\u2022Operations Review - an analysis of our consolidated results of operations for 2025 and 2024 and year-to-year comparisons between 2025 and 2024. An analysis of our consolidated results of operations f"
   },
   {
    "id": "md10",
    "section": "mdna",
    "kind": "added",
-   "score": 132.2,
-   "preview": "$960 million. The decrease in fair value was primarily driven by the revised projections of future operating results, including a slowing of the projected long-"
+   "score": 136.0,
+   "flags": [],
+   "preview": "We, our contract manufacturers and bottling partners are expected to manufacture and distribute our products according to strict policies, requirements and specifications set forth in an integrated qu"
   },
   {
-   "id": "md7",
+   "id": "md13",
    "section": "mdna",
    "kind": "added",
-   "score": 124.8,
-   "preview": "We, our contract manufacturers and bottling partners are expected to manufacture and distribute our products according to strict policies, requirements and spec"
+   "score": 136.0,
+   "flags": [],
+   "preview": "In November 2021, the Company acquired the remaining 85% ownership interest in, and now owns 100% of BA Sports Nutrition, LLC (\"BodyArmor\"), which offers a line of sports performance and hydration bev"
+  },
+  {
+   "id": "md47",
+   "section": "mdna",
+   "kind": "added",
+   "score": 136.0,
+   "flags": [],
+   "preview": "Operating income was $13,762 million in 2025, compared to $9,992 million in 2024, an increase of $3,770 million, or 38%. The increases in operating income and operating margin were primarily driven by"
+  },
+  {
+   "id": "md56",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 134.0,
+   "flags": [
+    "date_shift"
+   ],
+   "preview": "Interest expense was $1,654 million in 2025, compared to $1,656 million in 2024, a decrease of $2 million. This decrease was primarily due to the impact of lower average short-term debt balances compa"
+  },
+  {
+   "id": "md81",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 132.0,
+   "flags": [
+    "date_shift"
+   ],
+   "preview": "During 2025, the Company made payments of debt of $4,967 million, which consisted of $4,132 million of payments related to commercial paper and short-term debt with maturities greater than 90 days, an"
+  },
+  {
+   "id": "md95",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 131.2,
+   "flags": [],
+   "preview": "In November 2021, the Company acquired the remaining 85% ownership interest in, and now owns 100% of BA Sports Nutrition, LLC (\"BodyArmor\"), which offers a line of sports performance and hydration bev"
+  },
+  {
+   "id": "md114",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 131.2,
+   "flags": [],
+   "preview": "Net cash provided by operating activities for the years ended December 31, 2024 and 2023 was $6,805 million and $11,599 million, respectively, a decrease of $4,794 million, or 41%. This decrease was p"
   },
   {
    "id": "md55",
    "section": "mdna",
-   "kind": "added",
+   "kind": "modified",
+   "score": 128.0,
+   "flags": [
+    "date_shift"
+   ],
+   "preview": "Interest income was $786 million in 2025, compared to $988 million in 2024, a decrease of $202 million, or 20%. This decrease was primarily driven by lower average investment balances on our Corporate"
+  },
+  {
+   "id": "md73",
+   "section": "mdna",
+   "kind": "modified",
    "score": 124.0,
-   "preview": "Net cash provided by operating activities for the years ended December 31, 2025 and 2024 was $7,408 million and $6,805 million, respectively, an increase of $60"
+   "flags": [
+    "date_shift"
+   ],
+   "preview": "In 2025, purchases of investments were $6,160 million and proceeds from disposals of investments were $4,665 million, resulting in a net cash outflow of $1,495 million. In 2024, purchases of investmen"
+  },
+  {
+   "id": "md16",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 122.0,
+   "flags": [
+    "numeric_guidance"
+   ],
+   "preview": "As of December 31, 2025, the U.S. qualified pension plan represented 63% and 60% of the Company's consolidated projected benefit obligation and pension plan assets, respectively. For this plan, we est"
+  },
+  {
+   "id": "md65",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 122.0,
+   "flags": [
+    "numeric_guidance"
+   ],
+   "preview": "Based on current tax laws, including the impact of several countries enacting global minimum tax regulations, the Company's effective tax rate in 2026 is expected to be approximately 20.9%, before con"
+  },
+  {
+   "id": "md31",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 121.0,
+   "flags": [
+    "date_shift"
+   ],
+   "preview": "Net operating revenues were $47,941 million in 2025, compared to $47,061 million in 2024, an increase of $880 million, or 2%."
+  },
+  {
+   "id": "md77",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 121.0,
+   "flags": [
+    "date_shift"
+   ],
+   "preview": "Collateral received associated with our hedging activities during the years ended December 31, 2025 and 2024 was $330 million and $235 million, respectively. Refer to Note 5 of Notes to Consolidated F"
+  },
+  {
+   "id": "md82",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 121.0,
+   "flags": [
+    "date_shift"
+   ],
+   "preview": "The issuances of stock in 2025 and 2024 were related to the exercise of stock options by employees."
+  },
+  {
+   "id": "md90",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 121.0,
+   "flags": [
+    "numeric_guidance"
+   ],
+   "preview": "The total accrued liability for pension and other postretirement benefit plans recognized as of December 31, 2025 was $863 million. Refer to Note 14 of Notes to Consolidated Financial Statements. This"
+  },
+  {
+   "id": "md91",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 121.0,
+   "flags": [
+    "numeric_guidance"
+   ],
+   "preview": "We expect to make all contributions to our pension trusts with cash flows from operating activities. Our pension plans are generally funded in accordance with local laws and tax regulations. The Compa"
+  },
+  {
+   "id": "md92",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 121.0,
+   "flags": [
+    "numeric_guidance"
+   ],
+   "preview": "As of December 31, 2025, the projected benefit obligation of the U.S. qualified pension plan was $3,907 million, and the fair value of the plan assets was $3,896 million. The projected benefit obligat"
+  },
+  {
+   "id": "md93",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 108.8,
+   "flags": [],
+   "preview": "We work to ensure consistent product safety and quality through strong governance and compliance with applicable regulations and standards. We stay current with new regulations, industry best practice"
+  },
+  {
+   "id": "md111",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 108.8,
+   "flags": [],
+   "preview": "On November 18, 2020, the Tax Court issued the Opinion regarding the Company's 2015 litigation with the IRS involving transfer pricing tax adjustments in which it predominantly sided with the IRS. On "
+  },
+  {
+   "id": "md14",
+   "section": "mdna",
+   "kind": "added",
+   "score": 108.0,
+   "flags": [],
+   "preview": "$960 million. The decrease in fair value was primarily driven by the revised projections of future operating results, including a slowing of the projected long-term growth rate for the category, an in"
+  },
+  {
+   "id": "md43",
+   "section": "mdna",
+   "kind": "added",
+   "score": 108.0,
+   "flags": [],
+   "preview": "Selling, general and administrative expenses were $14,521 million in 2025, compared to $14,582 million in 2024, a decrease of $61 million. This decrease was primarily due to lower contributions to The"
+  },
+  {
+   "id": "md66",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 108.0,
+   "flags": [],
+   "preview": "In December 2021, the OECD issued Pillar Two model rules, which would establish a global per-country minimum tax of 15%, and the European Union has approved a directive requiring member states to inco"
+  },
+  {
+   "id": "md27",
+   "section": "mdna",
+   "kind": "added",
+   "score": 95.9,
+   "flags": [],
+   "preview": "In Latin America, unit case volume was even, which included 1% growth in both water, sports, coffee and tea, and juice, value-added dairy and plant-based beverages as well as growth in energy drinks, "
+  },
+  {
+   "id": "md103",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 86.4,
+   "flags": [],
+   "preview": "Selling, general and administrative expenses increased $610 million, or 4%, in 2024. This increase was primarily due to higher advertising expenses, stock-based compensation expense and other operatin"
+  },
+  {
+   "id": "md113",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 86.4,
+   "flags": [],
+   "preview": "The Company recognizes interest and penalties related to unrecognized tax benefits in the line item income taxes in our consolidated statement of income. The Company had $631 million and $544 million "
+  },
+  {
+   "id": "md115",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 86.4,
+   "flags": [],
+   "preview": "On December 31, 2021, the United Kingdom's Financial Conduct Authority, the governing body responsible for regulating the London Interbank Offered Rate (\"LIBOR\"), ceased to publish certain LIBOR refer"
+  },
+  {
+   "id": "md45",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 81.6,
+   "flags": [],
+   "preview": "In 2024, the Company recorded other operating charges of $4,163 million. These charges consisted of $3,109 million related to the remeasurement of our contingent consideration liability to fair value "
+  },
+  {
+   "id": "md69",
+   "section": "mdna",
+   "kind": "added",
+   "score": 80.0,
+   "flags": [],
+   "preview": "Net cash provided by operating activities for the years ended December 31, 2025 and 2024 was $7,408 million and $6,805 million, respectively, an increase of $603 million, or 9%. This increase was prim"
+  },
+  {
+   "id": "md71",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 79.9,
+   "flags": [],
+   "preview": "Refer to Note 12 of Notes to Consolidated Financial Statements for additional information on the tax payment to the IRS. Refer to Note 14 of Notes to Consolidated Financial Statements for additional i"
+  },
+  {
+   "id": "md78",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 79.7,
+   "flags": [],
+   "preview": "During the years ended December 31, 2025 and 2024, the total cash inflow from other investing activities was $91 million and $194 million, respectively. The activity during 2025 included $139 million "
+  },
+  {
+   "id": "md40",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 73.0,
+   "flags": [],
+   "preview": "Fluctuations in foreign currency exchange rates, including the effects of our hedging activities, unfavorably impacted our consolidated net operating revenues by 2%. This unfavorable impact was primar"
+  },
+  {
+   "id": "md107",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 69.1,
+   "flags": [],
+   "preview": "The decrease in our operating margin on a consolidated basis was primarily due to higher commodity costs; higher selling, general and administrative expenses; higher other operating charges; and an un"
+  },
+  {
+   "id": "md97",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 64.0,
+   "flags": [],
+   "preview": "Unit case volume in Europe, Middle East and Africa was even, which included 4% growth in water, sports, coffee and tea, offset by a 1% decline in Trademark Coca-Cola and a 5% decline in juice, value-a"
+  },
+  {
+   "id": "md106",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 64.0,
+   "flags": [],
+   "preview": "Operating income was $9,992 million in 2024, compared to $11,311 million in 2023, a decrease of $1,319 million, or 12%. The decrease in operating income was primarily driven by higher commodity costs;"
+  },
+  {
+   "id": "md67",
+   "section": "mdna",
+   "kind": "added",
+   "score": 62.0,
+   "flags": [],
+   "preview": "On July 4, 2025, the One Big Beautiful Bill Act (\"OBBBA\") was signed into law in the United States. The Company continues to evaluate the future impact of these tax law changes on its financial statem"
+  },
+  {
+   "id": "md96",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 59.8,
+   "flags": [],
+   "preview": "In May 2023, the Company acquired certain brands in Asia Pacific. The impact of acquiring these brands has been included in acquisitions and divestitures in our analysis of net operating revenues on a"
+  },
+  {
+   "id": "md9",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 56.7,
+   "flags": [],
+   "preview": "We strive to meet the highest standards in both product safety and product quality. We are aware that some consumers have concerns regarding certain ingredients used in our products. We only use ingre"
+  },
+  {
+   "id": "md94",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 56.2,
+   "flags": [],
+   "preview": "We perform due diligence to ensure that product and ingredient safety and quality standards are maintained in the more than 200 countries and territories where our products are sold. We regularly asse"
+  },
+  {
+   "id": "md30",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 52.0,
+   "flags": [],
+   "preview": "In 2025, worldwide concentrate sales volume grew 1% and unit case volume was even compared to 2024. The difference between concentrate sales volume and unit case volume growth rates for our Latin Amer"
+  },
+  {
+   "id": "md104",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 51.2,
+   "flags": [],
+   "preview": "As of December 31, 2024, we had $234 million of total unrecognized compensation cost related to nonvested stock-based compensation awards granted under our plans, which we expect to recognize over a w"
+  },
+  {
+   "id": "md18",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 47.1,
+   "flags": [],
+   "preview": "Company's local country subsidiary to pay a dividend), economic stability and asset risk. Refer to Note 15 of Notes to Consolidated Financial Statements."
+  },
+  {
+   "id": "md108",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 46.4,
+   "flags": [],
+   "preview": "Global Ventures' operating income for the years ended December 31, 2024 and 2023 was $359 million and $329 million, respectively. The increase in operating income was primarily driven by concentrate s"
+  },
+  {
+   "id": "md6",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 45.0,
+   "flags": [],
+   "preview": "We remain committed to innovation and to partnering with suppliers to invest in research and development of new noncaloric sweeteners and flavors that help us create great tasting beverages, including"
+  },
+  {
+   "id": "md12",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 45.0,
+   "flags": [],
+   "preview": "We perform impairment tests of goodwill at our reporting unit level, which is generally one level below our operating segments. Our operating segments are primarily based on geographic responsibility,"
+  },
+  {
+   "id": "md48",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 44.0,
+   "flags": [],
+   "preview": "In 2025, fluctuations in foreign currency exchange rates, including the effects of our hedging activities, unfavorably impacted consolidated operating income by 12% due to a stronger U.S. dollar compa"
+  },
+  {
+   "id": "md63",
+   "section": "mdna",
+   "kind": "added",
+   "score": 41.9,
+   "flags": [],
+   "preview": "We are currently in litigation with the IRS for tax years 2007 through 2009. Refer to Note 12 of Notes to Consolidated Financial Statements for additional information on the tax litigation."
+  },
+  {
+   "id": "md98",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 41.0,
+   "flags": [],
+   "preview": "Unit case volume for Global Ventures increased 2%, driven by growth in energy drinks, partially offset by a 6% decline in water, sports, coffee and tea. Unit case volume in juice, value-added dairy an"
+  },
+  {
+   "id": "md70",
+   "section": "mdna",
+   "kind": "added",
+   "score": 39.2,
+   "flags": [],
+   "preview": "Additionally, the activity in 2025 included $6.1 billion of the $6.2 billion final milestone payment for fairlife. The activity in 2024 included the $6.0 billion IRS Tax Litigation Deposit."
+  },
+  {
+   "id": "md17",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 39.1,
+   "flags": [],
+   "preview": "The Company does not record a U.S. deferred tax liability for the excess of the book basis over the tax basis of its investments in foreign subsidiaries to the extent that the basis difference meets t"
+  },
+  {
+   "id": "md8",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 33.8,
+   "flags": [],
+   "preview": "Our Company faces strong competition from well-established global companies as well as numerous regional and local companies. The rapidly evolving digital landscape and growth of e-commerce in many ma"
+  },
+  {
+   "id": "md105",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 32.8,
+   "flags": [],
+   "preview": "Refer to Note 2 of Notes to Consolidated Financial Statements for additional information on the refranchising of our bottling operations and the sale of a portion of our interest in Coke Consolidated."
+  },
+  {
+   "id": "md49",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 32.4,
+   "flags": [],
+   "preview": "The Company's EMEA operating segment reported operating income of $4,298 million and $4,255 million for the years ended December 31, 2025 and 2024, respectively. The increase in operating income was p"
+  },
+  {
+   "id": "md99",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 32.4,
+   "flags": [],
+   "preview": "\u2022Europe, Middle East and Africa - favorable pricing initiatives, including inflationary pricing in T\u00fcrkiye and Zimbabwe, and favorable geographic mix, partially offset by increased funding for promoti"
+  },
+  {
+   "id": "md50",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 31.0,
+   "flags": [],
+   "preview": "Latin America reported operating income of $3,742 million and $3,792 million for the years ended December 31, 2025 and 2024, respectively. The decrease in operating income was primarily driven by a de"
+  },
+  {
+   "id": "md88",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 29.7,
+   "flags": [],
+   "preview": "4Refer to Note 15 of Notes to Consolidated Financial Statements for additional information regarding income taxes. Liabilities of $1,570 million for unrecognized tax benefits, plus accrued interest an"
+  },
+  {
+   "id": "md61",
+   "section": "mdna",
+   "kind": "added",
+   "score": 29.0,
+   "flags": [],
+   "preview": "The Company recorded income taxes of $2,861 million (17.9% effective tax rate) and $2,437 million (18.6% effective tax rate) for the years ended December 31, 2025 and 2024, respectively."
+  },
+  {
+   "id": "md86",
+   "section": "mdna",
+   "kind": "added",
+   "score": 29.0,
+   "flags": [],
+   "preview": "During 2025, the Company received proceeds of $1,338 million from the sale of a noncontrolling interest. Refer to Note 1 of Notes to Consolidated Financial Statements for additional information."
+  },
+  {
+   "id": "md60",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 28.9,
+   "flags": [],
+   "preview": "Refer to Note 2 of Notes to Consolidated Financial Statements for additional information on our divestitures. Refer to Note 4 of Notes to Consolidated Financial Statements for additional information o"
+  },
+  {
+   "id": "md59",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 27.0,
+   "flags": [],
+   "preview": "In 2024, other income (loss) - net was income of $1,992 million. The Company recorded a gain of $595 million related to the refranchising of our bottling operations in the Philippines and recognized a"
+  },
+  {
+   "id": "md33",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 24.3,
+   "flags": [],
+   "preview": "\"Price/mix\" refers to the change in net operating revenues caused by factors such as pricing actions taken by the Company and, where applicable, our bottling partners; the mix of categories, products "
+  },
+  {
+   "id": "md3",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 24.0,
+   "flags": [],
+   "preview": "Our finished product operations generate net operating revenues by selling sparkling soft drinks and a variety of other finished beverages to retailers, or to distributors and wholesalers who in turn "
+  },
+  {
+   "id": "md72",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 24.0,
+   "flags": [],
+   "preview": "Net cash used in investing activities was $67 million in 2025 and net cash provided by investing activities was $2,524 million in 2024."
+  },
+  {
+   "id": "md23",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 22.0,
+   "flags": [],
+   "preview": "2Geographic operating segment data reflects unit case volume growth for all bottlers, both consolidated and unconsolidated, and distributors in the applicable geographic areas. Unit case volume growth"
+  },
+  {
+   "id": "md101",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 21.6,
+   "flags": [],
+   "preview": "\u2022Asia Pacific - favorable pricing initiatives and favorable geographic mix, partially offset by unfavorable channel, category and package mix and increased funding for promotional and marketing suppor"
+  },
+  {
+   "id": "md100",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 20.0,
+   "flags": [],
+   "preview": "\u2022North America - favorable pricing initiatives and package and category mix, partially offset by unfavorable channel mix and increased funding for promotional and marketing support;"
+  },
+  {
+   "id": "md34",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 18.9,
+   "flags": [],
+   "preview": "Price/mix had a 4% favorable impact on our consolidated net operating revenues. Price/mix was impacted by a variety of factors and events, including, but not limited to, the following:"
+  },
+  {
+   "id": "md22",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 18.0,
+   "flags": [],
+   "preview": "We measure the volume of Company beverage products sold in two ways: (1) unit cases of finished products and (2) concentrate sales. As used in this report, \"unit case\" means a unit of measurement equa"
+  },
+  {
+   "id": "md35",
+   "section": "mdna",
+   "kind": "added",
+   "score": 17.6,
+   "flags": [],
+   "preview": "\u2022EMEA - favorable pricing initiatives, including inflationary pricing, partially offset by unfavorable mix;"
+  },
+  {
+   "id": "md5",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 16.0,
+   "flags": [],
+   "preview": "There is ongoing concern among consumers, public health professionals and governments about the health problems associated with obesity and other chronic diseases, which may present a challenge to our"
+  },
+  {
+   "id": "md79",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 16.0,
+   "flags": [],
+   "preview": "As of December 31, 2025, our long-term debt was rated \"A+\" by Standard & Poor's and \"A1\" by Moody's. Our commercial paper program was rated \"A-1\" by Standard & Poor's and \"P-1\" by Moody's. In assessin"
+  },
+  {
+   "id": "md112",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 14.4,
+   "flags": [],
+   "preview": "A reconciliation of the changes in the gross amount of unrecognized tax benefits is as follows (in millions):"
+  },
+  {
+   "id": "md38",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 14.0,
+   "flags": [],
+   "preview": "\u2022Asia Pacific - favorable mix and favorable pricing initiatives;"
+  },
+  {
+   "id": "md110",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 13.6,
+   "flags": [],
+   "preview": "A reconciliation of the statutory U.S. federal tax rate and our effective tax rate is as follows:"
+  },
+  {
+   "id": "md41",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 13.5,
+   "flags": [],
+   "preview": "Net operating revenue growth rates are impacted by sales volume; price/mix; foreign currency exchange rate fluctuations; and acquisitions and divestitures. The size and timing of acquisitions and dive"
+  },
+  {
+   "id": "md64",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 13.0,
+   "flags": [],
+   "preview": "As of December 31, 2025, the gross amount of unrecognized tax benefits was $857 million. If the Company were to prevail on all uncertain tax positions, the net effect would be a benefit of $581 millio"
+  },
+  {
+   "id": "md74",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 13.0,
+   "flags": [],
+   "preview": "In 2025 and 2024, the Company's acquisitions of businesses, equity method investments and nonmarketable securities totaled $461 million and $315 million, respectively. Refer to Note 2 of Notes to Cons"
+  },
+  {
+   "id": "md102",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 12.0,
+   "flags": [],
+   "preview": "The following table sets forth the components of selling, general and administrative expenses (in millions):"
+  },
+  {
+   "id": "md36",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 11.0,
+   "flags": [],
+   "preview": "\u2022Latin America - favorable pricing initiatives, including inflationary pricing in Argentina, and favorable mix;"
+  },
+  {
+   "id": "md2",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 9.0,
+   "flags": [],
+   "preview": "Our concentrate operations typically generate net operating revenues by selling beverage concentrates, sometimes referred to as \"beverage bases,\" syrups, including fountain syrups, and certain finishe"
   }
  ],
  "analyst_stats": {
-  "batches": 4,
+  "batches": 7,
   "failed_batches": 0,
   "models": {
-   "gemini-3.5-flash-lite": 4
-  }
+   "gemini-3.5-flash-lite": 7
+  },
+  "retried_missing": 0,
+  "unreviewed": 0,
+  "unreviewed_ids": [],
+  "input_tokens": 32623,
+  "output_tokens": 5816,
+  "llm_calls": 7
  },
  "verifier_stats": {
-  "checked": 22,
-  "kept": 16,
-  "dropped": 6,
+  "checked": 42,
+  "kept": 18,
+  "dropped": 24,
   "dropped_by_reason": {
-   "immaterial (analyst)": 6
-  }
+   "immaterial (analyst)": 24
+  },
+  "side_corrected": 0,
+  "dropped_items": []
+ },
+ "checker_stats": {
+  "checked": 18,
+  "supported": 17,
+  "partial": 1,
+  "unsupported": 0,
+  "unchecked": 0,
+  "category_flags": 1,
+  "input_tokens": 10184,
+  "output_tokens": 1107,
+  "llm_calls": 3,
+  "dropped_items": []
  },
  "findings": [
   {
-   "change_id": "md54",
+   "change_id": "md68",
    "material": true,
    "category": "BUSINESS_UPDATE",
    "severity": 4,
+   "impact": "REGULATORY_LEGAL",
    "headline": "Eighth Circuit ruling supports company position in IRS tax litigation",
-   "takeaway": "An appeals court decision in a related 3M case heavily supports the company's position in its ongoing multi-billion dollar IRS tax dispute.",
+   "takeaway": "The company updated its IRS tax litigation disclosure to highlight a favorable Eighth Circuit ruling in the 3M case, while estimating potential incremental liability for 2010 through 2025 at approximately $14 billion.",
    "evidence_quote": "On October 1, 2025, the U.S. Court of Appeals for the Eighth Circuit issued an opinion reversing the judgment of the Tax Court in the 3M case.",
    "evidence_side": "new",
+   "old_quote": "On November 8, 2023, the Tax Court issued a supplemental opinion, siding with the IRS in concluding both that certain U.S. tax regulations (known as the blocked-income regulations) that address the effect of certain Brazilian legal restrictions on royalty payments by the Company's licensee in Brazil apply to the Company's operations and that the Tax Court opinion in 3M Co. & Subs. v. Commissioner (February 9, 2023) controlled as to the validity of those regulations.",
    "section": "mdna",
    "kind": "modified",
+   "flags": [
+    "date_shift"
+   ],
    "old": "We are currently in litigation with the IRS for tax years 2007 through 2009. On November 18, 2020, the Tax Court issued the Opinion in which it predominantly sided with the IRS. On November 8, 2023, the Tax Court issued a supplemental opinion, siding with the IRS in concluding both that certain U.S. tax regulations (known as the blocked-income regulations) that address the effect of certain Brazilian legal restrictions on royalty payments by the Company's licensee in Brazil apply to the Company's operations and that the Tax Court opinion in 3M Co. & Subs. v. Commissioner (February 9, 2023) controlled as to the validity of those regulations. On August 2, 2024, the Tax Court entered a decision reflecting additional federal income tax of $2.7 billion for the 2007 through 2009 tax years. With applicable interest, the total liability for the 2007 through 2009 tax years resulting from the Tax Court's decision is $6.0 billion, for which the IRS issued the Company invoices on September 3, 2024. The Company paid the IRS Tax Litigation Deposit on September 10, 2024, which stopped interest from accruing on the additional tax due for the 2007 through 2009 tax years. That amount, plus interest earned, would be refunded in full or in part if the Company's tax positions are ultimately sustained on appeal. For the year ended December 31, 2024, the Company recorded net interest income of $77 million related to this tax payment in the line item income taxes in our consolidated statement of income, in accordance with our accounting policy. The payment of the IRS invoices and the related accrued interest were recorded in the line item other noncurrent assets in our consolidated balance sheet as of December 31, 2024. On October 22, 2024, the Company appealed the Tax Court's decision to the U.S. Court of Appeals for the Eleventh Circuit. The Company strongly disagrees with the IRS' positions and the portions of the Opinions affirming such positions and intends to vigorously defend our positions utilizing every available avenue of appeal. While the Company believes that it is more likely than not that we will ultimately prevail in this litigation upon appeal, it is possible that all, or some portion of, the adjustments proposed by the IRS and sustained by the Tax Court could ultimately be upheld. In that event, the Company would not receive a refund of the applicable portion or all of the $6.0 billion it paid in response to the IRS invoices issued in September 2024 and the related accrued interest receivable of $103 million as of December 31, 2024. Additionally, the Company would likely be subject to significant additional liabilities for subsequent years, which could have a material adverse impact on the Company's financial position, results of operations and cash flows. The Company estimates that the potential aggregate remaining incremental tax and interest liability for the tax years 2010 through 2024 could be approximately $12 billion as of December 31, 2024. Additional income tax and interest on any unpaid potential liabilities for the 2010 through 2024 tax years would continue to accrue until the time any such potential liability, or portion thereof, were to be paid. Refer to Note 12 of Notes to Consolidated Financial Statements for additional information on the tax litigation.",
    "new": "We are currently in litigation with the IRS for tax years 2007 through 2009. On November 18, 2020, the Tax Court issued the Opinion in which it predominantly sided with the IRS. On November 8, 2023, the Tax Court issued a supplemental opinion, siding with the IRS in concluding both that certain U.S. tax regulations (known as the blocked-income regulations) that address the effect of certain Brazilian legal restrictions on royalty payments by the Company's licensee in Brazil apply to the Company's operations and that the Tax Court opinion in the 3M case controlled as to the validity of those regulations. On October 1, 2025, the U.S. Court of Appeals for the Eighth Circuit issued an opinion reversing the judgment of the Tax Court in the 3M case. In its decision, the court concluded that the blocked-income regulation was inconsistent with IRC Section 482 and that the IRS therefore could not reallocate income from 3M's subsidiary in Brazil to 3M in contravention of Brazilian restrictions on the payment of royalties. Further, the U.S. Court of Appeals for the Eighth Circuit specifically rejected the IRS' argument that the ability of 3M's subsidiary in Brazil to pay dividends, rather than royalties, meant that royalty income should not be treated as blocked. Both of these conclusions are highly supportive of the Company's position in its case and reinforce its prior conclusions. On August 2, 2024, the Tax Court entered a decision reflecting additional federal income tax of $2.7 billion for the 2007 through 2009 tax years. With applicable interest, the total liability for the 2007 through 2009 tax years resulting from the Tax Court's decision is $6.0 billion, for which the IRS issued the Company invoices on September 3, 2024. The Company paid the IRS Tax Litigation Deposit on September 10, 2024, which stopped interest from accruing on the additional tax due for the 2007 through 2009 tax years. That amount, plus interest earned, would be refunded in full or in part if the Company's tax positions are ultimately sustained on appeal. For the years ended December 31, 2025 and 2024, the Company recorded net interest income of $217 million and $77 million, respectively, related to this tax payment in the line item income taxes in our consolidated statements of income, in accordance with our accounting policy. The payment of the IRS invoices and the related accrued interest were recorded in the line item other noncurrent assets in our consolidated balance sheets as of December 31, 2025 and December 31, 2024. On October 22, 2024, the Company appealed the Tax Court's decision to the U.S. Court of Appeals for the Eleventh Circuit. The Company filed its principal appellate brief with the U.S. Court of Appeals for the Eleventh Circuit on March 12, 2025. The IRS filed its appellate brief on July 7, 2025. The Company filed its reply brief on August 27, 2025. The Company strongly disagrees with the IRS' positions and the portions of the Opinions affirming such positions and intends to vigorously defend our positions utilizing every available avenue of appeal. While the Company believes that it is more likely than not that we will ultimately prevail in this litigation upon appeal, it is possible that all, or some portion of, the adjustments proposed by the IRS and sustained by the Tax Court could ultimately be upheld. In that event, the Company would not receive a refund of the applicable portion or all of the $6.0 billion it paid in response to the IRS invoices issued in September 2024 and the related accrued interest receivable of $385 million as of December 31, 2025. Additionally, the Company would likely be subject to significant additional liabilities for subsequent years, which could have a material adverse impact on the Company's financial position, results of operations and cash flows. The Company estimates that the potential aggregate remaining incremental tax and interest liability for the tax years 2010 through 2025 could be approximately $14 billion as of December 31, 2025. Additional income tax and interest on any unpaid potential liabilities for the 2010 through 2025 tax years would continue to accrue until the time any such potential liability, or portion thereof, were to be paid. Refer to Note 12 of Notes to Consolidated Financial Statements for additional information on the tax litigation.",
    "diff_ops": [
@@ -411,25 +1329,34 @@
      "tax years would continue to accrue until the time any such potential liability, or portion thereof, were to be paid. Refer to Note 12 of Notes to Consolidated Financial Statements for additional information on the tax litigation."
     ]
    ],
-   "verified": true
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Excerpts support the Eighth Circuit 3M case updates and the increase of incremental liability estimates to $14 billion.",
+   "category_ok": true
   },
   {
-   "change_id": "md33",
+   "change_id": "md84",
    "material": true,
-   "category": "BUSINESS_UPDATE",
+   "category": "GUIDANCE_CHANGE",
    "severity": 4,
-   "headline": "Other operating charges totaled $1,261 million for 2025",
-   "takeaway": "The company reported lower other operating charges in 2025 compared to previous periods, driven by trademark impairments and fairlife contingent consideration.",
-   "evidence_quote": "In 2025, the Company recorded other operating charges of $1,261 million. These charges consisted of $960 million related to the impairment of our BodyArmor trademark",
+   "impact": "CAPITAL_RETURN_DILUTION",
+   "headline": "Share repurchases dropped significantly in 2025",
+   "takeaway": "Treasury stock purchases decreased substantially from prior year levels, reducing total cash outflow for buybacks.",
+   "evidence_quote": "During 2025, the total cash outflow for treasury stock purchases was $746 million. The Company repurchased 9.4 million shares",
    "evidence_side": "new",
+   "old_quote": "During 2023, the total cash outflow for treasury stock purchases was $2,289 million. The Company repurchased 36.9 million shares",
    "section": "mdna",
    "kind": "modified",
-   "old": "In 2023, the Company recorded other operating charges of $1,951 million. These charges consisted of $1,702 million related to the remeasurement of our contingent consideration liability to fair value in conjunction with the fairlife acquisition, $164 million related to the Company's productivity and reinvestment program and $35 million related to the discontinuation of certain manufacturing operations in Asia Pacific. In addition, other operating charges included $27 million related to the restructuring of our North America operating unit, $15 million for the amortization of noncompete agreements related to the BodyArmor acquisition and $8 million related to tax litigation expense.",
-   "new": "In 2025, the Company recorded other operating charges of $1,261 million. These charges consisted of $960 million related to the impairment of our BodyArmor trademark, $97 million related to the Company's productivity and reinvestment program, and $47 million related to the remeasurement of our contingent consideration liability to fair value in conjunction with our acquisition of fairlife in 2020, which brought the total liability to $6,173 million and was paid in March 2025. Additionally, other operating charges included $44 million related to the impairment of a trademark in Latin America, $41 million related to the impairment of a trademark and property, plant and equipment in Asia Pacific and $35 million related to an indemnification agreement entered into as a part of the refranchising of certain of our bottling operations. In addition, other operating charges included $15 million for the amortization of noncompete agreements related to the BodyArmor acquisition in 2021, $12 million of transaction costs related to our divestiture activities and $10 million related to tax litigation expense.",
+   "flags": [
+    "numeric_guidance",
+    "date_shift"
+   ],
+   "old": "During 2023, the total cash outflow for treasury stock purchases was $2,289 million. The Company repurchased 36.9 million shares of common stock under the 2019 Plan. These shares were repurchased at an average price per share of $59.08, for a total cost of $2,177 million. The net impact of the Company's issuances of stock and treasury stock purchases during 2023 resulted in a net cash outflow of $1,750 million.",
+   "new": "During 2025, the total cash outflow for treasury stock purchases was $746 million. The Company repurchased 9.4 million shares of common stock under the 2019 Plan. These shares were repurchased at an average price per share of $67.42, for a total cost of $634 million. The net impact of the Company's issuances of stock and treasury stock purchases during 2025 resulted in a net cash outflow of $433 million.",
    "diff_ops": [
     [
      "=",
-     "In"
+     "During"
     ],
     [
      "-",
@@ -441,191 +1368,122 @@
     ],
     [
      "=",
-     "the Company recorded other operating charges of"
+     "the total cash outflow for treasury stock purchases was"
     ],
     [
      "-",
-     "$1,951"
+     "$2,289"
     ],
     [
      "+",
-     "$1,261"
+     "$746"
     ],
     [
      "=",
-     "million. These charges consisted of"
+     "million. The Company repurchased"
     ],
     [
      "-",
-     "$1,702"
+     "36.9"
     ],
     [
      "+",
-     "$960 million related to the impairment of our BodyArmor trademark, $97 million related to the Company's productivity and reinvestment program, and $47"
+     "9.4"
     ],
     [
      "=",
-     "million related to the remeasurement of our contingent consideration liability to fair value in conjunction with"
-    ],
-    [
-     "+",
-     "our acquisition of fairlife in 2020, which brought"
-    ],
-    [
-     "=",
-     "the"
+     "million shares of common stock under the 2019 Plan. These shares were repurchased at an average price per share of"
     ],
     [
      "-",
-     "fairlife acquisition, $164"
+     "$59.08,"
     ],
     [
      "+",
-     "total liability to $6,173 million and was paid in March 2025. Additionally, other operating charges included $44"
+     "$67.42,"
     ],
     [
      "=",
-     "million related to the"
+     "for a total cost of"
     ],
     [
      "-",
-     "Company's productivity"
+     "$2,177"
     ],
     [
      "+",
-     "impairment of a trademark in Latin America, $41 million related to the impairment of a trademark"
+     "$634"
     ],
     [
      "=",
-     "and"
+     "million. The net impact of the Company's issuances of stock and treasury stock purchases during"
     ],
     [
      "-",
-     "reinvestment program"
+     "2023"
     ],
     [
      "+",
-     "property, plant and equipment in Asia Pacific"
+     "2025"
     ],
     [
      "=",
-     "and $35 million related to"
-    ],
-    [
-     "+",
-     "an indemnification agreement entered into as a part of"
-    ],
-    [
-     "=",
-     "the"
+     "resulted in a net cash outflow of"
     ],
     [
      "-",
-     "discontinuation"
+     "$1,750"
     ],
     [
      "+",
-     "refranchising"
+     "$433"
     ],
     [
      "=",
-     "of certain"
-    ],
-    [
-     "-",
-     "manufacturing operations in Asia Pacific."
-    ],
-    [
-     "+",
-     "of our bottling operations."
-    ],
-    [
-     "=",
-     "In addition, other operating charges included"
-    ],
-    [
-     "-",
-     "$27 million related to the restructuring of our North America operating unit,"
-    ],
-    [
-     "=",
-     "$15 million for the amortization of noncompete agreements related to the BodyArmor acquisition"
-    ],
-    [
-     "+",
-     "in 2021, $12 million of transaction costs related to our divestiture activities"
-    ],
-    [
-     "=",
-     "and"
-    ],
-    [
-     "-",
-     "$8"
-    ],
-    [
-     "+",
-     "$10"
-    ],
-    [
-     "=",
-     "million related to tax litigation expense."
+     "million."
     ]
    ],
-   "verified": true
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Excerpts confirm that treasury stock purchases decreased significantly in 2025.",
+   "category_ok": true
   },
   {
-   "change_id": "md9",
+   "change_id": "md58",
    "material": true,
-   "category": "ESCALATED",
+   "category": "BUSINESS_UPDATE",
    "severity": 4,
-   "headline": "Additional BodyArmor trademark impairment recorded",
-   "takeaway": "The company recorded an additional impairment charge on the BodyArmor trademark due to lower expectations of future performance.",
-   "evidence_quote": "Based on this assessment, the Company concluded that the fair value of the trademark was less than its carrying value and recorded an additional impairment charge of",
+   "impact": "OTHER",
+   "headline": "Large Gains on Coke Consolidated and CCEP Sales",
+   "takeaway": "The company recognized significant non-operating gains in 2025, notably a $1.95B gain from selling its ownership interest in Coke Consolidated and $331M from CCEP.",
+   "evidence_quote": "The Company recognized a gain of $1,952 million related to the sale of our ownership interest in Coca-Cola Consolidated, Inc. (\"Coke Consolidated\"),",
    "evidence_side": "new",
+   "old_quote": "",
    "section": "mdna",
    "kind": "added",
+   "flags": [],
    "old": "",
-   "new": "In November 2021, the Company acquired the remaining 85% ownership interest in, and now owns 100% of BA Sports Nutrition, LLC (\"BodyArmor\"), which offers a line of sports performance and hydration beverages. During the three months ended March 29, 2024, the Company recorded an impairment charge of $760 million due to revised projections of future operating results as well as higher discount rates resulting from changes in macroeconomic conditions since the acquisition date. During the three months ended December 31, 2025, the operating results related to the trademark, combined with lower expectations of future performance compared to the original forecasts, triggered the need to update the Company's impairment analysis, including a reassessment of the business projections for the trademark. Based on this assessment, the Company concluded that the fair value of the trademark was less than its carrying value and recorded an additional impairment charge of",
+   "new": "In 2025, other income (loss) - net was income of $1,073 million. The Company recognized a gain of $1,952 million related to the sale of our ownership interest in Coca-Cola Consolidated, Inc. (\"Coke Consolidated\"), an equity method investee, a net gain of $409 million related to realized and unrealized gains and losses on equity securities and trading debt securities as well as realized gains and losses on available-for-sale debt securities, a gain of $331 million related to the sale of a portion of our ownership interest in CCEP, dividend income of $159 million, a gain of $102 million related to the refranchising of our bottling operations in certain territories in India and a gain of $31 million related to the substantial liquidation of a joint venture in China. The Company also recorded a charge of $1,274 million related to our bottling operations in Africa that became held for sale, a charge of $393 million related to the sale of our finished product operations in Nigeria, and other-than-temporary impairment charges of $40 million related to an equity method investee in Latin America and $25 million related to a joint venture in Latin America. Additionally, the Company recorded a charge of $36 million related to the refranchising of certain bottling operations in Ghana, and expense of $22 million related to the non-service cost components of net periodic benefit cost, which included charges of $27 million and $11 million for special termination benefits and a curtailment loss, respectively, related to non-U.S. pension activity. Other income (loss) - net also included net foreign currency exchange losses of $48 million and $60 million of costs related to our trade accounts receivable factoring program.",
    "diff_ops": [],
-   "verified": true
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "The new paragraph fully supports the reported gains on the sale of Coke Consolidated and CCEP.",
+   "category_ok": true
   },
   {
-   "change_id": "ri9",
+   "change_id": "ri11",
    "material": true,
    "category": "ESCALATED",
    "severity": 3,
-   "headline": "Cybersecurity risks and potential insurance gaps highlighted",
-   "takeaway": "The company notes increased vulnerability to sophisticated attacks and potential insufficiency of cybersecurity insurance coverage.",
-   "evidence_quote": "Moreover, as cyberattacks increase in frequency and magnitude, we may be unable to obtain cybersecurity insurance in types and amounts we view as appropriate for our operations.",
+   "impact": "OPERATIONS_SUPPLY",
+   "headline": "Expanded product safety and liability risk disclosures",
+   "takeaway": "The company broadened its risk factor to explicitly encompass contract manufacturers and additional recall causes like mislabeling and undeclared allergens.",
+   "evidence_quote": "We, our bottling partners or contract manufacturers have recalled, and could in the future recall, products due to product quality or safety issues, including actual or alleged mislabeling, misbranding, spoilage, undeclared allergens, contamination or adulteration by any means, or failure to meet applicable regulatory requirements.",
    "evidence_side": "new",
+   "old_quote": "We and our bottling partners have had, and may in the future need, to recall products if they become contaminated or adulterated by any means, or if they are mislabeled or do not meet applicable regulatory requirements.",
    "section": "risk_factors",
    "kind": "modified",
-   "old": "Like most major corporations, the Company's information systems are a target of attacks. In addition, third-party providers of data hosting or cloud services, as well as our bottling partners, distributors, joint venture partners, suppliers or acquired businesses that use separate information systems, may experience cybersecurity incidents that may involve data we share with them. Although the cybersecurity incidents that we have experienced to date, as well as those reported to us by our third-party partners, have not had a material effect on our business, financial condition or results of operations, such incidents could have a material adverse effect on us in the future. In order to address risks to our information systems, we continue to make investments in personnel, technologies and training. Data protection laws and regulations around the world often require \"reasonable,\" \"appropriate\" or \"adequate\" technical and organizational security measures, and the interpretation and application of those laws and regulations are often uncertain and evolving; there can be no assurance that our security measures will be deemed adequate, appropriate or reasonable by a regulator or court. Moreover, even security measures that are deemed adequate, appropriate, reasonable or in accordance with applicable legal requirements may not protect the information we maintain against increasingly sophisticated attacks. In addition to potential fines, we could be subject to mandatory corrective action due to a cybersecurity incident, which could adversely affect our business operations and result in substantial costs for years to come. While we have purchased cybersecurity insurance, there are no assurances that the coverage would be sufficient in type or amount in relation to any incurred losses. Moreover, as cyberattacks increase in frequency and magnitude, we may be unable to obtain cybersecurity insurance in types and amounts we view as appropriate for our operations.",
-   "new": "\"reasonable,\" \"appropriate\" or \"adequate\" technical and organizational security measures, and the interpretation and application of those laws and regulations are often uncertain and evolving; there can be no assurance that our security measures will be deemed adequate, appropriate or reasonable by a regulator or court. Moreover, even security measures that are deemed adequate, appropriate, reasonable or in accordance with applicable legal requirements may not protect the information we maintain against increasingly sophisticated attacks. In addition to potential fines, we could be subject to mandatory corrective action due to a cybersecurity incident, which could adversely affect our business operations and result in substantial costs for years to come. While we have purchased cybersecurity insurance, there are no assurances that the coverage would be sufficient in type or amount in relation to any incurred losses. Moreover, as cyberattacks increase in frequency and magnitude, we may be unable to obtain cybersecurity insurance in types and amounts we view as appropriate for our operations.",
-   "diff_ops": [
-    [
-     "-",
-     "Like most major corporations, the Company's information systems are a target of attacks. In addition, third-party providers of data hosting or cloud services, as well as our bottling partners, distributors, joint venture partners, suppliers or acquired businesses that use separate information systems, may experience cybersecurity incidents that may involve data we share with them. Although the cybersecurity incidents that we have experienced to date, as well as those reported to us by our third-party partners, have not had a material effect on our business, financial condition or results of operations, such incidents could have a material adverse effect on us in the future. In order to address risks to our information systems, we continue to make investments in personnel, technologies and training. Data protection laws and regulations around the world often require"
-    ],
-    [
-     "=",
-     "\"reasonable,\" \"appropriate\" or \"adequate\" technical and organizational security measures, and the interpretation and application of those laws and regulations are often uncertain and evolving; there can be no assurance that our security measures will be deemed adequate, appropriate or reasonable by a regulator or court. Moreover, even security measures that are deemed adequate, appropriate, reasonable or in accordance with applicable legal requirements may not protect the information we maintain against increasingly sophisticated attacks. In addition to potential fines, we could be subject to mandatory corrective action due to a cybersecurity incident, which could adversely affect our business operations and result in substantial costs for years to come. While we have purchased cybersecurity insurance, there are no assurances that the coverage would be sufficient in type or amount in relation to any incurred losses. Moreover, as cyberattacks increase in frequency and magnitude, we may be unable to obtain cybersecurity insurance in types and amounts we view as appropriate for our operations."
-    ]
-   ],
-   "verified": true
-  },
-  {
-   "change_id": "ri5",
-   "material": true,
-   "category": "ESCALATED",
-   "severity": 3,
-   "headline": "Product safety recall risks expanded",
-   "takeaway": "The risk factors now explicitly mention potential widespread product recalls and remediation costs across contract manufacturers and expanded categories.",
-   "evidence_quote": "A widespread product recall could result in significant losses due to the costs of a recall and the destruction of product inventory.",
-   "evidence_side": "new",
-   "section": "risk_factors",
-   "kind": "modified",
+   "flags": [],
    "old": "Our success depends in large part on our ability to maintain consumer confidence in the safety and quality of all of our products. We have rigorous product safety and quality standards that we expect our operations, bottling partners and contract manufacturers to meet. However, despite our strong commitment to product safety and quality, we or our bottling partners at times have not met, and may not always meet, these standards, particularly as we expand our product offerings through innovation or acquisitions into beverage categories, such as value-added dairy and plant-based beverages, that are beyond our traditional range of beverage products. We and our bottling partners have had, and may in the future need, to recall products if they become contaminated or adulterated by any means, or if they are mislabeled or do not meet applicable regulatory requirements. In addition, we or our bottling partners and products have been, and could continue to be, subject to inspection by federal, state and local authorities, which could result in the identification of product quality or safety issues. A widespread product recall could result in significant losses due to the costs of a recall, the destruction of product inventory, and lost sales due to the unavailability of product for a period of time, and could also subject us to product liability claims and negative publicity, all of which could cause our business to suffer.",
    "new": "Our success depends in large part on our ability to maintain consumer confidence in the safety and quality of all of our products. We have rigorous product safety and quality standards that we expect our operations, bottling partners and contract manufacturers to meet. However, despite our strong commitment to product safety and quality, we, our bottling partners or contract manufacturers at times have not met, and may not always meet, these standards, including as we expand our product offerings through innovation or acquisitions. We, our bottling partners or contract manufacturers have recalled, and could in the future recall, products due to product quality or safety issues, including actual or alleged mislabeling, misbranding, spoilage, undeclared allergens, contamination or adulteration by any means, or failure to meet applicable regulatory requirements. In addition, we or our bottling partners or contract manufacturers and products have been, and could continue to be, subject to inspection by federal, state and local authorities, which could result in the identification of product quality or safety issues. A widespread product recall could result in significant losses due to the costs of a recall and the destruction of product inventory. A recall or any decrease in production resulting from remediation efforts due to quality or safety issues may also lead to lost sales due to the unavailability of product for a period of time, and could also subject us to liability claims, negative publicity or changes in consumer demand, all of which could cause our business to suffer.",
    "diff_ops": [
@@ -822,19 +1680,68 @@
      "all of which could cause our business to suffer."
     ]
    ],
-   "verified": true
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Excerpts show the risk factor was expanded to include contract manufacturers and specific recall causes.",
+   "category_ok": true
   },
   {
-   "change_id": "ri7",
+   "change_id": "ri13",
    "material": true,
    "category": "BUSINESS_UPDATE",
    "severity": 3,
-   "headline": "Pillar Two global minimum tax exemption updates",
-   "takeaway": "New OECD guidance and G7 statements largely exempt U.S.-headquartered companies from certain Pillar Two tax provisions, reducing expected tax headwinds.",
-   "evidence_quote": "In January 2026, the OECD issued further administrative guidance introducing a side-by-side framework under Pillar Two, largely exempting U.S.-headquartered companies from the application of Pillar Two.",
+   "impact": "REVENUE",
+   "headline": "Disclosed concentration of 10% of revenue in one bottler",
+   "takeaway": "Coca-Cola disclosed that a single independent bottling partner accounts for 10% of net operating revenues, highlighting customer concentration risk.",
+   "evidence_quote": "For the year ended December 31, 2025, one bottler accounted for 10% of our net operating revenues, which are reflected in our EMEA and Asia Pacific operating segments.",
    "evidence_side": "new",
+   "old_quote": "",
    "section": "risk_factors",
    "kind": "modified",
+   "flags": [],
+   "old": "We generate a significant portion of our net operating revenues by selling concentrates and syrups to independent bottling partners. As independent companies, our bottling partners, some of which are publicly traded companies, make their own business decisions that may not always align with our interests. In addition, some of our bottling partners have the right to manufacture or distribute their own products or certain products of other beverage companies. If we are unable to maintain operating and strategic alignment or agree on appropriate pricing and marketing and advertising support, or if our bottling partners are not satisfied with our brand innovation and development efforts, they may take actions that, while maximizing their own short-term profits, may be detrimental to our Company or our brands, or they may devote more of their resources to business opportunities or products other than those of the Company. Such actions could, in the long term, have an adverse effect on our profitability.",
+   "new": "We generate a significant portion of our net operating revenues by selling concentrates and syrups to independent bottling partners. For the year ended December 31, 2025, one bottler accounted for 10% of our net operating revenues, which are reflected in our EMEA and Asia Pacific operating segments. As independent companies, our bottling partners, some of which are publicly traded companies, make their own business decisions that may not always align with our interests. In addition, some of our bottling partners have the right to manufacture or distribute their own products or certain products of other beverage companies. If we are unable to maintain operating and strategic alignment or agree on appropriate pricing and marketing and advertising support, or if our bottling partners are not satisfied with our brand innovation and development efforts, they may take actions that, while maximizing their own short-term profits, may be detrimental to our Company or our brands, or they may devote more of their resources to business opportunities or products other than those of the Company. Further, actions by our bottling partners, including related to product quality, safety, marketing practices, labor relations, regulatory compliance, sustainability, or other matters could adversely affect the reputation, consumer perception, or value of our brands, even if we are not directly responsible for such actions. Such actions could, in the long term, have an adverse effect on our profitability.",
+   "diff_ops": [
+    [
+     "=",
+     "We generate a significant portion of our net operating revenues by selling concentrates and syrups to independent bottling partners."
+    ],
+    [
+     "+",
+     "For the year ended December 31, 2025, one bottler accounted for 10% of our net operating revenues, which are reflected in our EMEA and Asia Pacific operating segments."
+    ],
+    [
+     "=",
+     "As independent companies, our bottling partners, some of which are publicly traded companies, make their own business decisions that may not always align with our interests. In addition, some of our bottling partners have the right to manufacture or distribute their own products or certain products of other beverage companies. If we are unable to maintain operating and strategic alignment or agree on appropriate pricing and marketing and advertising support, or if our bottling partners are not satisfied with our brand innovation and development efforts, they may take actions that, while maximizing their own short-term profits, may be detrimental to our Company or our brands, or they may devote more of their resources to business opportunities or products other than those of the Company."
+    ],
+    [
+     "+",
+     "Further, actions by our bottling partners, including related to product quality, safety, marketing practices, labor relations, regulatory compliance, sustainability, or other matters could adversely affect the reputation, consumer perception, or value of our brands, even if we are not directly responsible for such actions."
+    ],
+    [
+     "=",
+     "Such actions could, in the long term, have an adverse effect on our profitability."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "NEW excerpt explicitly discloses that one bottler accounted for 10% of net operating revenues.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri14",
+   "material": true,
+   "category": "BUSINESS_UPDATE",
+   "severity": 3,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "OECD Pillar Two updates may exempt U.S. companies",
+   "takeaway": "The company added disclosures regarding new G7 and OECD administrative guidance that largely exempts U.S.-headquartered companies from certain Pillar Two global minimum tax provisions.",
+   "evidence_quote": "In January 2026, the OECD issued further administrative guidance introducing a side-by-side framework under Pillar Two, largely exempting U.S.-headquartered companies from the application of Pillar Two.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
    "old": "In December 2021, the OECD issued Pillar Two model rules which would establish a global per-country minimum tax of 15%, and the European Union has approved a directive requiring member states to incorporate similar provisions into their respective domestic laws. The directive requires, with certain limited exceptions, the rules to initially become effective for fiscal years starting on or after December 31, 2023. Numerous countries have enacted legislation that implemented certain aspects of Pillar Two effective January 1, 2024, while many others have indicated their intent to adopt, or have adopted, legislation effective in 2025. The OECD and implementing countries are expected to continue to make further revisions to their legislation and release additional guidance.",
    "new": "In December 2021, the OECD issued Pillar Two model rules, which would establish a global per-country minimum tax of 15%, and the European Union has approved a directive requiring member states to incorporate similar provisions into their respective domestic laws. The directive requires, with certain limited exceptions, the rules to initially become effective for fiscal years starting on or after December 31, 2023. Numerous countries have enacted legislation that implemented certain aspects of Pillar Two effective January 1, 2024, or adopted legislation that became effective in 2025, while additional jurisdictions may enact similar legislation in the future. In June 2025, the Group of Seven (\"G7\") released a statement announcing an understanding of a potential side-by-side system approach to the Pillar Two framework that would exclude U.S.-parented groups from certain Pillar Two provisions in recognition of existing U.S. minimum tax rules. In January 2026, the OECD issued further administrative guidance introducing a side-by-side framework under Pillar Two, largely exempting U.S.-headquartered companies from the application of Pillar Two. The OECD and implementing countries are expected to continue to make further revisions to their legislation and release additional guidance intended to adopt this side-by-side framework into law in each of the member countries.",
    "diff_ops": [
@@ -903,189 +1810,25 @@
      "guidance intended to adopt this side-by-side framework into law in each of the member countries."
     ]
    ],
-   "verified": true
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Excerpts support the addition of G7 and OECD guidance updates regarding U.S. company exemptions.",
+   "category_ok": true
   },
   {
-   "change_id": "ri6",
+   "change_id": "ri9",
    "material": true,
-   "category": "NEW_RISK",
+   "category": "ESCALATED",
    "severity": 3,
-   "headline": "Concentration risk disclosed for single bottler accounting for revenue",
-   "takeaway": "The company disclosed that a single bottler accounts for 10% of net operating revenues, introducing specific customer concentration risk.",
-   "evidence_quote": "For the year ended December 31, 2025, one bottler accounted for 10% of our net operating revenues, which are reflected in our EMEA and Asia Pacific operating segments.",
-   "evidence_side": "new",
-   "section": "risk_factors",
-   "kind": "modified",
-   "old": "We generate a significant portion of our net operating revenues by selling concentrates and syrups to independent bottling partners. As independent companies, our bottling partners, some of which are publicly traded companies, make their own business decisions that may not always align with our interests. In addition, some of our bottling partners have the right to manufacture or distribute their own products or certain products of other beverage companies. If we are unable to maintain operating and strategic alignment or agree on appropriate pricing and marketing and advertising support, or if our bottling partners are not satisfied with our brand innovation and development efforts, they may take actions that, while maximizing their own short-term profits, may be detrimental to our Company or our brands, or they may devote more of their resources to business opportunities or products other than those of the Company. Such actions could, in the long term, have an adverse effect on our profitability.",
-   "new": "We generate a significant portion of our net operating revenues by selling concentrates and syrups to independent bottling partners. For the year ended December 31, 2025, one bottler accounted for 10% of our net operating revenues, which are reflected in our EMEA and Asia Pacific operating segments. As independent companies, our bottling partners, some of which are publicly traded companies, make their own business decisions that may not always align with our interests. In addition, some of our bottling partners have the right to manufacture or distribute their own products or certain products of other beverage companies. If we are unable to maintain operating and strategic alignment or agree on appropriate pricing and marketing and advertising support, or if our bottling partners are not satisfied with our brand innovation and development efforts, they may take actions that, while maximizing their own short-term profits, may be detrimental to our Company or our brands, or they may devote more of their resources to business opportunities or products other than those of the Company. Further, actions by our bottling partners, including related to product quality, safety, marketing practices, labor relations, regulatory compliance, sustainability, or other matters could adversely affect the reputation, consumer perception, or value of our brands, even if we are not directly responsible for such actions. Such actions could, in the long term, have an adverse effect on our profitability.",
-   "diff_ops": [
-    [
-     "=",
-     "We generate a significant portion of our net operating revenues by selling concentrates and syrups to independent bottling partners."
-    ],
-    [
-     "+",
-     "For the year ended December 31, 2025, one bottler accounted for 10% of our net operating revenues, which are reflected in our EMEA and Asia Pacific operating segments."
-    ],
-    [
-     "=",
-     "As independent companies, our bottling partners, some of which are publicly traded companies, make their own business decisions that may not always align with our interests. In addition, some of our bottling partners have the right to manufacture or distribute their own products or certain products of other beverage companies. If we are unable to maintain operating and strategic alignment or agree on appropriate pricing and marketing and advertising support, or if our bottling partners are not satisfied with our brand innovation and development efforts, they may take actions that, while maximizing their own short-term profits, may be detrimental to our Company or our brands, or they may devote more of their resources to business opportunities or products other than those of the Company."
-    ],
-    [
-     "+",
-     "Further, actions by our bottling partners, including related to product quality, safety, marketing practices, labor relations, regulatory compliance, sustainability, or other matters could adversely affect the reputation, consumer perception, or value of our brands, even if we are not directly responsible for such actions."
-    ],
-    [
-     "=",
-     "Such actions could, in the long term, have an adverse effect on our profitability."
-    ]
-   ],
-   "verified": true
-  },
-  {
-   "change_id": "md45",
-   "material": true,
-   "category": "BUSINESS_UPDATE",
-   "severity": 3,
-   "headline": "Significant gains and charges reported in other income for 2025",
-   "takeaway": "The company detailed large gains from the sale of stakes in Coke Consolidated and CCEP alongside asset impairment charges in Africa and Nigeria.",
-   "evidence_quote": "The Company recognized a gain of $1,952 million related to the sale of our ownership interest in Coca-Cola Consolidated, Inc. (\"Coke Consolidated\"), an equity method investee",
-   "evidence_side": "new",
-   "section": "mdna",
-   "kind": "added",
-   "old": "",
-   "new": "In 2025, other income (loss) - net was income of $1,073 million. The Company recognized a gain of $1,952 million related to the sale of our ownership interest in Coca-Cola Consolidated, Inc. (\"Coke Consolidated\"), an equity method investee, a net gain of $409 million related to realized and unrealized gains and losses on equity securities and trading debt securities as well as realized gains and losses on available-for-sale debt securities, a gain of $331 million related to the sale of a portion of our ownership interest in CCEP, dividend income of $159 million, a gain of $102 million related to the refranchising of our bottling operations in certain territories in India and a gain of $31 million related to the substantial liquidation of a joint venture in China. The Company also recorded a charge of $1,274 million related to our bottling operations in Africa that became held for sale, a charge of $393 million related to the sale of our finished product operations in Nigeria, and other-than-temporary impairment charges of $40 million related to an equity method investee in Latin America and $25 million related to a joint venture in Latin America. Additionally, the Company recorded a charge of $36 million related to the refranchising of certain bottling operations in Ghana, and expense of $22 million related to the non-service cost components of net periodic benefit cost, which included charges of $27 million and $11 million for special termination benefits and a curtailment loss, respectively, related to non-U.S. pension activity. Other income (loss) - net also included net foreign currency exchange losses of $48 million and $60 million of costs related to our trade accounts receivable factoring program.",
-   "diff_ops": [],
-   "verified": true
-  },
-  {
-   "change_id": "md71",
-   "material": true,
-   "category": "REMOVED_RISK",
-   "severity": 3,
-   "headline": "BodyArmor trademark impairment disclosure removed from prior period",
-   "takeaway": "The detailed narrative on the prior year $760 million BodyArmor impairment was removed as the company transitioned to reporting current year results.",
-   "evidence_quote": "During the three months ended March 29, 2024, the operating results related to the trademark were lower than expected.",
-   "evidence_side": "old",
-   "section": "mdna",
-   "kind": "removed",
-   "old": "In November 2021, the Company acquired the remaining 85% ownership interest in, and now owns 100% of BA Sports Nutrition, LLC (\"BodyArmor\"), which offers a line of sports performance and hydration beverages. During 2021, in conjunction with acquiring the remaining ownership interest, we recognized a noncash gain of $834 million resulting from the remeasurement of our previously held equity interest in BodyArmor to fair value. The Company allocated $4.2 billion of the $5.6 billion purchase price to the BodyArmor trademark. During the three months ended March 29, 2024, the operating results related to the trademark were lower than expected. Therefore, the Company revised its projections of the future operating results related to the trademark, which triggered the need to update its impairment analysis. As a result, the Company concluded that the fair value of the trademark was less than its carrying value and recorded an impairment charge of $760 million. The decrease in fair value was primarily driven by the revised projections of future operating results as well as higher discount rates resulting from changes in macroeconomic conditions since the acquisition date. As of December 31, 2024, the fair value of this trademark approximates its carrying value. If the near-term operating results of this trademark do not achieve our revised financial projections, or if the macroeconomic conditions change, causing the discount rate to increase without an offsetting increase in the operating results, it is likely that we would be required to recognize an additional impairment charge. Management will continue to monitor the fair value of this trademark in future periods.",
-   "new": "",
-   "diff_ops": [],
-   "verified": true
-  },
-  {
-   "change_id": "md52",
-   "material": true,
-   "category": "BUSINESS_UPDATE",
-   "severity": 3,
-   "headline": "OECD guidance largely exempts U.S. companies from Pillar Two",
-   "takeaway": "Recent OECD guidance and G7 statements indicate that U.S.-headquartered companies like Coca-Cola are largely exempt from certain Pillar Two minimum tax provisions, reducing potential foreign tax exposure.",
-   "evidence_quote": "largely exempting U.S.-headquartered companies from the application of Pillar Two.",
-   "evidence_side": "new",
-   "section": "mdna",
-   "kind": "modified",
-   "old": "In December 2021, the OECD issued Pillar Two model rules which would establish a global per-country minimum tax of 15%, and the European Union has approved a directive requiring member states to incorporate similar provisions into their respective domestic laws. The directive requires, with certain limited exceptions, the rules to initially become effective for fiscal years starting on or after December 31, 2023. Numerous countries have enacted legislation that implemented certain aspects of Pillar Two effective January 1, 2024, while many others have indicated their intent to adopt, or have adopted, legislation effective in 2025. The OECD and implementing countries are expected to continue to make further revisions to their legislation and release additional guidance. The Company will continue to monitor developments to determine any potential impact in the countries in which we operate.",
-   "new": "In December 2021, the OECD issued Pillar Two model rules, which would establish a global per-country minimum tax of 15%, and the European Union has approved a directive requiring member states to incorporate similar provisions into their respective domestic laws. The directive requires, with certain limited exceptions, the rules to initially become effective for fiscal years starting on or after December 31, 2023. Numerous countries have enacted legislation that implemented certain aspects of Pillar Two effective January 1, 2024, or adopted legislation that became effective in 2025, while additional jurisdictions may enact similar legislation in the future. In June 2025, the G7 released a statement announcing an understanding of a potential side-by-side system approach to the Pillar Two framework that would exclude U.S.-parented groups from certain Pillar Two provisions in recognition of existing U.S. minimum tax rules. In January 2026, the OECD issued further administrative guidance introducing a side\u2010by\u2010side framework under Pillar Two, largely exempting U.S.-headquartered companies from the application of Pillar Two. The OECD and implementing countries are expected to continue to make further revisions to their legislation and release additional guidance intended to adopt this side-by-side framework into law in each of the member countries. The Company will continue to monitor developments to determine any potential impact in the countries in which we operate.",
-   "diff_ops": [
-    [
-     "=",
-     "In December 2021, the OECD issued Pillar Two model"
-    ],
-    [
-     "-",
-     "rules"
-    ],
-    [
-     "+",
-     "rules,"
-    ],
-    [
-     "=",
-     "which would establish a global per-country minimum tax of 15%, and the European Union has approved a directive requiring member states to incorporate similar provisions into their respective domestic laws. The directive requires, with certain limited exceptions, the rules to initially become effective for fiscal years starting on or after December 31, 2023. Numerous countries have enacted legislation that implemented certain aspects of Pillar Two effective January 1, 2024,"
-    ],
-    [
-     "-",
-     "while many others have indicated their intent to adopt,"
-    ],
-    [
-     "=",
-     "or"
-    ],
-    [
-     "-",
-     "have adopted,"
-    ],
-    [
-     "+",
-     "adopted"
-    ],
-    [
-     "=",
-     "legislation"
-    ],
-    [
-     "+",
-     "that became"
-    ],
-    [
-     "=",
-     "effective in"
-    ],
-    [
-     "-",
-     "2025."
-    ],
-    [
-     "+",
-     "2025, while additional jurisdictions may enact similar legislation in the future. In June 2025, the G7 released a statement announcing an understanding of a potential side-by-side system approach to the Pillar Two framework that would exclude U.S.-parented groups from certain Pillar Two provisions in recognition of existing U.S. minimum tax rules. In January 2026, the OECD issued further administrative guidance introducing a side\u2010by\u2010side framework under Pillar Two, largely exempting U.S.-headquartered companies from the application of Pillar Two."
-    ],
-    [
-     "=",
-     "The OECD and implementing countries are expected to continue to make further revisions to their legislation and release additional"
-    ],
-    [
-     "-",
-     "guidance."
-    ],
-    [
-     "+",
-     "guidance intended to adopt this side-by-side framework into law in each of the member countries."
-    ],
-    [
-     "=",
-     "The Company will continue to monitor developments to determine any potential impact in the countries in which we operate."
-    ]
-   ],
-   "verified": true
-  },
-  {
-   "change_id": "md10",
-   "material": true,
-   "category": "BUSINESS_UPDATE",
-   "severity": 3,
-   "headline": "Disclosed trademark fair value decrease and impairment risk",
-   "takeaway": "The company disclosed a $960 million fair value decrease in a trademark driven by lower growth projections, and warned of potential further impairment charges if targets are missed.",
-   "evidence_quote": "The decrease in fair value was primarily driven by the revised projections of future operating results, including a slowing of the projected long-term growth rate for the category",
-   "evidence_side": "new",
-   "section": "mdna",
-   "kind": "added",
-   "old": "",
-   "new": "$960 million. The decrease in fair value was primarily driven by the revised projections of future operating results, including a slowing of the projected long-term growth rate for the category, an intensifying competitive environment, and more focused innovation and international rollout plans. The remaining carrying value of the trademark is $2,440 million. If the near-term operating results of this trademark do not achieve our revised financial projections, or if the macroeconomic conditions change, causing the discount rate to increase without an offsetting increase in the operating results, it is likely that we would be required to recognize an additional impairment charge. Management will continue to monitor the fair value of this trademark in future periods.",
-   "diff_ops": [],
-   "verified": true
-  },
-  {
-   "change_id": "ri3",
-   "material": true,
-   "category": "NEW_RISK",
-   "severity": 2,
-   "headline": "Weight-loss drugs and SNAP funding cited as beverage risks",
-   "takeaway": "The company added specific risks regarding the impact of weight-loss drugs on consumption patterns and potential restrictions on benefit programs like SNAP.",
+   "impact": "REVENUE",
+   "headline": "Added regulatory and benefit program risks for sweetened beverages",
+   "takeaway": "The company added specific risks regarding childhood chronic disease initiatives and potential funding restrictions or exclusions of its products from SNAP and other benefit programs.",
    "evidence_quote": "changes in funding for or restrictions on the inclusion of our products in benefit programs, such as the Supplemental Nutrition Assistance Program (SNAP) in the United States;",
    "evidence_side": "new",
+   "old_quote": "",
    "section": "risk_factors",
    "kind": "modified",
+   "flags": [],
    "old": "There is concern among consumers, public health professionals and government agencies about the health problems associated with obesity and other chronic diseases. Ongoing public concern about obesity; other health-related public concerns surrounding consumption of sweetened beverages; the effects or perceived effects of the usage of weight-loss drugs on consumption patterns; potential new or increased taxes on sweetened beverages by government entities to reduce consumption or to raise revenue; potential new or increased governmental regulations on particular ingredients or additives in our beverages and packaging, or on manufacturing processes; additional governmental regulations concerning the advertising, marketing, labeling, packaging or sale of our sweetened beverages; and negative publicity resulting from actual or threatened legal actions against us or other companies in our industry relating to the marketing, labeling or sale of sweetened beverages may reduce demand for, or increase the cost of, our sweetened beverages, which could adversely affect our profitability.",
    "new": "There is ongoing concern among consumers, public health professionals and government agencies about the health problems associated with obesity and other chronic diseases. Recent activities and proposals by U.S. federal and state government agencies and initiatives have focused on potential drivers behind the rise in childhood chronic diseases. Continued governmental focus on such initiatives, as well as ongoing public concern about obesity; other health-related public concerns surrounding consumption of sweetened beverages; the effects or perceived effects of the usage of weight-loss drugs on consumption patterns; potential new or increased taxes on sweetened beverages by government entities to reduce consumption or to raise revenue; potential new or increased governmental regulations on particular ingredients or additives in our beverages and packaging, or on manufacturing processes; additional governmental regulations concerning the advertising, marketing, labeling, packaging or sale of our sweetened beverages; changes in funding for or restrictions on the inclusion of our products in benefit programs, such as the Supplemental Nutrition Assistance Program (SNAP) in the United States; and negative publicity resulting from actual or threatened legal actions against us or other companies in our industry relating to the marketing, labeling or sale of sweetened beverages may reduce demand for, or increase the cost of, our sweetened beverages, which could adversely affect our profitability.",
    "diff_ops": [
@@ -1122,19 +1865,25 @@
      "and negative publicity resulting from actual or threatened legal actions against us or other companies in our industry relating to the marketing, labeling or sale of sweetened beverages may reduce demand for, or increase the cost of, our sweetened beverages, which could adversely affect our profitability."
     ]
    ],
-   "verified": true
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Excerpts confirm new disclosures concerning childhood chronic disease initiatives and SNAP funding restrictions.",
+   "category_ok": true
   },
   {
-   "change_id": "ri4",
+   "change_id": "ri10",
    "material": true,
    "category": "ESCALATED",
-   "severity": 2,
-   "headline": "Expanded consumer preference risks to include processed foods and affordability",
-   "takeaway": "The company broadened consumer preference risk factors to explicitly cite processed foods, artificial ingredients, and spending affordability.",
-   "evidence_quote": "processed foods and ingredients and artificial ingredients; concerns regarding the perceived health effects of, or location of origin of, ingredients, raw materials or substances in our products or packaging",
+   "severity": 3,
+   "impact": "REVENUE",
+   "headline": "Coca-Cola expands consumer preference and digital disruption risk factors",
+   "takeaway": "The company added specific risks regarding processed foods, affordability, spending patterns, and AI-driven brand engagement, reflecting evolving consumer behavior and digital shopping trends.",
+   "evidence_quote": "The increasing use of data analytics, automation and artificial intelligence across digital platforms is further reshaping how consumers discover, evaluate and engage with brands.",
    "evidence_side": "new",
+   "old_quote": "",
    "section": "risk_factors",
    "kind": "modified",
+   "flags": [],
    "old": "Consumer product preferences have evolved and continue to evolve as a result of, among other things, health, wellness and nutrition considerations, including concerns regarding caloric intake associated with sweetened beverages and the perceived undesirability of artificial ingredients or processing; concerns regarding the perceived health effects of, or location of origin of, ingredients, raw materials or substances in our products or packaging, including due to the results of third-party studies (whether or not scientifically valid); shifting consumer demographics; changes in consumer tastes and needs coupled with a rapid expansion of beverage options and delivery methods; changes in consumer lifestyles; concerns regarding the environmental, social and sustainability impact of ingredient sources, the product manufacturing process and our packaging; consumer emphasis on transparency related to ingredients we use in our products and collection and recyclability of, and amount of recycled content contained in, our packaging containers and other materials; concerns about the health and welfare of animals in our dairy supply chain; and competitive product and pricing pressures. In addition, in many of our markets, shopping patterns are being affected by the digital evolution, with consumers rapidly embracing shopping by way of mobile device applications, e-commerce retailers and e-commerce websites or platforms. If we fail to address changes in consumer product and shopping preferences, do not successfully anticipate and prepare for future changes in such preferences, or are ineffective or slow in developing and implementing appropriate digital transformation initiatives, our share of sales, revenue growth and overall financial results could be negatively affected.",
    "new": "Consumer product preferences have evolved and continue to evolve as a result of, among other things, health, wellness and nutrition considerations, including concerns regarding caloric intake associated with sweetened beverages and the perceived undesirability of processed foods and ingredients and artificial ingredients; concerns regarding the perceived health effects of, or location of origin of, ingredients, raw materials or substances in our products or packaging, including due to the results of third-party studies (whether or not scientifically valid); shifting consumer demographics; changes in consumer tastes and needs coupled with a rapid expansion of beverage options and delivery methods; affordability and changes in consumer lifestyles and spending patterns; concerns regarding the environmental, social and sustainability impact of ingredient sources, the product manufacturing process and our packaging; consumer emphasis on transparency related to ingredients we use in our products and collection and recyclability of, and amount of recycled content contained in, our packaging containers and other materials; concerns about the health and welfare of animals in our dairy supply chain; and competitive product and pricing pressures. In addition, in many of our markets, shopping patterns are being affected by the digital evolution, with consumers rapidly embracing shopping by way of mobile device applications, e-commerce retailers and e-commerce websites or platforms. The increasing use of data analytics, automation and artificial intelligence across digital platforms is further reshaping how consumers discover, evaluate and engage with brands. If we fail to address changes in consumer product and shopping preferences, do not successfully anticipate and prepare for future changes in such preferences, or are ineffective or slow in developing and implementing appropriate digital transformation initiatives, our share of sales, revenue growth and overall financial results could be negatively affected.",
    "diff_ops": [
@@ -1191,65 +1940,1062 @@
      "If we fail to address changes in consumer product and shopping preferences, do not successfully anticipate and prepare for future changes in such preferences, or are ineffective or slow in developing and implementing appropriate digital transformation initiatives, our share of sales, revenue growth and overall financial results could be negatively affected."
     ]
    ],
-   "verified": true
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Excerpts show the addition of processed foods, affordability, spending patterns, and AI references.",
+   "category_ok": true
   },
   {
-   "change_id": "md88",
+   "change_id": "ri2",
    "material": true,
-   "category": "REMOVED_RISK",
-   "severity": 2,
-   "headline": "Prior year operating cash flow drivers discussion removed",
-   "takeaway": "Discussion regarding the 41% decrease in 2024 operating cash flow driven by the IRS tax deposit was removed.",
-   "evidence_quote": "Net cash provided by operating activities for the years ended December 31, 2024 and 2023 was $6,805 million and $11,599 million, respectively, a decrease of $4,794 million, or 41%.",
-   "evidence_side": "old",
-   "section": "mdna",
-   "kind": "removed",
-   "old": "Net cash provided by operating activities for the years ended December 31, 2024 and 2023 was $6,805 million and $11,599 million, respectively, a decrease of $4,794 million, or 41%. This decrease was primarily driven by the $6.0 billion IRS Tax Litigation Deposit, an unfavorable impact due to foreign currency exchange rate fluctuations, higher other tax payments, increased charitable donations, and the reduced operating cash flows resulting from the refranchising of our bottling operations. The decrease was also impacted by additional annual incentive payments in the current year due to improved business performance in the prior year. These items were partially offset by strong cash operating results, the transfer of surplus international plan assets from pension trusts to general assets of the Company, payments in the prior year resulting from the buildup of inventory to manage potential supply chain disruptions, increased dividend payments from our equity method investees, and $167 million of the $275 million milestone payment for fairlife in the prior year. Refer to Note 2 of Notes to Consolidated Financial Statements for additional information on the refranchising of our bottling operations. Refer to Note 12 of Notes to Consolidated Financial Statements for additional information on the tax litigation. Refer to Note 14 of Notes to Consolidated Financial Statements for additional information on the pension transfer. Refer to Note 17 of Notes to Consolidated Financial Statements for additional information on the milestone payment for fairlife.",
-   "new": "",
-   "diff_ops": [],
-   "verified": true
+   "category": "ESCALATED",
+   "severity": 3,
+   "impact": "MARGINS",
+   "headline": "Tariffs and supplier sourcing costs added to geopolitical risk",
+   "takeaway": "Coca-Cola updated its geopolitical risk disclosures to explicitly include tariffs that increase suppliers' sourcing costs and rolled forward operational conflict references.",
+   "evidence_quote": "new, expanded or retaliatory tariffs, including tariffs that increase suppliers' sourcing costs;",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
+   "old": "Other financial uncertainties in our major markets and unstable geopolitical conditions or events in certain markets, including international conflicts, civil unrest, acts of war, terrorism, governmental changes, or changes in international relations, could undermine global consumer confidence and reduce consumers' purchasing power, thereby reducing demand for our products. Throughout 2024, the Company faced disruption to our operations due to international conflicts, including the conflict between Russia and Ukraine and conflicts in the Middle East. Geopolitical instability has in the past led, and may in the future lead, to logistical, transportation and supply chain disruptions; business disruptions (including labor shortages); increased risk of cybersecurity incidents or other disruptions to our information systems; reduced availability and increased costs of transportation, energy, packaging, raw materials and other input costs; and heightened security risk, impacting employee safety and/or damage to infrastructure or our assets. At times, we have faced product boycotts resulting from political activism, which have reduced demand for our products. Restrictions on our ability to transfer earnings or capital across borders; price controls; limitations on profits; the negotiation of new trade agreements; new, expanded or retaliatory tariffs; import authorization requirements; and other restrictions on business activities, which have been or may be imposed or expanded as a result of political and economic instability, deterioration of economic relations between countries or otherwise, could impact our profitability. In addition, U.S. trade sanctions against countries designated by the U.S. government as state sponsors of terrorism and/or financial institutions accepting transactions for commerce within such countries could increase significantly, which could make it difficult, or even impossible, for us to continue to make sales to bottlers in such countries. The imposition of retaliatory sanctions against U.S. multinational corporations by countries that are or may become subject to U.S. trade sanctions, or the delisting of our branded products by retailers in various countries in reaction to U.S. trade sanctions or other governmental actions or policies, could also negatively affect our business.",
+   "new": "Other financial uncertainties in our major markets and unstable geopolitical conditions or events in certain markets, including international conflicts, civil unrest, acts of war, terrorism, governmental changes, or changes in international relations, could undermine global consumer confidence and reduce consumers' purchasing power, thereby reducing demand for our products. Throughout 2025, the Company faced disruption to our operations due to international conflicts. Geopolitical instability has in the past led, and may in the future lead, to logistical, transportation and supply chain disruptions; business disruptions (including labor shortages); increased risk of cybersecurity incidents or other disruptions to our information systems; reduced availability and increased costs of transportation, energy, packaging, raw materials and other input costs; and heightened security risk, impacting employee safety and/or damage to infrastructure or our assets. At times, we have faced product boycotts resulting from political activism, which have reduced demand for our products. Restrictions on our ability to transfer earnings or capital across borders; price controls; limitations on profits; the negotiation of new trade agreements; new, expanded or retaliatory tariffs, including tariffs that increase suppliers' sourcing costs; import authorization requirements; and other restrictions on business activities, which have been or may be imposed or expanded as a result of political and economic instability, deterioration of economic relations between countries or otherwise, could impact our profitability. In addition, U.S. trade sanctions against countries designated by the U.S. government as state sponsors of terrorism and/or financial institutions accepting transactions for commerce within such countries could increase significantly, which could make it difficult, or even impossible, for us to continue to make sales to bottlers in such countries. The imposition of retaliatory sanctions against U.S. multinational corporations by countries that are or may become subject to U.S. trade sanctions, or the delisting of our branded products by retailers in various countries in reaction to U.S. trade sanctions or other governmental actions or policies, could also negatively affect our business.",
+   "diff_ops": [
+    [
+     "=",
+     "Other financial uncertainties in our major markets and unstable geopolitical conditions or events in certain markets, including international conflicts, civil unrest, acts of war, terrorism, governmental changes, or changes in international relations, could undermine global consumer confidence and reduce consumers' purchasing power, thereby reducing demand for our products. Throughout"
+    ],
+    [
+     "-",
+     "2024,"
+    ],
+    [
+     "+",
+     "2025,"
+    ],
+    [
+     "=",
+     "the Company faced disruption to our operations due to international"
+    ],
+    [
+     "-",
+     "conflicts, including the conflict between Russia and Ukraine and conflicts in the Middle East."
+    ],
+    [
+     "+",
+     "conflicts."
+    ],
+    [
+     "=",
+     "Geopolitical instability has in the past led, and may in the future lead, to logistical, transportation and supply chain disruptions; business disruptions (including labor shortages); increased risk of cybersecurity incidents or other disruptions to our information systems; reduced availability and increased costs of transportation, energy, packaging, raw materials and other input costs; and heightened security risk, impacting employee safety and/or damage to infrastructure or our assets. At times, we have faced product boycotts resulting from political activism, which have reduced demand for our products. Restrictions on our ability to transfer earnings or capital across borders; price controls; limitations on profits; the negotiation of new trade agreements; new, expanded or retaliatory"
+    ],
+    [
+     "-",
+     "tariffs;"
+    ],
+    [
+     "+",
+     "tariffs, including tariffs that increase suppliers' sourcing costs;"
+    ],
+    [
+     "=",
+     "import authorization requirements; and other restrictions on business activities, which have been or may be imposed or expanded as a result of political and economic instability, deterioration of economic relations between countries or otherwise, could impact our profitability. In addition, U.S. trade sanctions against countries designated by the U.S. government as state sponsors of terrorism and/or financial institutions accepting transactions for commerce within such countries could increase significantly, which could make it difficult, or even impossible, for us to continue to make sales to bottlers in such countries. The imposition of retaliatory sanctions against U.S. multinational corporations by countries that are or may become subject to U.S. trade sanctions, or the delisting of our branded products by retailers in various countries in reaction to U.S. trade sanctions or other governmental actions or policies, could also negatively affect our business."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Tariffs increasing suppliers' sourcing costs were added to geopolitical risk and operational conflict years rolled forward.",
+   "category_ok": true
   },
   {
-   "change_id": "md83",
+   "change_id": "ri8",
    "material": true,
-   "category": "REMOVED_RISK",
-   "severity": 2,
-   "headline": "Prior year other income components discussion removed",
-   "takeaway": "The detailed breakdown of 2023 other income and gains from refranchising operations was removed.",
-   "evidence_quote": "In 2023, other income (loss) - net was income of $570 million. The Company recorded a net gain of $439 million related to the refranchising of our bottling operations in Vietnam",
-   "evidence_side": "old",
-   "section": "mdna",
-   "kind": "removed",
-   "old": "In 2023, other income (loss) - net was income of $570 million. The Company recorded a net gain of $439 million related to the refranchising of our bottling operations in Vietnam, a net gain of $289 million related to realized and unrealized gains and losses on equity securities and trading debt securities as well as realized gains and losses on available-for-sale debt securities, and dividend income of $208 million. Other income (loss) - net also included a net gain of $94 million related to the sale of our ownership interests in our equity method investees in Pakistan and Indonesia and a net loss of $17 million related to the non-service cost components of net periodic benefit cost, of which $67 million was due to pension and other postretirement benefit plan settlement losses. The Company also recorded net foreign currency exchange losses of $312 million and $83 million of costs related to our trade accounts receivable factoring program. Additionally, the Company recorded an other-than-temporary impairment charge of $39 million related to an equity method investee in Latin America and charges of $32 million related to the restructuring of our manufacturing operations in the United States.",
-   "new": "",
-   "diff_ops": [],
-   "verified": true
+   "category": "GUIDANCE_CHANGE",
+   "severity": 3,
+   "impact": "MARGINS",
+   "headline": "Inflationary input cost pressures extended into 2026",
+   "takeaway": "The company extended its expectation of ongoing inflationary pressures on input and other costs from 2025 to 2026.",
+   "evidence_quote": "We expect the inflationary pressures on certain input and other costs to continue to impact our business in 2026.",
+   "evidence_side": "new",
+   "old_quote": "We expect the inflationary pressures on certain input and other costs to continue to impact our business in 2025.",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
+   "old": "The raw materials and other supplies, including ingredients, agricultural commodities, energy, fuel, packaging materials, transportation, labor and other supply chain inputs that we use for the production and distribution of our products, are subject to price volatility and fluctuations in availability caused by many factors. These factors include changes in supply and demand; supplier capacity constraints; a deterioration of our or our bottling partners' relationships with suppliers; international conflicts; political uncertainties; acts of terrorism; governmental instability; inflation; weather conditions (including the effects of climate change); hurricanes, wildfires, floods, droughts and other natural disasters; disease or pests (including the impact of citrus greening disease on the citrus industry); agricultural uncertainty; health epidemics, pandemics or other contagious outbreaks; cattle disease outbreaks (including avian flu); labor shortages, strikes or work stoppages; changes in or the enactment of new laws and regulations; governmental actions or controls or import/export restrictions, such as new, expanded or retaliatory tariffs, sanctions, quotas or trade barriers; port congestion or delays; transport capacity constraints; cybersecurity incidents or other disruptions; or fluctuations in foreign currency exchange rates. Many of our raw materials and supplies are purchased in the open market, and the prices we pay for such items are subject to fluctuation. We expect the inflationary pressures on certain input and other costs to continue to impact our business in 2025.",
+   "new": "The raw materials and other supplies, including ingredients, agricultural commodities, energy, fuel, packaging materials, transportation, labor and other supply chain inputs used for the production and distribution of our products, are subject to price volatility and fluctuations in availability caused by many factors. These factors include changes in supply and demand; supplier capacity constraints; a deterioration of our or our bottling partners' relationships with suppliers; international conflicts; political uncertainties; acts of terrorism; governmental instability; inflation; weather conditions (including the effects of climate change); hurricanes, wildfires, floods, droughts and other natural disasters; disease or pests (including the impact of citrus greening disease on the citrus industry); agricultural uncertainty; health epidemics, pandemics or other contagious outbreaks; cattle disease outbreaks (including avian flu); labor shortages, strikes or work stoppages; changes in or the enactment of new laws and regulations; governmental actions or controls or import/export restrictions, such as new, expanded or retaliatory tariffs, including tariffs that increase suppliers' sourcing costs, sanctions, quotas or trade barriers; port congestion or delays; transport capacity constraints; cybersecurity incidents or other disruptions; or fluctuations in foreign currency exchange rates. Many of our raw materials and supplies are purchased in the open market, and the prices for such items are subject to fluctuation. We expect the inflationary pressures on certain input and other costs to continue to impact our business in 2026.",
+   "diff_ops": [
+    [
+     "=",
+     "The raw materials and other supplies, including ingredients, agricultural commodities, energy, fuel, packaging materials, transportation, labor and other supply chain inputs"
+    ],
+    [
+     "-",
+     "that we use"
+    ],
+    [
+     "+",
+     "used"
+    ],
+    [
+     "=",
+     "for the production and distribution of our products, are subject to price volatility and fluctuations in availability caused by many factors. These factors include changes in supply and demand; supplier capacity constraints; a deterioration of our or our bottling partners' relationships with suppliers; international conflicts; political uncertainties; acts of terrorism; governmental instability; inflation; weather conditions (including the effects of climate change); hurricanes, wildfires, floods, droughts and other natural disasters; disease or pests (including the impact of citrus greening disease on the citrus industry); agricultural uncertainty; health epidemics, pandemics or other contagious outbreaks; cattle disease outbreaks (including avian flu); labor shortages, strikes or work stoppages; changes in or the enactment of new laws and regulations; governmental actions or controls or import/export restrictions, such as new, expanded or retaliatory tariffs,"
+    ],
+    [
+     "+",
+     "including tariffs that increase suppliers' sourcing costs,"
+    ],
+    [
+     "=",
+     "sanctions, quotas or trade barriers; port congestion or delays; transport capacity constraints; cybersecurity incidents or other disruptions; or fluctuations in foreign currency exchange rates. Many of our raw materials and supplies are purchased in the open market, and the prices"
+    ],
+    [
+     "-",
+     "we pay"
+    ],
+    [
+     "=",
+     "for such items are subject to fluctuation. We expect the inflationary pressures on certain input and other costs to continue to impact our business in"
+    ],
+    [
+     "-",
+     "2025."
+    ],
+    [
+     "+",
+     "2026."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Inflationary input cost expectations were correctly extended from 2025 to 2026.",
+   "category_ok": true
   },
   {
-   "change_id": "md55",
+   "change_id": "md44",
+   "material": true,
+   "category": "BUSINESS_UPDATE",
+   "severity": 3,
+   "impact": "CASH_FLOW_CAPEX",
+   "headline": "Other operating charges decreased to $1.26 billion in 2025",
+   "takeaway": "The company recorded lower other operating charges in 2025 ($1,261 million versus $1,951 million in 2023), driven by BodyArmor trademark impairments and fairlife contingent consideration updates.",
+   "evidence_quote": "In 2025, the Company recorded other operating charges of $1,261 million.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "mdna",
+   "kind": "modified",
+   "flags": [
+    "numeric_guidance",
+    "date_shift"
+   ],
+   "old": "In 2023, the Company recorded other operating charges of $1,951 million. These charges consisted of $1,702 million related to the remeasurement of our contingent consideration liability to fair value in conjunction with the fairlife acquisition, $164 million related to the Company's productivity and reinvestment program and $35 million related to the discontinuation of certain manufacturing operations in Asia Pacific. In addition, other operating charges included $27 million related to the restructuring of our North America operating unit, $15 million for the amortization of noncompete agreements related to the BodyArmor acquisition and $8 million related to tax litigation expense.",
+   "new": "In 2025, the Company recorded other operating charges of $1,261 million. These charges consisted of $960 million related to the impairment of our BodyArmor trademark, $97 million related to the Company's productivity and reinvestment program, and $47 million related to the remeasurement of our contingent consideration liability to fair value in conjunction with our acquisition of fairlife in 2020, which brought the total liability to $6,173 million and was paid in March 2025. Additionally, other operating charges included $44 million related to the impairment of a trademark in Latin America, $41 million related to the impairment of a trademark and property, plant and equipment in Asia Pacific and $35 million related to an indemnification agreement entered into as a part of the refranchising of certain of our bottling operations. In addition, other operating charges included $15 million for the amortization of noncompete agreements related to the BodyArmor acquisition in 2021, $12 million of transaction costs related to our divestiture activities and $10 million related to tax litigation expense.",
+   "diff_ops": [
+    [
+     "=",
+     "In"
+    ],
+    [
+     "-",
+     "2023,"
+    ],
+    [
+     "+",
+     "2025,"
+    ],
+    [
+     "=",
+     "the Company recorded other operating charges of"
+    ],
+    [
+     "-",
+     "$1,951"
+    ],
+    [
+     "+",
+     "$1,261"
+    ],
+    [
+     "=",
+     "million. These charges consisted of"
+    ],
+    [
+     "-",
+     "$1,702"
+    ],
+    [
+     "+",
+     "$960 million related to the impairment of our BodyArmor trademark, $97 million related to the Company's productivity and reinvestment program, and $47"
+    ],
+    [
+     "=",
+     "million related to the remeasurement of our contingent consideration liability to fair value in conjunction with"
+    ],
+    [
+     "+",
+     "our acquisition of fairlife in 2020, which brought"
+    ],
+    [
+     "=",
+     "the"
+    ],
+    [
+     "-",
+     "fairlife acquisition, $164"
+    ],
+    [
+     "+",
+     "total liability to $6,173 million and was paid in March 2025. Additionally, other operating charges included $44"
+    ],
+    [
+     "=",
+     "million related to the"
+    ],
+    [
+     "-",
+     "Company's productivity"
+    ],
+    [
+     "+",
+     "impairment of a trademark in Latin America, $41 million related to the impairment of a trademark"
+    ],
+    [
+     "=",
+     "and"
+    ],
+    [
+     "-",
+     "reinvestment program"
+    ],
+    [
+     "+",
+     "property, plant and equipment in Asia Pacific"
+    ],
+    [
+     "=",
+     "and $35 million related to"
+    ],
+    [
+     "+",
+     "an indemnification agreement entered into as a part of"
+    ],
+    [
+     "=",
+     "the"
+    ],
+    [
+     "-",
+     "discontinuation"
+    ],
+    [
+     "+",
+     "refranchising"
+    ],
+    [
+     "=",
+     "of certain"
+    ],
+    [
+     "-",
+     "manufacturing operations in Asia Pacific."
+    ],
+    [
+     "+",
+     "of our bottling operations."
+    ],
+    [
+     "=",
+     "In addition, other operating charges included"
+    ],
+    [
+     "-",
+     "$27 million related to the restructuring of our North America operating unit,"
+    ],
+    [
+     "=",
+     "$15 million for the amortization of noncompete agreements related to the BodyArmor acquisition"
+    ],
+    [
+     "+",
+     "in 2021, $12 million of transaction costs related to our divestiture activities"
+    ],
+    [
+     "=",
+     "and"
+    ],
+    [
+     "-",
+     "$8"
+    ],
+    [
+     "+",
+     "$10"
+    ],
+    [
+     "=",
+     "million related to tax litigation expense."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Operating charges figures and specific drivers like BodyArmor impairments and fairlife items are directly supported by excerpts.",
+   "category_ok": true
+  },
+  {
+   "change_id": "md28",
+   "material": true,
+   "category": "BUSINESS_UPDATE",
+   "severity": 3,
+   "impact": "REVENUE",
+   "headline": "North America Volume Growth Turns Negative",
+   "takeaway": "North America unit case volume decreased 1% in 2025 compared to being even last year, reflecting declines across major beverage categories.",
+   "evidence_quote": "Unit case volume in North America decreased 1%, which included a 1% decline in Trademark Coca-Cola, a 2% decline in juice, value-added dairy and plant-based beverages and a 1% decline in sparkling flavors,",
+   "evidence_side": "new",
+   "old_quote": "Unit case volume in North America was even, which included 3% growth in juice, value-added dairy and plant-based beverages and 1% growth in both Trademark Coca-Cola and sparkling flavors,",
+   "section": "mdna",
+   "kind": "modified",
+   "flags": [
+    "numeric_guidance"
+   ],
+   "old": "Unit case volume in North America was even, which included 3% growth in juice, value-added dairy and plant-based beverages and 1% growth in both Trademark Coca-Cola and sparkling flavors, offset by a 4% decline in water, sports, coffee and tea.",
+   "new": "Unit case volume in North America decreased 1%, which included a 1% decline in Trademark Coca-Cola, a 2% decline in juice, value-added dairy and plant-based beverages and a 1% decline in sparkling flavors, partially offset by growth in energy drinks. Unit case volume in water, sports, coffee and tea was even.",
+   "diff_ops": [
+    [
+     "=",
+     "Unit case volume in North America"
+    ],
+    [
+     "-",
+     "was even,"
+    ],
+    [
+     "+",
+     "decreased 1%,"
+    ],
+    [
+     "=",
+     "which included"
+    ],
+    [
+     "-",
+     "3% growth"
+    ],
+    [
+     "+",
+     "a 1% decline in Trademark Coca-Cola, a 2% decline"
+    ],
+    [
+     "=",
+     "in juice, value-added dairy and plant-based beverages and"
+    ],
+    [
+     "+",
+     "a"
+    ],
+    [
+     "=",
+     "1%"
+    ],
+    [
+     "+",
+     "decline in sparkling flavors, partially offset by"
+    ],
+    [
+     "=",
+     "growth in"
+    ],
+    [
+     "-",
+     "both Trademark Coca-Cola and sparkling flavors, offset by a 4% decline"
+    ],
+    [
+     "+",
+     "energy drinks. Unit case volume"
+    ],
+    [
+     "=",
+     "in water, sports, coffee and"
+    ],
+    [
+     "-",
+     "tea."
+    ],
+    [
+     "+",
+     "tea was even."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "North America unit case volume change from even to a 1% decline is accurate to the excerpts.",
+   "category_ok": true
+  },
+  {
+   "change_id": "md62",
+   "material": true,
+   "category": "BUSINESS_UPDATE",
+   "severity": 3,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "Global minimum tax regulations impact effective tax rate",
+   "takeaway": "The company added disclosure that global minimum tax regulations enacted in several countries are now included in its effective tax rate.",
+   "evidence_quote": "Also included in our effective tax rate is the tax impact associated with several countries enacting global minimum tax regulations.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "mdna",
+   "kind": "modified",
+   "flags": [
+    "date_shift"
+   ],
+   "old": "Our effective tax rate reflects the tax benefits of having significant operations outside the United States, which are generally taxed at rates lower than the statutory U.S. federal tax rate. As a result of employment actions and capital investments made by the Company, certain tax jurisdictions provide income tax incentive grants, including Brazil, Costa Rica, Singapore and Eswatini. The terms of these grants expire from 2025 to 2036. We anticipate that we will be able to extend or renew the grants in these locations. The decision of whether we decide to pursue the renewal of these grants and the impact of the grants going forward is dependent on various factors. Tax incentive grants favorably impacted our income tax expense by $346 million and $332 million for the years ended December 31, 2024 and 2023, respectively. In addition, our effective tax rate reflects the benefits of having significant earnings generated in investments accounted for under the equity method.",
+   "new": "Our effective tax rate reflects the tax impact of having significant operations outside the United States, which are generally taxed at rates different than the statutory U.S. federal tax rate. As a result of employment actions and capital investments made by the Company, certain tax jurisdictions provide income tax incentive grants, including Brazil, Costa Rica, Singapore and Eswatini. The terms of these grants expire from 2031 to 2045. We anticipate that we will be able to extend or renew the grants in these locations. The decision of whether we decide to pursue the renewal of these grants and the impact of the grants going forward is dependent on various factors. Tax incentive grants favorably impacted our income tax expense by $383 million and $346 million for the years ended December 31, 2025 and 2024, respectively. In addition, our effective tax rate reflects the benefits of having significant earnings generated in investments accounted for under the equity method. Also included in our effective tax rate is the tax impact associated with several countries enacting global minimum tax regulations.",
+   "diff_ops": [
+    [
+     "=",
+     "Our effective tax rate reflects the tax"
+    ],
+    [
+     "-",
+     "benefits"
+    ],
+    [
+     "+",
+     "impact"
+    ],
+    [
+     "=",
+     "of having significant operations outside the United States, which are generally taxed at rates"
+    ],
+    [
+     "-",
+     "lower"
+    ],
+    [
+     "+",
+     "different"
+    ],
+    [
+     "=",
+     "than the statutory U.S. federal tax rate. As a result of employment actions and capital investments made by the Company, certain tax jurisdictions provide income tax incentive grants, including Brazil, Costa Rica, Singapore and Eswatini. The terms of these grants expire from"
+    ],
+    [
+     "-",
+     "2025"
+    ],
+    [
+     "+",
+     "2031"
+    ],
+    [
+     "=",
+     "to"
+    ],
+    [
+     "-",
+     "2036."
+    ],
+    [
+     "+",
+     "2045."
+    ],
+    [
+     "=",
+     "We anticipate that we will be able to extend or renew the grants in these locations. The decision of whether we decide to pursue the renewal of these grants and the impact of the grants going forward is dependent on various factors. Tax incentive grants favorably impacted our income tax expense by"
+    ],
+    [
+     "-",
+     "$346"
+    ],
+    [
+     "+",
+     "$383"
+    ],
+    [
+     "=",
+     "million and"
+    ],
+    [
+     "-",
+     "$332"
+    ],
+    [
+     "+",
+     "$346"
+    ],
+    [
+     "=",
+     "million for the years ended December 31,"
+    ],
+    [
+     "-",
+     "2024"
+    ],
+    [
+     "+",
+     "2025"
+    ],
+    [
+     "=",
+     "and"
+    ],
+    [
+     "-",
+     "2023,"
+    ],
+    [
+     "+",
+     "2024,"
+    ],
+    [
+     "=",
+     "respectively. In addition, our effective tax rate reflects the benefits of having significant earnings generated in investments accounted for under the equity method."
+    ],
+    [
+     "+",
+     "Also included in our effective tax rate is the tax impact associated with several countries enacting global minimum tax regulations."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Global minimum tax regulation impact addition and tax grant figures are directly supported by the new text.",
+   "category_ok": true
+  },
+  {
+   "change_id": "md76",
+   "material": true,
+   "category": "GUIDANCE_CHANGE",
+   "severity": 2,
+   "impact": "CASH_FLOW_CAPEX",
+   "headline": "CapEx increased to $2.11B in 2025",
+   "takeaway": "Purchases of property, plant and equipment rose from $2.06 billion to $2.11 billion.",
+   "evidence_quote": "Purchases of property, plant and equipment during the years ended December 31, 2025 and 2024 were $2,112 million and $2,064 million, respectively.",
+   "evidence_side": "new",
+   "old_quote": "Purchases of property, plant and equipment during the years ended December 31, 2024 and 2023 were $2,064 million and $1,852 million, respectively.",
+   "section": "mdna",
+   "kind": "modified",
+   "flags": [
+    "numeric_guidance",
+    "date_shift"
+   ],
+   "old": "Purchases of property, plant and equipment during the years ended December 31, 2024 and 2023 were $2,064 million and $1,852 million, respectively.",
+   "new": "Purchases of property, plant and equipment during the years ended December 31, 2025 and 2024 were $2,112 million and $2,064 million, respectively.",
+   "diff_ops": [
+    [
+     "=",
+     "Purchases of property, plant and equipment during the years ended December 31,"
+    ],
+    [
+     "+",
+     "2025 and"
+    ],
+    [
+     "=",
+     "2024"
+    ],
+    [
+     "-",
+     "and 2023"
+    ],
+    [
+     "=",
+     "were"
+    ],
+    [
+     "-",
+     "$2,064"
+    ],
+    [
+     "+",
+     "$2,112"
+    ],
+    [
+     "=",
+     "million and"
+    ],
+    [
+     "-",
+     "$1,852"
+    ],
+    [
+     "+",
+     "$2,064"
+    ],
+    [
+     "=",
+     "million, respectively."
+    ]
+   ],
+   "verified": true,
+   "check": "PARTIAL",
+   "check_reason": "Labeled guidance change, but historical capex actuals are reported rather than future guidance.",
+   "category_ok": false
+  },
+  {
+   "change_id": "md29",
    "material": true,
    "category": "BUSINESS_UPDATE",
    "severity": 2,
-   "headline": "Operating cash flow increased 9% to $7,408 million",
-   "takeaway": "Operating cash flows grew due to strong operating results, lower tax payments, and working capital changes, offset by various hedging and tax items.",
-   "evidence_quote": "Net cash provided by operating activities for the years ended December 31, 2025 and 2024 was $7,408 million and $6,805 million, respectively, an increase of $603 million, or 9%.",
+   "impact": "REVENUE",
+   "headline": "Asia Pacific volume trends show softening growth",
+   "takeaway": "Asia Pacific unit case volume was even compared to 1% growth previously, reflecting localized divergence across sub-segments.",
+   "evidence_quote": "In Asia Pacific, unit case volume was even, which included 3% growth in water, sports, coffee and tea,",
    "evidence_side": "new",
+   "old_quote": "In Asia Pacific, unit case volume increased 1%, which included 4% growth in sparkling flavors",
    "section": "mdna",
-   "kind": "added",
-   "old": "",
-   "new": "Net cash provided by operating activities for the years ended December 31, 2025 and 2024 was $7,408 million and $6,805 million, respectively, an increase of $603 million, or 9%. This increase was primarily driven by strong cash operating results, lower tax payments, the timing of changes in working capital and lower contributions to The Coca-Cola Foundation compared to the prior year. These items were partially offset by the prior year benefit of the trade accounts receivable factoring program and higher transfers of surplus non-U.S. plan assets from pension trusts to general assets of the Company in the prior year. The increase was also partially offset by unfavorable hedging activity, higher marketing payments, tax deposits related to Israel and Vietnam, and higher net interest payments.",
-   "diff_ops": [],
-   "verified": true
+   "kind": "modified",
+   "flags": [
+    "numeric_guidance"
+   ],
+   "old": "In Asia Pacific, unit case volume increased 1%, which included 4% growth in sparkling flavors and 3% growth in Trademark Coca-Cola, partially offset by a 4% decline in water, sports, coffee and tea. Unit case volume in juice, value-added dairy and plant-based beverages was even. The operating segment reported growth in unit case volume of 7% in the India and Southwest Asia operating unit and 4% in both the ASEAN and South Pacific and the Japan and South Korea operating units, partially offset by a decline of 5% in the Greater China and Mongolia operating unit.",
+   "new": "In Asia Pacific, unit case volume was even, which included 3% growth in water, sports, coffee and tea, 1% growth in Trademark Coca-Cola and growth in energy drinks, offset by a 3% decline in sparkling flavors and a 6% decline in juice, value-added dairy and plant-based beverages. The operating segment reported growth in unit case volume of 1% in the Greater China and Mongolia operating unit and growth in energy drinks, offset by a decline of 3% in the ASEAN and South Pacific operating unit. Unit case volume in both the India and Southwest Asia and the Japan and South Korea operating units was even.",
+   "diff_ops": [
+    [
+     "=",
+     "In Asia Pacific, unit case volume"
+    ],
+    [
+     "-",
+     "increased 1%,"
+    ],
+    [
+     "+",
+     "was even,"
+    ],
+    [
+     "=",
+     "which included"
+    ],
+    [
+     "-",
+     "4% growth in sparkling flavors and"
+    ],
+    [
+     "=",
+     "3% growth"
+    ],
+    [
+     "-",
+     "in Trademark Coca-Cola, partially offset by a 4% decline"
+    ],
+    [
+     "=",
+     "in water, sports, coffee and"
+    ],
+    [
+     "-",
+     "tea. Unit case volume"
+    ],
+    [
+     "+",
+     "tea, 1% growth in Trademark Coca-Cola and growth in energy drinks, offset by a 3% decline in sparkling flavors and a 6% decline"
+    ],
+    [
+     "=",
+     "in juice, value-added dairy and plant-based"
+    ],
+    [
+     "-",
+     "beverages was even."
+    ],
+    [
+     "+",
+     "beverages."
+    ],
+    [
+     "=",
+     "The operating segment reported growth in unit case volume of"
+    ],
+    [
+     "-",
+     "7%"
+    ],
+    [
+     "+",
+     "1%"
+    ],
+    [
+     "=",
+     "in"
+    ],
+    [
+     "+",
+     "the Greater China and Mongolia operating unit and growth in energy drinks, offset by a decline of 3% in the ASEAN and South Pacific operating unit. Unit case volume in both"
+    ],
+    [
+     "=",
+     "the India and Southwest Asia"
+    ],
+    [
+     "-",
+     "operating unit and 4% in both the ASEAN and South Pacific"
+    ],
+    [
+     "=",
+     "and the Japan and South Korea operating"
+    ],
+    [
+     "-",
+     "units, partially offset by a decline of 5% in the Greater China and Mongolia operating unit."
+    ],
+    [
+     "+",
+     "units was even."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Asia Pacific volume shifts from 1% growth to even are fully supported by the text.",
+   "category_ok": true
+  },
+  {
+   "change_id": "md21",
+   "material": true,
+   "category": "BUSINESS_UPDATE",
+   "severity": 2,
+   "impact": "OPERATIONS_SUPPLY",
+   "headline": "Bottling operations refranchised and finished products sold in Nigeria",
+   "takeaway": "The company executed additional bottling refranchisings in India and sold finished product operations in Nigeria.",
+   "evidence_quote": "Additionally, in October 2025, the Company sold our finished product operations in Nigeria. The impact of this sale has been included as a divestiture",
+   "evidence_side": "new",
+   "old_quote": "In January 2023, the Company refranchised our bottling operations in Vietnam.",
+   "section": "mdna",
+   "kind": "modified",
+   "flags": [
+    "date_shift"
+   ],
+   "old": "In January 2023, the Company refranchised our bottling operations in Vietnam. The impact of this refranchising has been included as a structural change in our analysis of net operating revenues on a consolidated basis as well as for the Bottling Investments and Asia Pacific operating segments. In January, February and December 2024, the Company refranchised our bottling operations in certain territories in India, and in February 2024, the Company refranchised our bottling operations in Bangladesh and the Philippines. The impact of each of these refranchisings has been included as a structural change in our analysis of net operating revenues on a consolidated basis as well as for the Bottling Investments and Asia Pacific operating segments.",
+   "new": "In January, February and December 2024, as well as May 2025, the Company refranchised our bottling operations in certain territories in India, and in February 2024, the Company refranchised our bottling operations in Bangladesh and the Philippines. The impact of each of these refranchisings has been included as a structural change in our analysis of net operating revenues on a consolidated basis as well as for the Bottling Investments and Asia Pacific operating segments. Additionally, in October 2025, the Company sold our finished product operations in Nigeria. The impact of this sale has been included as a divestiture in our analysis of net operating revenues on a consolidated basis as well as for the EMEA operating segment.",
+   "diff_ops": [
+    [
+     "-",
+     "In January 2023, the Company refranchised our bottling operations in Vietnam. The impact of this refranchising has been included as a structural change in our analysis of net operating revenues on a consolidated basis as well as for the Bottling Investments and Asia Pacific operating segments."
+    ],
+    [
+     "=",
+     "In January, February and December 2024,"
+    ],
+    [
+     "+",
+     "as well as May 2025,"
+    ],
+    [
+     "=",
+     "the Company refranchised our bottling operations in certain territories in India, and in February 2024, the Company refranchised our bottling operations in Bangladesh and the Philippines. The impact of each of these refranchisings has been included as a structural change in our analysis of net operating revenues on a consolidated basis as well as for the Bottling Investments and Asia Pacific operating segments."
+    ],
+    [
+     "+",
+     "Additionally, in October 2025, the Company sold our finished product operations in Nigeria. The impact of this sale has been included as a divestiture in our analysis of net operating revenues on a consolidated basis as well as for the EMEA operating segment."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Added refranchising details in India and the Nigeria sale are accurately captured.",
+   "category_ok": true
+  },
+  {
+   "change_id": "md26",
+   "material": true,
+   "category": "BUSINESS_UPDATE",
+   "severity": 2,
+   "impact": "REVENUE",
+   "headline": "EMEA segment replaces Latin America in discussion",
+   "takeaway": "The regional breakdown reflects EMEA segment performance instead of Latin America due to reportable segment revisions.",
+   "evidence_quote": "Unit case volume in EMEA increased 3%, which included 2% growth in Trademark Coca-Cola,",
+   "evidence_side": "new",
+   "old_quote": "In Latin America, unit case volume increased 3%, which included 5% growth in Trademark Coca-Cola",
+   "section": "mdna",
+   "kind": "modified",
+   "flags": [
+    "numeric_guidance"
+   ],
+   "old": "In Latin America, unit case volume increased 3%, which included 5% growth in Trademark Coca-Cola and 2% growth in water, sports, coffee and tea, partially offset by a 1% decline in sparkling flavors. Unit case volume in juice, value-added dairy and plant-based beverages was even. The operating segment's volume performance included 8% growth in Brazil and 2% growth in Mexico, partially offset by a decline of 12% in Argentina.",
+   "new": "Unit case volume in EMEA increased 3%, which included 2% growth in Trademark Coca-Cola, 3% growth in sparkling flavors, 2% growth in water, sports, coffee and tea as well as growth in energy drinks, partially offset by a 4% decline in juice, value-added dairy and plant-based beverages. The operating segment reported growth in unit case volume of 7% in the Eurasia and Middle East operating unit, growth of 3% in the Africa operating unit and growth in energy drinks, partially offset by a decline of 1% in the Europe operating unit.",
+   "diff_ops": [
+    [
+     "-",
+     "In Latin America, unit"
+    ],
+    [
+     "+",
+     "Unit"
+    ],
+    [
+     "=",
+     "case volume"
+    ],
+    [
+     "+",
+     "in EMEA"
+    ],
+    [
+     "=",
+     "increased 3%, which included"
+    ],
+    [
+     "-",
+     "5%"
+    ],
+    [
+     "+",
+     "2%"
+    ],
+    [
+     "=",
+     "growth in Trademark"
+    ],
+    [
+     "-",
+     "Coca-Cola and"
+    ],
+    [
+     "+",
+     "Coca-Cola, 3% growth in sparkling flavors,"
+    ],
+    [
+     "=",
+     "2% growth in water, sports, coffee and"
+    ],
+    [
+     "-",
+     "tea,"
+    ],
+    [
+     "+",
+     "tea as well as growth in energy drinks,"
+    ],
+    [
+     "=",
+     "partially offset by a"
+    ],
+    [
+     "-",
+     "1%"
+    ],
+    [
+     "+",
+     "4%"
+    ],
+    [
+     "=",
+     "decline"
+    ],
+    [
+     "-",
+     "in sparkling flavors. Unit case volume"
+    ],
+    [
+     "=",
+     "in juice, value-added dairy and plant-based"
+    ],
+    [
+     "-",
+     "beverages was even."
+    ],
+    [
+     "+",
+     "beverages."
+    ],
+    [
+     "=",
+     "The operating"
+    ],
+    [
+     "-",
+     "segment's volume performance included 8%"
+    ],
+    [
+     "+",
+     "segment reported"
+    ],
+    [
+     "=",
+     "growth in"
+    ],
+    [
+     "-",
+     "Brazil"
+    ],
+    [
+     "+",
+     "unit case volume of 7% in the Eurasia"
+    ],
+    [
+     "=",
+     "and"
+    ],
+    [
+     "-",
+     "2%"
+    ],
+    [
+     "+",
+     "Middle East operating unit, growth of 3% in the Africa operating unit and"
+    ],
+    [
+     "=",
+     "growth in"
+    ],
+    [
+     "-",
+     "Mexico,"
+    ],
+    [
+     "+",
+     "energy drinks,"
+    ],
+    [
+     "=",
+     "partially offset by a decline of"
+    ],
+    [
+     "-",
+     "12%"
+    ],
+    [
+     "+",
+     "1%"
+    ],
+    [
+     "=",
+     "in"
+    ],
+    [
+     "-",
+     "Argentina."
+    ],
+    [
+     "+",
+     "the Europe operating unit."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Excerpts clearly show a shift from Latin America to EMEA performance metrics.",
+   "category_ok": true
+  },
+  {
+   "change_id": "md15",
+   "material": true,
+   "category": "GUIDANCE_CHANGE",
+   "severity": 2,
+   "impact": "CASH_FLOW_CAPEX",
+   "headline": "Pension cost outlook updated",
+   "takeaway": "The company expects 2026 net periodic pension cost to be $87 million compared to actual 2025 cost of $121 million.",
+   "evidence_quote": "In 2025, the Company's total net periodic pension cost was $121 million. In 2026, we expect our net periodic pension cost to be approximately $87 million.",
+   "evidence_side": "new",
+   "old_quote": "In 2024, the Company's total net periodic pension cost was $45 million. In 2025, we expect our net periodic pension cost to be approximately $81 million.",
+   "section": "mdna",
+   "kind": "modified",
+   "flags": [
+    "numeric_guidance"
+   ],
+   "old": "In 2024, the Company's total net periodic pension cost was $45 million. In 2025, we expect our net periodic pension cost to be approximately $81 million. The increase in net periodic pension cost is primarily due to a lower expected return on assets resulting from a transfer of $523 million of surplus international plan assets from pension trusts to general assets of the Company in 2024.",
+   "new": "In 2025, the Company's total net periodic pension cost was $121 million. In 2026, we expect our net periodic pension cost to be approximately $87 million. The decrease in net periodic pension cost is primarily due to special termination benefits and curtailment charges in 2025.",
+   "diff_ops": [
+    [
+     "=",
+     "In"
+    ],
+    [
+     "-",
+     "2024,"
+    ],
+    [
+     "+",
+     "2025,"
+    ],
+    [
+     "=",
+     "the Company's total net periodic pension cost was"
+    ],
+    [
+     "-",
+     "$45"
+    ],
+    [
+     "+",
+     "$121"
+    ],
+    [
+     "=",
+     "million. In"
+    ],
+    [
+     "-",
+     "2025,"
+    ],
+    [
+     "+",
+     "2026,"
+    ],
+    [
+     "=",
+     "we expect our net periodic pension cost to be approximately"
+    ],
+    [
+     "-",
+     "$81"
+    ],
+    [
+     "+",
+     "$87"
+    ],
+    [
+     "=",
+     "million. The"
+    ],
+    [
+     "-",
+     "increase"
+    ],
+    [
+     "+",
+     "decrease"
+    ],
+    [
+     "=",
+     "in net periodic pension cost is primarily due to"
+    ],
+    [
+     "-",
+     "a lower expected return on assets resulting from a transfer of $523 million of surplus international plan assets from pension trusts to general assets of the Company"
+    ],
+    [
+     "+",
+     "special termination benefits and curtailment charges"
+    ],
+    [
+     "=",
+     "in"
+    ],
+    [
+     "-",
+     "2024."
+    ],
+    [
+     "+",
+     "2025."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "The figures for 2025 actual cost ($121M) and 2026 expected cost ($87M) match the excerpts.",
+   "category_ok": true
   }
  ],
- "generated_at": "2026-12-01 21:12:04 UTC",
+ "complete": true,
+ "tokens": {
+  "input": 42807,
+  "output": 6923,
+  "llm_calls": 10
+ },
+ "generated_at": "2026-12-01 21:56:12 UTC",
  "trace": [
   {
    "agent": "Fetcher",
    "action": "Resolve ticker to SEC CIK",
    "status": "ok",
-   "started": 1796159512.6420927,
-   "ms": 28,
+   "started": 1796162150.4918811,
+   "ms": 30,
    "detail": "COCA COLA CO (CIK 0000021344)",
    "meta": {},
    "t_offset_ms": 0
@@ -1258,112 +3004,202 @@
    "agent": "Fetcher",
    "action": "Locate the two latest 10-K filings",
    "status": "ok",
-   "started": 1796159512.6708834,
-   "ms": 5,
+   "started": 1796162150.5222988,
+   "ms": 4,
    "detail": "10-K filed 2026-02-20 vs 10-K filed 2025-02-20",
    "meta": {},
-   "t_offset_ms": 28
+   "t_offset_ms": 30
   },
   {
    "agent": "Fetcher",
    "action": "Download filings from EDGAR (rate-limited, cached)",
    "status": "ok",
-   "started": 1796159512.675962,
-   "ms": 29,
+   "started": 1796162150.5263958,
+   "ms": 33,
    "detail": "3670 KB + 3838 KB",
    "meta": {},
-   "t_offset_ms": 33
+   "t_offset_ms": 34
   },
   {
    "agent": "Extractor",
    "action": "Isolate Item 1A Risk Factors and Item 7 MD&A",
    "status": "ok",
-   "started": 1796159512.7058132,
-   "ms": 6626,
+   "started": 1796162150.5600402,
+   "ms": 6060,
    "detail": "Risk Factors 104->105 paragraphs, MD&A 211->205 paragraphs",
    "meta": {},
-   "t_offset_ms": 63
+   "t_offset_ms": 68
   },
   {
    "agent": "Differ",
-   "action": "Align paragraphs year over year (fuzzy similarity matrix)",
+   "action": "Align paragraphs, find edits incl. small high-signal ones",
    "status": "ok",
-   "started": 1796159519.3327606,
-   "ms": 375,
-   "detail": "Risk Factors: +2 / -1 / ~7; MD&A: +15 / -21 / ~53; top 22 sent to Analyst",
+   "started": 1796162156.6206696,
+   "ms": 1375,
+   "detail": "Risk Factors: +2 / -1 / ~19; MD&A: +17 / -23 / ~75; top 42 sent to Analyst (17 via high-signal triggers)",
    "meta": {},
-   "t_offset_ms": 6690
+   "t_offset_ms": 6128
   },
   {
    "agent": "Analyst",
-   "action": "Classify 22 changes with Gemini (structured JSON)",
+   "action": "Classify 42 changes with Gemini (structured JSON)",
    "status": "ok",
-   "started": 1796159519.7087047,
-   "ms": 4750,
-   "detail": "22 raw findings from 4 batches; models: gemini-3.5-flash-lite x4",
+   "started": 1796162157.9967492,
+   "ms": 6097,
+   "detail": "42 raw findings from 7 batches; models: gemini-3.5-flash-lite x7; 38,439 tokens",
    "meta": {},
-   "t_offset_ms": 7066
+   "t_offset_ms": 7505
   },
   {
    "agent": "Analyst",
-   "action": "batch ri9..ri2: 6 findings via gemini-3.5-flash-lite",
+   "action": "batch ri5..ri12: 6 findings",
    "status": "ok",
-   "started": 1796159522.8166163,
+   "started": 1796162160.2397225,
    "ms": 0,
    "detail": "",
    "meta": {},
-   "t_offset_ms": 10174
+   "t_offset_ms": 9748
   },
   {
    "agent": "Analyst",
-   "action": "batch ri6..md45: 6 findings via gemini-3.5-flash-lite",
+   "action": "batch ri11..ri9: 6 findings",
    "status": "ok",
-   "started": 1796159522.8760602,
+   "started": 1796162161.108056,
    "ms": 0,
    "detail": "",
    "meta": {},
-   "t_offset_ms": 10234
+   "t_offset_ms": 10616
   },
   {
    "agent": "Analyst",
-   "action": "batch md71..md35: 6 findings via gemini-3.5-flash-lite",
+   "action": "batch ri6..ri8: 6 findings",
    "status": "ok",
-   "started": 1796159522.8844242,
+   "started": 1796162161.1715689,
    "ms": 0,
    "detail": "",
    "meta": {},
-   "t_offset_ms": 10242
+   "t_offset_ms": 10679
   },
   {
    "agent": "Analyst",
-   "action": "batch md52..md55: 4 findings via gemini-3.5-flash-lite",
+   "action": "batch ri3..md68: 6 findings",
    "status": "ok",
-   "started": 1796159524.4441485,
+   "started": 1796162162.3651047,
    "ms": 0,
    "detail": "",
    "meta": {},
-   "t_offset_ms": 11802
+   "t_offset_ms": 11873
+  },
+  {
+   "agent": "Analyst",
+   "action": "batch md58..md75: 6 findings",
+   "status": "ok",
+   "started": 1796162163.4048274,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 12913
+  },
+  {
+   "agent": "Analyst",
+   "action": "batch md29..md46: 6 findings",
+   "status": "ok",
+   "started": 1796162163.535657,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 13043
+  },
+  {
+   "agent": "Analyst",
+   "action": "batch md51..md53: 6 findings",
+   "status": "ok",
+   "started": 1796162164.0862436,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 13594
   },
   {
    "agent": "Verifier",
    "action": "Ground every claim in verbatim filing text",
    "status": "ok",
-   "started": 1796159524.4596574,
-   "ms": 26,
-   "detail": "kept 16 of 22; dropped 6 (immaterial (analyst): 6)",
+   "started": 1796162164.093863,
+   "ms": 15,
+   "detail": "kept 18 of 42; dropped 24 (immaterial (analyst): 24)",
    "meta": {},
-   "t_offset_ms": 11817
+   "t_offset_ms": 13602
+  },
+  {
+   "agent": "Checker",
+   "action": "Second Gemini pass: does the evidence support each takeaway?",
+   "status": "ok",
+   "started": 1796162164.1093647,
+   "ms": 8335,
+   "detail": "supported 17, partly 1, unsupported 0 (dropped)",
+   "meta": {},
+   "t_offset_ms": 13617
+  },
+  {
+   "agent": "Checker",
+   "action": "gemini-3.5-flash-lite returned 429, retrying in 1.5s",
+   "status": "ok",
+   "started": 1796162164.9678988,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 14476
+  },
+  {
+   "agent": "Checker",
+   "action": "checked 2 takeaways via gemini-3.5-flash-lite",
+   "status": "ok",
+   "started": 1796162165.54258,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 15050
+  },
+  {
+   "agent": "Checker",
+   "action": "checked 8 takeaways via gemini-3.5-flash-lite",
+   "status": "ok",
+   "started": 1796162166.5042775,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 16012
+  },
+  {
+   "agent": "Checker",
+   "action": "gemini-3.5-flash-lite returned 429, retrying in 3.0s",
+   "status": "ok",
+   "started": 1796162167.1729674,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 16681
+  },
+  {
+   "agent": "Checker",
+   "action": "checked 8 takeaways via gemini-3.5-flash-lite",
+   "status": "ok",
+   "started": 1796162172.4400687,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 21948
   },
   {
    "agent": "Reporter",
    "action": "Assemble report and cache it",
    "status": "ok",
-   "started": 1796159524.485886,
+   "started": 1796162172.4448216,
    "ms": 0,
-   "detail": "16 verified findings",
+   "detail": "18 findings",
    "meta": {},
-   "t_offset_ms": 11843
+   "t_offset_ms": 21953
   }
  ],
- "elapsed_s": 11.8
+ "elapsed_s": 22.0
 }
