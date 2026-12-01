@@ -137,7 +137,7 @@ def run(ticker: str, job: dict) -> dict:
             ev.detail += f"; {an_stats['unreviewed']} candidate(s) unreviewed, shown in coverage"
     report["analyst_stats"] = an_stats
 
-    with tr.step("Verifier", "Ground every claim in verbatim filing text") as ev:
+    with tr.step("Verifier", "Check each quote is in the changed filing text") as ev:
         kept, v_stats = verifier.verify(raw, {c.id: c for c in all_changes})
         ev.detail = f"kept {v_stats['kept']} of {v_stats['checked']}; dropped {v_stats['dropped']}"
         if v_stats["dropped_by_reason"]:

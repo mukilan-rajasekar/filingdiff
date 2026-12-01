@@ -3413,7 +3413,7 @@
   },
   {
    "agent": "Verifier",
-   "action": "Ground every claim in verbatim filing text",
+   "action": "Check each quote is in the changed filing text",
    "status": "ok",
    "started": 1796162627.6661277,
    "ms": 21,

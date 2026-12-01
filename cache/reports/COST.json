@@ -1,0 +1,1747 @@
+{
+ "ticker": "COST",
+ "version": 2,
+ "company": "COSTCO WHOLESALE CORP /NEW",
+ "cik": "0000909832",
+ "filings": {
+  "new": {
+   "form": "10-K",
+   "accession": "0000909832-26-000093",
+   "filing_date": "2026-10-07",
+   "report_date": "2026-08-30",
+   "primary_doc": "cost-20260830.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm"
+  },
+  "old": {
+   "form": "10-K",
+   "accession": "0000909832-25-000101",
+   "filing_date": "2025-10-08",
+   "report_date": "2025-08-31",
+   "primary_doc": "cost-20250831.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000101/cost-20250831.htm"
+  }
+ },
+ "sections_unavailable": [],
+ "diff_stats": {
+  "risk_factors": {
+   "old_paragraphs": 77,
+   "new_paragraphs": 70,
+   "unchanged": 48,
+   "modified": 22,
+   "added": 0,
+   "removed": 7,
+   "flagged_small_edits": 0,
+   "section_found": true,
+   "candidates_sent": 29
+  },
+  "mdna": {
+   "old_paragraphs": 55,
+   "new_paragraphs": 58,
+   "unchanged": 22,
+   "modified": 28,
+   "added": 8,
+   "removed": 5,
+   "flagged_small_edits": 4,
+   "section_found": true,
+   "candidates_sent": 13
+  }
+ },
+ "candidates": [
+  {
+   "id": "ri21",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 164.0,
+   "flags": [],
+   "preview": "We are committed to doing what is right for the business, our members, employees, and shareholders over the long-term. Costco has set public targets and disclos"
+  },
+  {
+   "id": "ri10",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 163.2,
+   "flags": [],
+   "preview": "The retail business is highly competitive. We compete for members, employees, sites, products and services, and in other important respects with a wide range of"
+  },
+  {
+   "id": "ri4",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 136.0,
+   "flags": [],
+   "preview": "IT systems play a crucial role in conducting our business. These systems are utilized to, among other things, process a very high volume of transactions, conduc"
+  },
+  {
+   "id": "ri5",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 129.2,
+   "flags": [],
+   "preview": "Increased security threats and more sophisticated cyber misconduct pose a risk to our systems, networks, products and services. We rely upon IT systems and netw"
+  },
+  {
+   "id": "ri6",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 129.1,
+   "flags": [],
+   "preview": "The potential impacts of a cybersecurity attack include reputational damage, litigation, government enforcement actions, penalties, disruption to systems and op"
+  },
+  {
+   "id": "ri14",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 105.3,
+   "flags": [],
+   "preview": "The emergence, severity, magnitude, and duration of global or regional health crises are uncertain and difficult to predict. A pandemic could affect certain bus"
+  },
+  {
+   "id": "ri18",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 37.0,
+   "flags": [],
+   "preview": "Accounting principles and related pronouncements, implementation guidelines, and interpretations we apply to a wide range of matters that are relevant to our bu"
+  },
+  {
+   "id": "ri3",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 31.0,
+   "flags": [],
+   "preview": "Membership loyalty and growth are essential to our business. The extent to which we achieve growth in our membership base, increase the penetration of Executive"
+  },
+  {
+   "id": "ri29",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 28.0,
+   "flags": [],
+   "preview": "Changes in rules or interpretation or changes in underlying assumptions, estimates or judgments by our management could significantly change our reported or exp"
+  },
+  {
+   "id": "ri17",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 21.6,
+   "flags": [],
+   "preview": "At the end of 2026, we operated 292 warehouses outside of the U.S. (31% of all warehouse locations), and we plan to continue expanding our international operati"
+  },
+  {
+   "id": "ri26",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 17.6,
+   "flags": [],
+   "preview": "\u2022Unknown consequences on our business performance and initiatives stemming from the substantial investment of time and other resources to the pandemic response;"
+  },
+  {
+   "id": "ri20",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 14.0,
+   "flags": [],
+   "preview": "We are subject to a variety of taxes and tax collection and remittance obligations related to federal, state, and foreign jurisdictions. At any point in time, w"
+  },
+  {
+   "id": "ri9",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 11.0,
+   "flags": [],
+   "preview": "Our success depends on the continued contributions of our employees, including members of our senior management and other key operations, IT, merchandising, and"
+  },
+  {
+   "id": "ri15",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 10.8,
+   "flags": [],
+   "preview": "We are subject to a wide and growing array of federal, state, local, and international laws and regulations relating to (among other things), product and food s"
+  },
+  {
+   "id": "ri27",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 10.4,
+   "flags": [],
+   "preview": "\u2022The long-term impact of the pandemic on our business, including consumer behaviors; and"
+  },
+  {
+   "id": "ri25",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 9.7,
+   "flags": [],
+   "preview": "\u2022Changes in labor markets affecting us and our suppliers;"
+  },
+  {
+   "id": "ri24",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 9.6,
+   "flags": [],
+   "preview": "\u2022Evolving macroeconomic factors, including general economic uncertainty, unemployment rates, and recessionary pressures;"
+  },
+  {
+   "id": "ri13",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 9.0,
+   "flags": [],
+   "preview": "Our suppliers (and those they depend upon for materials and services) are subject to risks, including labor disputes, union organizing activities, human rights "
+  },
+  {
+   "id": "ri12",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 8.5,
+   "flags": [],
+   "preview": "Suppliers may be unable to timely provide us with quality merchandise at competitive prices or may fail to adhere to our high standards, resulting in adverse ef"
+  },
+  {
+   "id": "ri8",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 8.1,
+   "flags": [],
+   "preview": "If our merchandise, including food and prepared food products for human consumption, drugs, children's products, pet products, and durable goods, do not meet or"
+  },
+  {
+   "id": "ri2",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 8.0,
+   "flags": [],
+   "preview": "Our failure to maintain membership growth, loyalty, brand recognition, and our culture could adversely affect our results of operations."
+  },
+  {
+   "id": "ri28",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 7.2,
+   "flags": [],
+   "preview": "\u2022Disruption and volatility within the financial and credit markets."
+  },
+  {
+   "id": "ri16",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 7.0,
+   "flags": [],
+   "preview": "We are subject to risks associated with the legislative, judicial, accounting, regulatory, political and economic factors specific to the places where we operat"
+  },
+  {
+   "id": "ri7",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 6.0,
+   "flags": [],
+   "preview": "We must comply with evolving payment card association and network operating rules, including data security rules, certification requirements, and rules governin"
+  },
+  {
+   "id": "ri23",
+   "section": "risk_factors",
+   "kind": "removed",
+   "score": 4.8,
+   "flags": [],
+   "preview": "\u2022The severity and duration of pandemics;"
+  },
+  {
+   "id": "ri1",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 4.0,
+   "flags": [],
+   "preview": "Our financial and operational performance is highly dependent on our U.S. and Canadian operations, which comprised 86% and 83% of net sales and operating income"
+  },
+  {
+   "id": "ri11",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 4.0,
+   "flags": [],
+   "preview": "Inflationary factors, such as increases in merchandise costs, may adversely affect our business, financial condition and results of operations. We may not be ab"
+  },
+  {
+   "id": "ri19",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 4.0,
+   "flags": [],
+   "preview": "Section 404 of the Sarbanes-Oxley Act of 2002 requires management assessments of the effectiveness of internal control over financial reporting and disclosure c"
+  },
+  {
+   "id": "ri22",
+   "section": "risk_factors",
+   "kind": "modified",
+   "score": 4.0,
+   "flags": [],
+   "preview": "Our operations require the treatment and disposal of wastewater, stormwater, and agricultural and food processing wastes, the use and maintenance of refrigerati"
+  },
+  {
+   "id": "md19",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 220.0,
+   "flags": [],
+   "preview": "Gross margin percentage decreased three basis points. Excluding the impact of gasoline price inflation on net sales, gross margin percentage was 11.22%, an incr"
+  },
+  {
+   "id": "md32",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 157.4,
+   "flags": [
+    "date_shift"
+   ],
+   "preview": "Cash dividends declared in 2026 totaled $2,458, $5.54 per share, as compared to $2,183, $4.92 per share, in 2025. In April 2026, the Board of Directors increase"
+  },
+  {
+   "id": "md4",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 139.0,
+   "flags": [
+    "date_shift"
+   ],
+   "preview": "Our fiscal year ends on the Sunday closest to August 31. References to 2026, 2025, and 2024 relate to the 52-week fiscal years ended August 30, 2026, August 31,"
+  },
+  {
+   "id": "md12",
+   "section": "mdna",
+   "kind": "added",
+   "score": 136.0,
+   "flags": [],
+   "preview": "We applied the gain contingency model, in accordance with Accounting Standards Codification (ASC) 450-30, \"Gain Contingencies,\" recognizing recoveries in our co"
+  },
+  {
+   "id": "md34",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 136.0,
+   "flags": [],
+   "preview": "We maintain bank credit facilities for working capital and general corporate purposes. At August 30, 2026, we had borrowing capacity under these facilities of $"
+  },
+  {
+   "id": "md29",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 123.0,
+   "flags": [
+    "numeric_guidance"
+   ],
+   "preview": "Our primary requirements for capital are acquiring land, buildings, and equipment for new and remodeled warehouses, information systems, and manufacturing and d"
+  },
+  {
+   "id": "md28",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 121.0,
+   "flags": [
+    "date_shift"
+   ],
+   "preview": "Net cash used in investing activities totaled $6,378 in 2026, compared to $5,311 in 2025, and is primarily related to capital expenditures. Net cash from invest"
+  },
+  {
+   "id": "md33",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 121.0,
+   "flags": [
+    "numeric_guidance"
+   ],
+   "preview": "On January 19, 2023, the Board of Directors authorized a share repurchase program in the amount of $4,000, which expires in January 2027. During 2026 and 2025, "
+  },
+  {
+   "id": "md35",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 121.0,
+   "flags": [
+    "numeric_guidance"
+   ],
+   "preview": "We have letter of credit facilities, for commercial and standby letters of credit, totaling $232. The outstanding commitments under these facilities at the end "
+  },
+  {
+   "id": "md39",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 111.5,
+   "flags": [],
+   "preview": "Gross margin on a segment basis, when expressed as a percentage of the segment's own sales and excluding the impact of changes in gasoline prices on net sales ("
+  },
+  {
+   "id": "md25",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 108.8,
+   "flags": [],
+   "preview": "The effective tax rate for 2026 was favorably impacted by net discrete tax benefits of $83 and $72 related to research and development credits and stock compens"
+  },
+  {
+   "id": "md11",
+   "section": "mdna",
+   "kind": "added",
+   "score": 107.1,
+   "flags": [],
+   "preview": "Beginning in February 2025, the United States imposed tariffs under the International Emergency Economic Powers Act (IEEPA) on certain goods, materials, and pro"
+  },
+  {
+   "id": "md22",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 107.1,
+   "flags": [],
+   "preview": "SG&A expenses as a percentage of net sales decreased 10 basis points compared to 2025. SG&A expenses as a percentage of net sales excluding the impact of gasoli"
+  }
+ ],
+ "not_sent": [
+  {
+   "id": "md31",
+   "section": "mdna",
+   "kind": "added",
+   "score": 104.5,
+   "flags": [],
+   "preview": "Proceeds from long-term debt in 2026 included three series of Guaranteed Senior Notes totaling approximately $500, at fixed interest rates ranging from 2.620% to 3.680%, issued by our Japan subsidiary"
+  },
+  {
+   "id": "md20",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 83.7,
+   "flags": [],
+   "preview": "The gross margin in core merchandise categories when expressed as a percentage of their own sales increased 15 basis points. The increase was across all categories. Gross margin in warehouse ancillary"
+  },
+  {
+   "id": "md1",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 81.0,
+   "flags": [],
+   "preview": "We believe that the most important driver of our profitability is increasing net sales, particularly comparable sales. Net sales includes our core merchandise categories (foods and sundries, non-foods"
+  },
+  {
+   "id": "md41",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 76.2,
+   "flags": [],
+   "preview": "Repayments of long-term debt in 2025 totaled $103, as compared to $1,077 in 2024. Repayments in 2024 included the $1,000 outstanding principal balance on our 2.750% Senior Notes. There were no proceed"
+  },
+  {
+   "id": "md27",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 63.0,
+   "flags": [],
+   "preview": "Our cash flow provided by operations is primarily from net sales and membership fees. Cash flow used in operations generally consists of payments to merchandise suppliers, warehouse operating costs, i"
+  },
+  {
+   "id": "md38",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 53.6,
+   "flags": [],
+   "preview": "Membership fee revenue increased 10% in 2025, driven by new member sign-ups and membership fee increases. At the end of 2025, our member renewal rates were 92.3% in the U.S. and Canada and 89.8% world"
+  },
+  {
+   "id": "md17",
+   "section": "mdna",
+   "kind": "added",
+   "score": 38.0,
+   "flags": [],
+   "preview": "Membership fee revenue increased 11% in 2026, driven by new member sign-ups, membership fee increases, and upgrades to Executive memberships. At the end of 2026, member renewal rates were 92.3% in the"
+  },
+  {
+   "id": "md6",
+   "section": "mdna",
+   "kind": "added",
+   "score": 37.8,
+   "flags": [],
+   "preview": "\u2022Higher gasoline prices positively impacted net sales by $3,501, or 130 basis points, and changes in foreign currencies positively impacted net sales by $1,332, or 49 basis points;"
+  },
+  {
+   "id": "md21",
+   "section": "mdna",
+   "kind": "added",
+   "score": 31.1,
+   "flags": [],
+   "preview": "Changes in foreign currencies relative to the U.S. dollar positively impacted gross margin by $137, attributable to our Other International and Canadian operations."
+  },
+  {
+   "id": "md24",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 31.1,
+   "flags": [],
+   "preview": "The increase in interest income in 2026 was due to higher cash balances, partially offset by lower interest rates. Foreign-currency transaction gains, net, include revaluation or settlement of monetar"
+  },
+  {
+   "id": "md37",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 29.6,
+   "flags": [],
+   "preview": "\u2022Net income increased 10% to $8,099, or $18.21 per diluted share compared to $7,367, or $16.56 per diluted share in 2024. Foreign-exchange rates had a negative impact on net income of $97, $0.22 per d"
+  },
+  {
+   "id": "md2",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 20.2,
+   "flags": [],
+   "preview": "Our philosophy is to provide our members with quality goods and services at competitive prices. We do not focus in the short-term on maximizing prices charged, but instead seek to maintain what we bel"
+  },
+  {
+   "id": "md10",
+   "section": "mdna",
+   "kind": "added",
+   "score": 20.0,
+   "flags": [],
+   "preview": "\u2022Net income increased 14% to $9,226, $20.76 per diluted share, compared to $8,099, $18.21 per diluted share in 2025; and"
+  },
+  {
+   "id": "md14",
+   "section": "mdna",
+   "kind": "added",
+   "score": 19.0,
+   "flags": [],
+   "preview": "Digitally-enabled comparable sales increased 21% during 2026, both as reported and excluding the impact of changes in foreign currencies."
+  },
+  {
+   "id": "md30",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 18.9,
+   "flags": [],
+   "preview": "Net cash used in financing activities totaled $3,355 in 2026, compared to $3,775 in 2025. Cash flow used in financing activities primarily related to the payment of dividends, repurchases of common st"
+  },
+  {
+   "id": "md40",
+   "section": "mdna",
+   "kind": "removed",
+   "score": 15.2,
+   "flags": [],
+   "preview": "The effective tax rate for 2025 was favorably impacted by discrete tax benefits of $100 related to stock compensation."
+  },
+  {
+   "id": "md23",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 15.0,
+   "flags": [],
+   "preview": "Interest expense is primarily related to Senior Notes and financing leases. For more information on our debt arrangements, refer to the consolidated financial statements included in Item 8 of this Rep"
+  },
+  {
+   "id": "md8",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 14.9,
+   "flags": [],
+   "preview": "\u2022Gross margin percentage decreased three basis points; it increased 10 basis points excluding the impact of gasoline price inflation;"
+  },
+  {
+   "id": "md9",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 13.5,
+   "flags": [],
+   "preview": "\u2022SG&A expenses as a percentage of net sales decreased 10 basis points; it increased one basis point excluding the impact of gasoline price inflation;"
+  },
+  {
+   "id": "md7",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 10.0,
+   "flags": [],
+   "preview": "\u2022Membership fee revenue increased 11% to $5,907, driven by new member sign-ups, membership fee increases, and upgrades to Executive membership;"
+  },
+  {
+   "id": "md3",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 9.0,
+   "flags": [],
+   "preview": "Our operating models are generally the same across our U.S., Canadian, and Other International operating segments (see Note 11 to the consolidated financial statements included in Item 8 of this Repor"
+  },
+  {
+   "id": "md13",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 9.0,
+   "flags": [],
+   "preview": "Net sales increased $27,335 or 10% during 2026. The improvement was primarily attributable to an increase in comparable sales of $22,457 or 8%. Comparable sales were positively impacted by increases o"
+  },
+  {
+   "id": "md16",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 9.0,
+   "flags": [],
+   "preview": "Higher gasoline prices positively impacted net sales by $3,501, or 130 basis points, with a 12% increase in the average price per gallon. The volume of gasoline sold increased 7%, positively impacting"
+  },
+  {
+   "id": "md5",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 8.0,
+   "flags": [],
+   "preview": "\u2022We opened 28 new warehouses, including three relocations, for a total of 25 net new warehouses: 18 in the U.S., five in our Canadian segment, and two in our Other International segment, compared to 2"
+  },
+  {
+   "id": "md15",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 7.0,
+   "flags": [],
+   "preview": "Sales increased $17,136 or 8% in core merchandise categories, increasing in all categories. Sales in warehouse ancillary and other businesses increased $10,199, or 20%, led by gasoline and pharmacy."
+  },
+  {
+   "id": "md36",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 6.8,
+   "flags": [],
+   "preview": "Claims for employee health-care benefits, workers' compensation, general liability, property damage, directors' and officers' liability, vehicle liability, inventory loss, and other exposures are fund"
+  },
+  {
+   "id": "md18",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 5.0,
+   "flags": [],
+   "preview": "As previously reported, we increased annual membership fees in the U.S. and Canada, effective September 1, 2024. We account for membership fee revenue on a deferred basis, recognized ratably over the "
+  },
+  {
+   "id": "md26",
+   "section": "mdna",
+   "kind": "modified",
+   "score": 5.0,
+   "flags": [],
+   "preview": "The Organization of Economic Cooperation and Development (OECD) introduced a framework to implement a global minimum corporate tax of 15% (referred to as Pillar 2), which was effective for fiscal 2025"
+  }
+ ],
+ "analyst_stats": {
+  "batches": 7,
+  "failed_batches": 0,
+  "models": {
+   "gemini-3.5-flash-lite": 7
+  },
+  "retried_missing": 0,
+  "unreviewed": 0,
+  "unreviewed_ids": [],
+  "input_tokens": 20906,
+  "output_tokens": 5259,
+  "llm_calls": 7
+ },
+ "verifier_stats": {
+  "checked": 42,
+  "kept": 11,
+  "dropped": 31,
+  "dropped_by_reason": {
+   "immaterial (analyst)": 31
+  },
+  "side_corrected": 0,
+  "dropped_items": []
+ },
+ "checker_stats": {
+  "checked": 11,
+  "supported": 11,
+  "partial": 0,
+  "unsupported": 0,
+  "unchecked": 0,
+  "category_flags": 2,
+  "input_tokens": 5351,
+  "output_tokens": 658,
+  "llm_calls": 2,
+  "dropped_items": []
+ },
+ "findings": [
+  {
+   "change_id": "md19",
+   "material": true,
+   "category": "BUSINESS_UPDATE",
+   "severity": 3,
+   "impact": "MARGINS",
+   "headline": "Gross margin drivers shift from core merchandise to ancillary businesses",
+   "takeaway": "Costco reported a change in gross margin performance driven by ancillary businesses rather than core categories, alongside shifts in gasoline pricing dynamics and tariff refunds.",
+   "evidence_quote": "Gross margin percentage decreased three basis points. Excluding the impact of gasoline price inflation on net sales, gross margin percentage was 11.22%, an increase of 10 basis points.",
+   "evidence_side": "new",
+   "old_quote": "Gross margin percentage increased 20 basis points. Excluding the impact of gasoline price deflation on net sales, gross margin percentage was 11.03%, an increase of 11 basis points.",
+   "section": "mdna",
+   "kind": "modified",
+   "flags": [],
+   "old": "Gross margin percentage increased 20 basis points. Excluding the impact of gasoline price deflation on net sales, gross margin percentage was 11.03%, an increase of 11 basis points. This increase was positively impacted by 19 basis points in our core merchandise categories, primarily due to fresh foods and our co-branded credit card program. Gross margin percentage was negatively impacted by seven basis points due to a LIFO charge in 2025 for higher merchandise costs and one basis point in warehouse ancillary and other businesses. Changes in foreign currencies relative to the U.S. dollar negatively impacted gross margin by approximately $224, attributable to our Other International and Canadian operations.",
+   "new": "Gross margin percentage decreased three basis points. Excluding the impact of gasoline price inflation on net sales, gross margin percentage was 11.22%, an increase of 10 basis points. This increase was positively impacted by 19 basis points in warehouse ancillary and other businesses, primarily gasoline and pharmacy, offset by an 11 basis point decrease in core merchandise categories. The majority of the increase in warehouse ancillary and other businesses and the decrease in core merchandise categories was due to the change in sales mix as warehouse ancillary and other businesses sales grew at a faster rate than core merchandise categories. Core merchandise categories were also negatively impacted by our co-branded credit card program as a result of reward costs associated with higher gasoline sales. IEEPA tariff refunds, net of investment in price reductions for members, positively impacted gross margin by three basis points.",
+   "diff_ops": [
+    [
+     "=",
+     "Gross margin percentage"
+    ],
+    [
+     "-",
+     "increased 20"
+    ],
+    [
+     "+",
+     "decreased three"
+    ],
+    [
+     "=",
+     "basis points. Excluding the impact of gasoline price"
+    ],
+    [
+     "-",
+     "deflation"
+    ],
+    [
+     "+",
+     "inflation"
+    ],
+    [
+     "=",
+     "on net sales, gross margin percentage was"
+    ],
+    [
+     "-",
+     "11.03%,"
+    ],
+    [
+     "+",
+     "11.22%,"
+    ],
+    [
+     "=",
+     "an increase of"
+    ],
+    [
+     "-",
+     "11"
+    ],
+    [
+     "+",
+     "10"
+    ],
+    [
+     "=",
+     "basis points. This increase was positively impacted by 19 basis points in"
+    ],
+    [
+     "-",
+     "our"
+    ],
+    [
+     "+",
+     "warehouse ancillary and other businesses, primarily gasoline and pharmacy, offset by an 11 basis point decrease in"
+    ],
+    [
+     "=",
+     "core merchandise"
+    ],
+    [
+     "-",
+     "categories, primarily due to fresh foods and our co-branded credit card program. Gross margin percentage was negatively impacted by seven basis points due to a LIFO charge in 2025 for higher merchandise costs and one basis point"
+    ],
+    [
+     "+",
+     "categories. The majority of the increase"
+    ],
+    [
+     "=",
+     "in warehouse ancillary and other"
+    ],
+    [
+     "-",
+     "businesses. Changes"
+    ],
+    [
+     "+",
+     "businesses and the decrease"
+    ],
+    [
+     "=",
+     "in"
+    ],
+    [
+     "-",
+     "foreign currencies relative"
+    ],
+    [
+     "+",
+     "core merchandise categories was due"
+    ],
+    [
+     "=",
+     "to the"
+    ],
+    [
+     "-",
+     "U.S. dollar"
+    ],
+    [
+     "+",
+     "change in sales mix as warehouse ancillary and other businesses sales grew at a faster rate than core merchandise categories. Core merchandise categories were also"
+    ],
+    [
+     "=",
+     "negatively"
+    ],
+    [
+     "+",
+     "impacted by our co-branded credit card program as a result of reward costs associated with higher gasoline sales. IEEPA tariff refunds, net of investment in price reductions for members, positively"
+    ],
+    [
+     "=",
+     "impacted gross margin by"
+    ],
+    [
+     "-",
+     "approximately $224, attributable to our Other International and Canadian operations."
+    ],
+    [
+     "+",
+     "three basis points."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Excerpts support gross margin shifts and tariff impact details.",
+   "category_ok": true
+  },
+  {
+   "change_id": "md12",
+   "material": true,
+   "category": "BUSINESS_UPDATE",
+   "severity": 3,
+   "impact": "REVENUE",
+   "headline": "Costco reports tariff-related refunds and price investments",
+   "takeaway": "The company disclosed receiving $184 million in refunds (with $155 million more post-year-end) partially passed to members.",
+   "evidence_quote": "During 2026, we began filing for refunds and received $184, made up of $174 in refunds, recorded as a reduction to merchandise costs, and $10 recorded as interest income.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "mdna",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "We applied the gain contingency model, in accordance with Accounting Standards Codification (ASC) 450-30, \"Gain Contingencies,\" recognizing recoveries in our consolidated statements of operations only as they were realized. During 2026, we began filing for refunds and received $184, made up of $174 in refunds, recorded as a reduction to merchandise costs, and $10 recorded as interest income. A portion of these refunds was invested in reducing prices for members. Subsequent to 2026, we received $155 in additional refunds and we intend to continue to invest the majority of the refunds in increased value for the member. For a small percentage of transactions where corrections are required, refunds may be delayed as the government continues to implement the IEEPA refund process.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Exact numbers and details about IEEPA refunds are present.",
+   "category_ok": true
+  },
+  {
+   "change_id": "md29",
+   "material": true,
+   "category": "GUIDANCE_CHANGE",
+   "severity": 3,
+   "impact": "CASH_FLOW_CAPEX",
+   "headline": "Fiscal 2027 capex budget increased to approximately $7.5 billion",
+   "takeaway": "Costco raised its projected capital expenditures for the upcoming year from a previous range of $6.0-$6.5 billion to roughly $7.5 billion.",
+   "evidence_quote": "In 2026, we spent $6,435 on capital expenditures, and it is our current intention to spend approximately $7,500 during fiscal 2027.",
+   "evidence_side": "new",
+   "old_quote": "In 2025, we spent $5,498 on capital expenditures, and it is our current intention to spend $6,000 to $6,500 during fiscal 2026.",
+   "section": "mdna",
+   "kind": "modified",
+   "flags": [
+    "numeric_guidance"
+   ],
+   "old": "Our primary requirements for capital are acquiring land, buildings, and equipment for new and remodeled warehouses, information systems, and manufacturing and distribution facilities. In 2025, we spent $5,498 on capital expenditures, and it is our current intention to spend $6,000 to $6,500 during fiscal 2026. These expenditures are expected to be financed with cash from operations, cash and cash equivalents, and short-term investments. We opened 27 new warehouses, including three relocations, in 2025, and plan to open up to 35 new warehouses, including five relocations, in 2026. There can be no assurance that current expectations will be realized, and plans are subject to change upon further review of our capital expenditure needs and the economic environment.",
+   "new": "Our primary requirements for capital are acquiring land, buildings, and equipment for new and remodeled warehouses, information systems, and manufacturing and distribution facilities. In 2026, we spent $6,435 on capital expenditures, and it is our current intention to spend approximately $7,500 during fiscal 2027. These expenditures are expected to be financed with cash from operations, cash and cash equivalents, and short-term investments. We opened 28 new warehouses, including three relocations, in 2026, and plan to open up to 33 new warehouses, including five relocations, in 2027. There can be no assurance that current expectations will be realized, and plans are subject to change upon further review of our capital expenditure needs and the economic environment.",
+   "diff_ops": [
+    [
+     "=",
+     "Our primary requirements for capital are acquiring land, buildings, and equipment for new and remodeled warehouses, information systems, and manufacturing and distribution facilities. In"
+    ],
+    [
+     "-",
+     "2025,"
+    ],
+    [
+     "+",
+     "2026,"
+    ],
+    [
+     "=",
+     "we spent"
+    ],
+    [
+     "-",
+     "$5,498"
+    ],
+    [
+     "+",
+     "$6,435"
+    ],
+    [
+     "=",
+     "on capital expenditures, and it is our current intention to spend"
+    ],
+    [
+     "-",
+     "$6,000 to $6,500"
+    ],
+    [
+     "+",
+     "approximately $7,500"
+    ],
+    [
+     "=",
+     "during fiscal"
+    ],
+    [
+     "-",
+     "2026."
+    ],
+    [
+     "+",
+     "2027."
+    ],
+    [
+     "=",
+     "These expenditures are expected to be financed with cash from operations, cash and cash equivalents, and short-term investments. We opened"
+    ],
+    [
+     "-",
+     "27"
+    ],
+    [
+     "+",
+     "28"
+    ],
+    [
+     "=",
+     "new warehouses, including three relocations, in"
+    ],
+    [
+     "-",
+     "2025,"
+    ],
+    [
+     "+",
+     "2026,"
+    ],
+    [
+     "=",
+     "and plan to open up to"
+    ],
+    [
+     "-",
+     "35"
+    ],
+    [
+     "+",
+     "33"
+    ],
+    [
+     "=",
+     "new warehouses, including five relocations, in"
+    ],
+    [
+     "-",
+     "2026."
+    ],
+    [
+     "+",
+     "2027."
+    ],
+    [
+     "=",
+     "There can be no assurance that current expectations will be realized, and plans are subject to change upon further review of our capital expenditure needs and the economic environment."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "CapEx numbers and plan updates match filing data.",
+   "category_ok": true
+  },
+  {
+   "change_id": "md33",
+   "material": true,
+   "category": "GUIDANCE_CHANGE",
+   "severity": 3,
+   "impact": "CAPITAL_RETURN_DILUTION",
+   "headline": "Share repurchases decreased and remaining authorization dropped",
+   "takeaway": "Share repurchases slowed and remaining authorization under the approved buyback plan decreased to $1,115 million at year-end 2026.",
+   "evidence_quote": "During 2026 and 2025, we repurchased 891,000 and 943,000 shares of common stock, at an average price per share of $950.90 and $957.66, totaling $847 and $903.",
+   "evidence_side": "new",
+   "old_quote": "During 2025 and 2024, we repurchased 943,000 and 1,004,000 shares of common stock, at an average price per share of $957.66 and $695.29, totaling approximately $903 and $698.",
+   "section": "mdna",
+   "kind": "modified",
+   "flags": [
+    "numeric_guidance"
+   ],
+   "old": "On January 19, 2023, the Board of Directors authorized a share repurchase program in the amount of $4,000, which expires in January 2027. During 2025 and 2024, we repurchased 943,000 and 1,004,000 shares of common stock, at an average price per share of $957.66 and $695.29, totaling approximately $903 and $698. These amounts may differ from the accompanying consolidated statements of cash flows due to changes in unsettled repurchases at the end of each fiscal year. Purchases are made from time to time, as conditions warrant, in the open market or in block purchases, pursuant to plans under SEC Rule 10b5-1. Repurchased shares are retired, in accordance with the Washington Business Corporation Act. The remaining amount available to be purchased under our approved plan was $1,962 at the end of 2025.",
+   "new": "On January 19, 2023, the Board of Directors authorized a share repurchase program in the amount of $4,000, which expires in January 2027. During 2026 and 2025, we repurchased 891,000 and 943,000 shares of common stock, at an average price per share of $950.90 and $957.66, totaling $847 and $903. These amounts may differ from the accompanying consolidated statements of cash flows due to changes in unsettled repurchases at the end of each fiscal year. Purchases are made from time to time, as conditions warrant, in the open market or in block purchases, pursuant to plans under SEC Rule 10b5-1. Repurchased shares are retired, in accordance with the Washington Business Corporation Act. The remaining amount available to be purchased under our approved plan was $1,115 at the end of 2026.",
+   "diff_ops": [
+    [
+     "=",
+     "On January 19, 2023, the Board of Directors authorized a share repurchase program in the amount of $4,000, which expires in January 2027. During"
+    ],
+    [
+     "-",
+     "2025"
+    ],
+    [
+     "+",
+     "2026"
+    ],
+    [
+     "=",
+     "and"
+    ],
+    [
+     "-",
+     "2024,"
+    ],
+    [
+     "+",
+     "2025,"
+    ],
+    [
+     "=",
+     "we repurchased"
+    ],
+    [
+     "+",
+     "891,000 and"
+    ],
+    [
+     "=",
+     "943,000"
+    ],
+    [
+     "-",
+     "and 1,004,000"
+    ],
+    [
+     "=",
+     "shares of common stock, at an average price per share of"
+    ],
+    [
+     "-",
+     "$957.66"
+    ],
+    [
+     "+",
+     "$950.90"
+    ],
+    [
+     "=",
+     "and"
+    ],
+    [
+     "-",
+     "$695.29,"
+    ],
+    [
+     "+",
+     "$957.66,"
+    ],
+    [
+     "=",
+     "totaling"
+    ],
+    [
+     "-",
+     "approximately $903"
+    ],
+    [
+     "+",
+     "$847"
+    ],
+    [
+     "=",
+     "and"
+    ],
+    [
+     "-",
+     "$698."
+    ],
+    [
+     "+",
+     "$903."
+    ],
+    [
+     "=",
+     "These amounts may differ from the accompanying consolidated statements of cash flows due to changes in unsettled repurchases at the end of each fiscal year. Purchases are made from time to time, as conditions warrant, in the open market or in block purchases, pursuant to plans under SEC Rule 10b5-1. Repurchased shares are retired, in accordance with the Washington Business Corporation Act. The remaining amount available to be purchased under our approved plan was"
+    ],
+    [
+     "-",
+     "$1,962"
+    ],
+    [
+     "+",
+     "$1,115"
+    ],
+    [
+     "=",
+     "at the end of"
+    ],
+    [
+     "-",
+     "2025."
+    ],
+    [
+     "+",
+     "2026."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Correct, but GUIDANCE_CHANGE is poorly suited for historical buyback results.",
+   "category_ok": false
+  },
+  {
+   "change_id": "md25",
+   "material": true,
+   "category": "BUSINESS_UPDATE",
+   "severity": 3,
+   "impact": "MARGINS",
+   "headline": "Tax rate drivers shifted with different discrete benefits",
+   "takeaway": "The effective tax rate drivers changed from special dividend and transfer pricing benefits in 2025 to R&D credits and stock compensation in 2026.",
+   "evidence_quote": "The effective tax rate for 2026 was favorably impacted by net discrete tax benefits of $83 and $72 related to research and development credits and stock compensation.",
+   "evidence_side": "new",
+   "old_quote": "The effective tax rate for 2024 was favorably impacted by discrete tax benefits of $94 related to the portion of the special cash dividend payable through our 401(k) plan,",
+   "section": "mdna",
+   "kind": "modified",
+   "flags": [],
+   "old": "The effective tax rate for 2024 was favorably impacted by discrete tax benefits of $94 related to the portion of the special cash dividend payable through our 401(k) plan, a net non-recurring tax benefit of $63 related to a transfer pricing settlement and certain true-ups of tax reserves, and $45 related to stock compensation.",
+   "new": "The effective tax rate for 2026 was favorably impacted by net discrete tax benefits of $83 and $72 related to research and development credits and stock compensation. The effective tax rate for 2025 was favorably impacted by discrete tax benefits of $100 related to stock compensation",
+   "diff_ops": [
+    [
+     "=",
+     "The effective tax rate for"
+    ],
+    [
+     "-",
+     "2024"
+    ],
+    [
+     "+",
+     "2026 was favorably impacted by net discrete tax benefits of $83 and $72 related to research and development credits and stock compensation. The effective tax rate for 2025"
+    ],
+    [
+     "=",
+     "was favorably impacted by discrete tax benefits of"
+    ],
+    [
+     "-",
+     "$94 related to the portion of the special cash dividend payable through our 401(k) plan, a net non-recurring tax benefit of $63 related to a transfer pricing settlement and certain true-ups of tax reserves, and $45"
+    ],
+    [
+     "+",
+     "$100"
+    ],
+    [
+     "=",
+     "related to stock"
+    ],
+    [
+     "-",
+     "compensation."
+    ],
+    [
+     "+",
+     "compensation"
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Tax drivers and amounts match year-over-year text.",
+   "category_ok": true
+  },
+  {
+   "change_id": "md11",
+   "material": true,
+   "category": "BUSINESS_UPDATE",
+   "severity": 3,
+   "impact": "CASH_FLOW_CAPEX",
+   "headline": "Paid $500M in IEEPA tariffs before Supreme Court ruling",
+   "takeaway": "The company paid approximately $500 million in IEEPA tariffs which were later ruled unlawful, initiating a potential refund program.",
+   "evidence_quote": "Beginning in February 2025, the United States imposed tariffs under the International Emergency Economic Powers Act (IEEPA) on certain goods, materials, and products imported into the United States. We paid the government approximately $500 in IEEPA tariffs. In February 2026, the U.S. Supreme Court ruled that the IEEPA tariffs were unlawful. Following this ruling, the government launched a program to administer IEEPA refunds.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "mdna",
+   "kind": "added",
+   "flags": [],
+   "old": "",
+   "new": "Beginning in February 2025, the United States imposed tariffs under the International Emergency Economic Powers Act (IEEPA) on certain goods, materials, and products imported into the United States. We paid the government approximately $500 in IEEPA tariffs. In February 2026, the U.S. Supreme Court ruled that the IEEPA tariffs were unlawful. Following this ruling, the government launched a program to administer IEEPA refunds.",
+   "diff_ops": [],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "Details on $500M IEEPA tariffs and refund background are fully supported.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri10",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 2,
+   "impact": "COMPETITION",
+   "headline": "New Risk: AI Competition and Pricing Accuracy",
+   "takeaway": "Costco added risk disclosures regarding how the emergence of AI tools may change consumer shopping habits, increase competition, and present inaccurate pricing or product data.",
+   "evidence_quote": "Additionally, the emergence of AI tools may change consumer shopping habits and increase the competition we face.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
+   "old": "The retail business is highly competitive. We compete for members, employees, sites, products and services and in other important respects with a wide range of local, regional and national wholesalers and retailers, both in the United States and in foreign countries, including other warehouse-club operators, supermarkets, supercenters, online retailers, gasoline stations, pharmacies, hard discounters, department and specialty stores and operators selling a single category or narrow range of merchandise or services. Such retailers and warehouse club operators compete vigorously and in a variety of ways, including pricing, selection and availability, services, location, convenience, store hours, and the attractiveness and ease of use of websites and mobile applications. The evolution of retailing in online and mobile channels has improved the ability of customers to comparison shop, which has enhanced competition. Some competitors have greater financial resources and technology capabilities, including the faster adoption of artificial intelligence, better access to merchandise, and greater market penetration than we do. Our inability to respond effectively to competitive pressures, changes in the retail markets or customer expectations could result in lost market share and negatively affect our financial results.",
+   "new": "The retail business is highly competitive. We compete for members, employees, sites, products and services, and in other important respects with a wide range of local, regional and national wholesalers and retailers, both in the United States and in foreign countries, including other warehouse-club operators, supermarkets, supercenters, online retailers, gasoline stations, pharmacies, hard discounters, department and specialty stores and operators selling a single category or narrow range of merchandise or services. Such retailers and warehouse club operators compete vigorously and in a variety of ways, including pricing, selection and availability, services, location, convenience, store hours, and the attractiveness, and ease of use of websites and mobile applications. The evolution of retailing in online and mobile channels has improved the ability of customers to comparison shop, which has enhanced competition. Additionally, the emergence of AI tools may change consumer shopping habits and increase the competition we face. AI may also present inaccurate pricing or product data, or fail to capture the full value of our membership offering, impacting member purchasing decisions by prioritizing immediate or inaccurate price comparison or logistics over member loyalty. Some competitors have greater technology capabilities, including the faster adoption of AI technologies, and greater market penetration than we do. Our inability to respond effectively to competitive pressures, changes in the retail markets or customer expectations could result in lost market share and negatively affect our financial results.",
+   "diff_ops": [
+    [
+     "=",
+     "The retail business is highly competitive. We compete for members, employees, sites, products and"
+    ],
+    [
+     "-",
+     "services"
+    ],
+    [
+     "+",
+     "services,"
+    ],
+    [
+     "=",
+     "and in other important respects with a wide range of local, regional and national wholesalers and retailers, both in the United States and in foreign countries, including other warehouse-club operators, supermarkets, supercenters, online retailers, gasoline stations, pharmacies, hard discounters, department and specialty stores and operators selling a single category or narrow range of merchandise or services. Such retailers and warehouse club operators compete vigorously and in a variety of ways, including pricing, selection and availability, services, location, convenience, store hours, and the"
+    ],
+    [
+     "-",
+     "attractiveness"
+    ],
+    [
+     "+",
+     "attractiveness,"
+    ],
+    [
+     "=",
+     "and ease of use of websites and mobile applications. The evolution of retailing in online and mobile channels has improved the ability of customers to comparison shop, which has enhanced competition."
+    ],
+    [
+     "+",
+     "Additionally, the emergence of AI tools may change consumer shopping habits and increase the competition we face. AI may also present inaccurate pricing or product data, or fail to capture the full value of our membership offering, impacting member purchasing decisions by prioritizing immediate or inaccurate price comparison or logistics over member loyalty."
+    ],
+    [
+     "=",
+     "Some competitors have greater"
+    ],
+    [
+     "-",
+     "financial resources and"
+    ],
+    [
+     "=",
+     "technology capabilities, including the faster adoption of"
+    ],
+    [
+     "-",
+     "artificial intelligence, better access to merchandise,"
+    ],
+    [
+     "+",
+     "AI technologies,"
+    ],
+    [
+     "=",
+     "and greater market penetration than we do. Our inability to respond effectively to competitive pressures, changes in the retail markets or customer expectations could result in lost market share and negatively affect our financial results."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "New additions regarding AI competition and pricing accuracy correctly noted.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri4",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 2,
+   "impact": "OPERATIONS_SUPPLY",
+   "headline": "New Risk: Autonomous AI Systems and Controls",
+   "takeaway": "Costco added a risk factor warning that third-party AI systems could bypass internal controls, leak data, or lead to non-compliance with privacy laws.",
+   "evidence_quote": "There is a risk that these autonomous systems could bypass internal controls, lack adequate third-party governance, or result in unauthorized access to data, data leakage, and non-compliance with applicable data privacy laws.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
+   "old": "IT systems play a crucial role in conducting our business. These systems are utilized to, among other things, process a very high volume of transactions, conduct payment transactions, track and value our inventory and produce reports critical for making business decisions. Failure or disruption of these systems could have an adverse impact on our ability to buy products and services from our suppliers, produce goods in our manufacturing plants, move products in an efficient manner to our warehouses, and sell products to our members. Given the high volume of transactions we process, it is important that we build strong resiliency to lessen disruption from events such as power outages, computer and telecommunications failures, viruses, internal or external security breaches and other cybersecurity incidents, errors by employees, extreme weather, and catastrophic events. Any debilitating failure of our critical IT systems, data centers and backup systems would require significant investments in resources to restore services and may cause serious impairment in our business operations, including loss of business services, increased cost of moving merchandise and failure to provide service to our members. We are currently making substantial investments in technology and IT projects, including maintaining and enhancing our digital resiliency, and failure or delay in these projects could be costly and harmful to our business. Failure to deliver IT projects efficiently and effectively could result in the loss of our competitive position and adversely impact our financial condition and results of operations. Insufficient IT capacity could also impact our capacity for timely, complete and accurate financial and non-financial reporting required by law.",
+   "new": "IT systems play a crucial role in conducting our business. These systems are utilized to, among other things, process a very high volume of transactions, conduct payment transactions, track and value our inventory, and produce reports critical for making business decisions. Failure or disruption of these systems could have an adverse impact on our ability to buy products and services from our suppliers, produce goods in our manufacturing plants, move products in an efficient manner to our warehouses, and sell products to our members. Given the high volume of transactions we process, it is important that we build strong resiliency to lessen disruption from events such as power outages, computer and telecommunications failures, viruses, internal or external security breaches and other cybersecurity incidents, errors by employees, extreme weather, and catastrophic events. Any debilitating failure of our critical IT systems, data centers, and backup systems would require significant investments in resources to restore services and may cause serious impairment in our business operations, including loss of business services, increased cost of moving merchandise and failure to provide service to our members. We are currently making substantial investments in technology and IT projects, including maintaining and enhancing our digital resiliency, and failure or delay in these projects could be costly and harmful to our business. We must also effectively monitor competitive technology trends, including the evolution of artificial intelligence (AI). Any failure to effectively incorporate these technologies could adversely affect our ability to compete. Additionally, the autonomous nature of AI presents unique challenges, particularly regarding third-party systems which may operate in ways that are difficult to monitor. There is a risk that these autonomous systems could bypass internal controls, lack adequate third-party governance, or result in unauthorized access to data, data leakage, and non-compliance with applicable data privacy laws. These systems may also produce inaccurate outputs, leading to unintended operational decisions. Failure to deliver IT projects efficiently and effectively could result in the loss of our competitive position and adversely impact our financial condition and results of operations. Insufficient IT capacity could also impact our capacity for timely, complete and accurate financial and non-financial reporting required by law.",
+   "diff_ops": [
+    [
+     "=",
+     "IT systems play a crucial role in conducting our business. These systems are utilized to, among other things, process a very high volume of transactions, conduct payment transactions, track and value our"
+    ],
+    [
+     "-",
+     "inventory"
+    ],
+    [
+     "+",
+     "inventory,"
+    ],
+    [
+     "=",
+     "and produce reports critical for making business decisions. Failure or disruption of these systems could have an adverse impact on our ability to buy products and services from our suppliers, produce goods in our manufacturing plants, move products in an efficient manner to our warehouses, and sell products to our members. Given the high volume of transactions we process, it is important that we build strong resiliency to lessen disruption from events such as power outages, computer and telecommunications failures, viruses, internal or external security breaches and other cybersecurity incidents, errors by employees, extreme weather, and catastrophic events. Any debilitating failure of our critical IT systems, data"
+    ],
+    [
+     "-",
+     "centers"
+    ],
+    [
+     "+",
+     "centers,"
+    ],
+    [
+     "=",
+     "and backup systems would require significant investments in resources to restore services and may cause serious impairment in our business operations, including loss of business services, increased cost of moving merchandise and failure to provide service to our members. We are currently making substantial investments in technology and IT projects, including maintaining and enhancing our digital resiliency, and failure or delay in these projects could be costly and harmful to our business."
+    ],
+    [
+     "+",
+     "We must also effectively monitor competitive technology trends, including the evolution of artificial intelligence (AI). Any failure to effectively incorporate these technologies could adversely affect our ability to compete. Additionally, the autonomous nature of AI presents unique challenges, particularly regarding third-party systems which may operate in ways that are difficult to monitor. There is a risk that these autonomous systems could bypass internal controls, lack adequate third-party governance, or result in unauthorized access to data, data leakage, and non-compliance with applicable data privacy laws. These systems may also produce inaccurate outputs, leading to unintended operational decisions."
+    ],
+    [
+     "=",
+     "Failure to deliver IT projects efficiently and effectively could result in the loss of our competitive position and adversely impact our financial condition and results of operations. Insufficient IT capacity could also impact our capacity for timely, complete and accurate financial and non-financial reporting required by law."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "New text detailing autonomous AI systems, controls, and data risks verified.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri5",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 2,
+   "impact": "OPERATIONS_SUPPLY",
+   "headline": "New Risk: AI-Driven Cyber Threats",
+   "takeaway": "Costco added discussion on how the rapid evolution of AI has automated and accelerated the scale of cybersecurity threats.",
+   "evidence_quote": "The rapid evolution of AI has automated and accelerated the scale of cybersecurity threats, potentially reducing the time for us to detect and mitigate potential information security incidents.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
+   "old": "Increased security threats and more sophisticated cyber misconduct pose a risk to our systems, networks, products and services. We rely upon IT systems and networks, some of which are managed by or belong to third parties, including suppliers, partners, vendors, and service providers. Additionally, we collect, store and process sensitive information relating to our business, members, employees, and other third parties. Operating these IT systems and networks and processing and maintaining this data in a secure manner, are critical to our business operations and strategy. Remote work has also expanded possible attack surfaces. Attempts to gain unauthorized access to systems, networks and data, both ours and third parties with whom we work, are increasing in frequency and sophistication, and in some cases, these attempts are successful. Cybersecurity attacks may range from random attempts to coordinated and targeted attacks, including sophisticated computer crimes and advanced persistent threats. Phishing attacks have emerged as particularly prominent, including as vectors for ransomware attacks, which have increased in breadth and frequency. While we train our employees as part of our security efforts, that training cannot be completely effective. These threats pose a risk to the security of our systems and networks and the confidentiality, integrity, and availability of our data. Our IT systems and networks, or those managed by third parties such as cloud providers or suppliers that otherwise host or have access to confidential information, periodically have vulnerabilities, which may go unnoticed for a period of time. Our logging capabilities, or the logging capabilities of third parties, are also not always complete or sufficiently detailed, affecting our ability to fully investigate and understand the scope of security events. While our cybersecurity and compliance efforts seek to mitigate such risks, there can be no guarantee that the actions and controls we and our third-party service providers have implemented and are implementing, will be sufficient to protect our systems, information or other property.",
+   "new": "Increased security threats and more sophisticated cyber misconduct pose a risk to our systems, networks, products and services. We rely upon IT systems and networks, some of which are managed by or belong to third parties, including suppliers, partners, vendors, and service providers. Additionally, we collect, store, and process sensitive information relating to our business, members, employees, and other third parties. Operating these IT systems and networks and processing and maintaining this data in a secure manner are critical to our business operations and strategy. Remote work has also expanded possible attack surfaces. Attempts to gain unauthorized access to systems, networks, and data, both ours and third parties with whom we work, are increasing in frequency and sophistication, and in some cases, these attempts are successful. Cybersecurity attacks may range from random attempts to coordinated and targeted attacks, including sophisticated computer crimes and advanced persistent threats. Phishing attacks are particularly prominent, including as vectors for ransomware attacks, which have increased in breadth and frequency. While we train our employees as part of our security efforts, that training cannot be completely effective. The rapid evolution of AI has automated and accelerated the scale of cybersecurity threats, potentially reducing the time for us to detect and mitigate potential information security incidents. If our security infrastructure fails to keep pace with these evolving threats, it could lead to more frequent or sophisticated compromises of our systems, networks, or data, adversely affecting our operations and member confidence. These threats pose a risk to the security of our systems and networks and the confidentiality, integrity, and availability of our data. Our IT systems and networks, or those managed by third parties such as cloud providers or suppliers that otherwise host or have access to confidential information, periodically have vulnerabilities, which may go unnoticed for a period of time. Our logging capabilities, or the logging capabilities of third parties, are also not always complete or sufficiently detailed, affecting our ability to fully investigate and understand the scope of security events. While our cybersecurity and compliance efforts seek to mitigate such risks, there can be no guarantee that the actions and controls we and our third-party service providers have implemented and are implementing will be sufficient to protect our systems, information, or other property.",
+   "diff_ops": [
+    [
+     "=",
+     "Increased security threats and more sophisticated cyber misconduct pose a risk to our systems, networks, products and services. We rely upon IT systems and networks, some of which are managed by or belong to third parties, including suppliers, partners, vendors, and service providers. Additionally, we collect,"
+    ],
+    [
+     "-",
+     "store"
+    ],
+    [
+     "+",
+     "store,"
+    ],
+    [
+     "=",
+     "and process sensitive information relating to our business, members, employees, and other third parties. Operating these IT systems and networks and processing and maintaining this data in a secure"
+    ],
+    [
+     "-",
+     "manner,"
+    ],
+    [
+     "+",
+     "manner"
+    ],
+    [
+     "=",
+     "are critical to our business operations and strategy. Remote work has also expanded possible attack surfaces. Attempts to gain unauthorized access to systems,"
+    ],
+    [
+     "-",
+     "networks"
+    ],
+    [
+     "+",
+     "networks,"
+    ],
+    [
+     "=",
+     "and data, both ours and third parties with whom we work, are increasing in frequency and sophistication, and in some cases, these attempts are successful. Cybersecurity attacks may range from random attempts to coordinated and targeted attacks, including sophisticated computer crimes and advanced persistent threats. Phishing attacks"
+    ],
+    [
+     "-",
+     "have emerged as"
+    ],
+    [
+     "+",
+     "are"
+    ],
+    [
+     "=",
+     "particularly prominent, including as vectors for ransomware attacks, which have increased in breadth and frequency. While we train our employees as part of our security efforts, that training cannot be completely effective."
+    ],
+    [
+     "+",
+     "The rapid evolution of AI has automated and accelerated the scale of cybersecurity threats, potentially reducing the time for us to detect and mitigate potential information security incidents. If our security infrastructure fails to keep pace with these evolving threats, it could lead to more frequent or sophisticated compromises of our systems, networks, or data, adversely affecting our operations and member confidence."
+    ],
+    [
+     "=",
+     "These threats pose a risk to the security of our systems and networks and the confidentiality, integrity, and availability of our data. Our IT systems and networks, or those managed by third parties such as cloud providers or suppliers that otherwise host or have access to confidential information, periodically have vulnerabilities, which may go unnoticed for a period of time. Our logging capabilities, or the logging capabilities of third parties, are also not always complete or sufficiently detailed, affecting our ability to fully investigate and understand the scope of security events. While our cybersecurity and compliance efforts seek to mitigate such risks, there can be no guarantee that the actions and controls we and our third-party service providers have implemented and are"
+    ],
+    [
+     "-",
+     "implementing,"
+    ],
+    [
+     "+",
+     "implementing"
+    ],
+    [
+     "=",
+     "will be sufficient to protect our systems,"
+    ],
+    [
+     "-",
+     "information"
+    ],
+    [
+     "+",
+     "information,"
+    ],
+    [
+     "=",
+     "or other property."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "The text on AI automating and accelerating cybersecurity threats is new, supporting the headline and takeaway.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri6",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 2,
+   "impact": "REGULATORY_LEGAL",
+   "headline": "New Risk: AI Output Accuracy and IP Infringement",
+   "takeaway": "Costco added a warning that AI tools providing incorrect information or infringing upon intellectual property could lead to reputational damage and legal claims.",
+   "evidence_quote": "If these tools provide incorrect information to our members or our employees, or if the content generated inadvertently infringes upon the intellectual property rights of third parties, it could lead to reputational damage, legal claims, and increased regulatory scrutiny.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
+   "old": "The potential impacts of a cybersecurity attack include reputational damage, litigation, government enforcement actions, penalties, disruption to systems and operations, unauthorized release of confidential or otherwise protected information, corruption of data, diminution in the value of our investment in IT systems and increased cybersecurity protection and remediation costs. This could adversely affect our competitiveness, results of operations and financial condition and, critically in light of our business model, loss of member confidence. Further, the insurance coverage we maintain and indemnification arrangements with third parties may be inadequate to cover claims, costs, and liabilities relating to cybersecurity incidents. In addition, data we collect, store and process is subject to a variety of U.S. and international laws and regulations (such as the European Union General Data Protection Regulation, California Consumer Privacy Act, Health Insurance Portability and Accountability Act, and China's Personal Information Protection Act), evolving rules concerning artificial intelligence, and other privacy and cybersecurity laws and restrictions on use of member information that may also impair our ability to utilize data, consistent with member consents and preferences, which may carry significant potential penalties for noncompliance.",
+   "new": "The potential impacts of a cybersecurity attack include reputational damage, litigation, government enforcement actions, penalties, disruption to systems and operations, unauthorized release of confidential or otherwise protected information, corruption of data, diminution in the value of our investment in IT systems, and increased cybersecurity protection and remediation costs. This could adversely affect our competitiveness, results of operations and financial condition and, critically in light of our business model, loss of member confidence. Further, the insurance coverage we maintain and indemnification arrangements with third parties may be inadequate to cover claims, costs, and liabilities relating to cybersecurity incidents. In addition, data we collect, store, and process is subject to a variety of U.S. and international laws and regulations (such as the European Union General Data Protection Regulation, California Consumer Privacy Act, Health Insurance Portability and Accountability Act, and China's Personal Information Protection Act), evolving rules concerning AI, and other privacy and cybersecurity laws. The use of AI carries risks related to the accuracy and reliability of its outputs. If these tools provide incorrect information to our members or our employees, or if the content generated inadvertently infringes upon the intellectual property rights of third parties, it could lead to reputational damage, legal claims, and increased regulatory scrutiny. Laws and restrictions on use of member information may also impair our ability to utilize data, consistent with member consents and preferences, which may carry significant potential penalties for noncompliance.",
+   "diff_ops": [
+    [
+     "=",
+     "The potential impacts of a cybersecurity attack include reputational damage, litigation, government enforcement actions, penalties, disruption to systems and operations, unauthorized release of confidential or otherwise protected information, corruption of data, diminution in the value of our investment in IT"
+    ],
+    [
+     "-",
+     "systems"
+    ],
+    [
+     "+",
+     "systems,"
+    ],
+    [
+     "=",
+     "and increased cybersecurity protection and remediation costs. This could adversely affect our competitiveness, results of operations and financial condition and, critically in light of our business model, loss of member confidence. Further, the insurance coverage we maintain and indemnification arrangements with third parties may be inadequate to cover claims, costs, and liabilities relating to cybersecurity incidents. In addition, data we collect,"
+    ],
+    [
+     "-",
+     "store"
+    ],
+    [
+     "+",
+     "store,"
+    ],
+    [
+     "=",
+     "and process is subject to a variety of U.S. and international laws and regulations (such as the European Union General Data Protection Regulation, California Consumer Privacy Act, Health Insurance Portability and Accountability Act, and China's Personal Information Protection Act), evolving rules concerning"
+    ],
+    [
+     "-",
+     "artificial intelligence,"
+    ],
+    [
+     "+",
+     "AI,"
+    ],
+    [
+     "=",
+     "and other privacy and cybersecurity"
+    ],
+    [
+     "-",
+     "laws"
+    ],
+    [
+     "+",
+     "laws. The use of AI carries risks related to the accuracy and reliability of its outputs. If these tools provide incorrect information to our members or our employees, or if the content generated inadvertently infringes upon the intellectual property rights of third parties, it could lead to reputational damage, legal claims, and increased regulatory scrutiny. Laws"
+    ],
+    [
+     "=",
+     "and restrictions on use of member information"
+    ],
+    [
+     "-",
+     "that"
+    ],
+    [
+     "=",
+     "may also impair our ability to utilize data, consistent with member consents and preferences, which may carry significant potential penalties for noncompliance."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "The new warning on AI output accuracy and IP infringement is fully supported by the excerpt.",
+   "category_ok": true
+  },
+  {
+   "change_id": "ri2",
+   "material": true,
+   "category": "NEW_RISK",
+   "severity": 2,
+   "impact": "OTHER",
+   "headline": "Culture added to key membership risk factors",
+   "takeaway": "The company added 'our culture' to the factors that could adversely affect operations if not maintained alongside membership growth, loyalty, and brand recognition.",
+   "evidence_quote": "Our failure to maintain membership growth, loyalty, brand recognition, and our culture could adversely affect our results of operations.",
+   "evidence_side": "new",
+   "old_quote": "",
+   "section": "risk_factors",
+   "kind": "modified",
+   "flags": [],
+   "old": "Our failure to maintain membership growth, loyalty and brand recognition could adversely affect our results of operations.",
+   "new": "Our failure to maintain membership growth, loyalty, brand recognition, and our culture could adversely affect our results of operations.",
+   "diff_ops": [
+    [
+     "=",
+     "Our failure to maintain membership growth,"
+    ],
+    [
+     "-",
+     "loyalty"
+    ],
+    [
+     "+",
+     "loyalty, brand recognition,"
+    ],
+    [
+     "=",
+     "and"
+    ],
+    [
+     "-",
+     "brand recognition"
+    ],
+    [
+     "+",
+     "our culture"
+    ],
+    [
+     "=",
+     "could adversely affect our results of operations."
+    ]
+   ],
+   "verified": true,
+   "check": "SUPPORTED",
+   "check_reason": "The addition of culture is supported, but category_ok is false because it modified an existing risk, not a new risk.",
+   "category_ok": false
+  }
+ ],
+ "complete": true,
+ "tokens": {
+  "input": 26257,
+  "output": 5917,
+  "llm_calls": 9
+ },
+ "generated_at": "2026-12-01 22:11:29 UTC",
+ "trace": [
+  {
+   "agent": "Fetcher",
+   "action": "Resolve ticker to SEC CIK",
+   "status": "ok",
+   "started": 1796163073.775952,
+   "ms": 43,
+   "detail": "COSTCO WHOLESALE CORP /NEW (CIK 0000909832)",
+   "meta": {},
+   "t_offset_ms": 1
+  },
+  {
+   "agent": "Fetcher",
+   "action": "Locate the two latest 10-K filings",
+   "status": "ok",
+   "started": 1796163073.820008,
+   "ms": 897,
+   "detail": "10-K filed 2026-10-07 vs 10-K filed 2025-10-08",
+   "meta": {},
+   "t_offset_ms": 45
+  },
+  {
+   "agent": "Fetcher",
+   "action": "Download filings from EDGAR (rate-limited, cached)",
+   "status": "ok",
+   "started": 1796163074.717206,
+   "ms": 1607,
+   "detail": "1422 KB + 1405 KB",
+   "meta": {},
+   "t_offset_ms": 942
+  },
+  {
+   "agent": "Extractor",
+   "action": "Isolate Item 1A Risk Factors and Item 7 MD&A",
+   "status": "ok",
+   "started": 1796163076.3246882,
+   "ms": 2799,
+   "detail": "Risk Factors 77->70 paragraphs, MD&A 55->58 paragraphs",
+   "meta": {},
+   "t_offset_ms": 2549
+  },
+  {
+   "agent": "Differ",
+   "action": "Align paragraphs, find edits incl. small high-signal ones",
+   "status": "ok",
+   "started": 1796163079.123805,
+   "ms": 264,
+   "detail": "Risk Factors: +0 / -7 / ~22; MD&A: +8 / -5 / ~28; top 42 sent to Analyst (6 via high-signal triggers)",
+   "meta": {},
+   "t_offset_ms": 5348
+  },
+  {
+   "agent": "Analyst",
+   "action": "Classify 42 changes with Gemini (structured JSON)",
+   "status": "ok",
+   "started": 1796163079.3882225,
+   "ms": 8283,
+   "detail": "42 raw findings from 7 batches; models: gemini-3.5-flash-lite x7; 26,165 tokens",
+   "meta": {},
+   "t_offset_ms": 5613
+  },
+  {
+   "agent": "Analyst",
+   "action": "batch ri9..ri13: 6 findings",
+   "status": "ok",
+   "started": 1796163083.7168312,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 9941
+  },
+  {
+   "agent": "Analyst",
+   "action": "batch ri18..ri20: 6 findings",
+   "status": "ok",
+   "started": 1796163083.8028388,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 10027
+  },
+  {
+   "agent": "Analyst",
+   "action": "batch ri21..ri14: 6 findings",
+   "status": "ok",
+   "started": 1796163083.9093602,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 10134
+  },
+  {
+   "agent": "Analyst",
+   "action": "batch ri12..ri7: 6 findings",
+   "status": "ok",
+   "started": 1796163085.3547933,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 11579
+  },
+  {
+   "agent": "Analyst",
+   "action": "batch ri23..md19: 6 findings",
+   "status": "ok",
+   "started": 1796163085.5987675,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 11823
+  },
+  {
+   "agent": "Analyst",
+   "action": "batch md32..md28: 6 findings",
+   "status": "ok",
+   "started": 1796163086.562706,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 12787
+  },
+  {
+   "agent": "Analyst",
+   "action": "batch md33..md22: 6 findings",
+   "status": "ok",
+   "started": 1796163087.6537278,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 13878
+  },
+  {
+   "agent": "Verifier",
+   "action": "Check each quote is in the changed filing text",
+   "status": "ok",
+   "started": 1796163087.6720383,
+   "ms": 7,
+   "detail": "kept 11 of 42; dropped 31 (immaterial (analyst): 31)",
+   "meta": {},
+   "t_offset_ms": 13897
+  },
+  {
+   "agent": "Checker",
+   "action": "Second Gemini pass: does the evidence support each takeaway?",
+   "status": "ok",
+   "started": 1796163087.6796987,
+   "ms": 2081,
+   "detail": "supported 11, partly 0, unsupported 0 (dropped)",
+   "meta": {},
+   "t_offset_ms": 13904
+  },
+  {
+   "agent": "Checker",
+   "action": "checked 3 takeaways via gemini-3.5-flash-lite",
+   "status": "ok",
+   "started": 1796163089.2967434,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 15521
+  },
+  {
+   "agent": "Checker",
+   "action": "checked 8 takeaways via gemini-3.5-flash-lite",
+   "status": "ok",
+   "started": 1796163089.7554145,
+   "ms": 0,
+   "detail": "",
+   "meta": {},
+   "t_offset_ms": 15980
+  },
+  {
+   "agent": "Reporter",
+   "action": "Assemble report and cache it",
+   "status": "ok",
+   "started": 1796163089.7617238,
+   "ms": 0,
+   "detail": "11 findings",
+   "meta": {},
+   "t_offset_ms": 15986
+  }
+ ],
+ "elapsed_s": 16.0
+}

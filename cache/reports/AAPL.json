@@ -3463,7 +3463,7 @@
   },
   {
    "agent": "Verifier",
-   "action": "Ground every claim in verbatim filing text",
+   "action": "Check each quote is in the changed filing text",
    "status": "ok",
    "started": 1796162394.5088885,
    "ms": 17,
