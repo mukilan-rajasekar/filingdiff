@@ -154,7 +154,7 @@ Environment variables: `GEMINI_API_KEY` (required), `GEMINI_MODELS` (fallback ch
   [HTTPX](https://www.python-httpx.org/), [Beautiful Soup 4](https://www.crummy.com/software/BeautifulSoup/),
   [lxml](https://lxml.de/), [RapidFuzz](https://github.com/rapidfuzz/RapidFuzz), [NumPy](https://numpy.org/),
   [python-dotenv](https://github.com/theskumar/python-dotenv)
-* Demo video: [ffmpeg](https://ffmpeg.org/) via `ffmpeg-static`, narration with Windows built-in speech.
+* Demo video: [ffmpeg](https://ffmpeg.org/) via `ffmpeg-static`. The current video (v3, December 11, 2026, https://www.youtube.com/watch?v=UWQTX7u2i_w) reuses the v2 footage and script, re-narrated with a free neural voice through [edge-tts](https://github.com/rany2/edge-tts) (`video_build/revoice_v3.py`); v2 used Windows built-in speech.
 * AI coding assistance was used during development. Design reviews of the draft were also run with
   Gemini, ChatGPT and Meta Muse; their critiques drove the second-half changes listed above.
 
